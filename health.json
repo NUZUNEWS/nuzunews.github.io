@@ -1,47 +1,49 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-28T19:07:39Z",
- "build_seconds": 17.1,
+ "built_utc": "2026-11-28T20:33:21Z",
+ "build_seconds": 30.1,
  "feeds": {
   "total": 459,
-  "ok": 441,
-  "empty": 17,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 438,
+  "empty": 20,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 139,
-  "failed_names": []
+  "direct_ok": 138,
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 102,
-   "clusters": 80,
-   "multi_outlet": 11
-  },
-  "mideast": {
    "items": 99,
    "clusters": 81,
+   "multi_outlet": 8
+  },
+  "mideast": {
+   "items": 103,
+   "clusters": 82,
    "multi_outlet": 12
   },
   "world": {
-   "items": 93,
-   "clusters": 84,
-   "multi_outlet": 7
+   "items": 91,
+   "clusters": 85,
+   "multi_outlet": 6
   },
   "tech": {
    "items": 88,
-   "clusters": 83,
-   "multi_outlet": 4
+   "clusters": 85,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 95,
-   "clusters": 77,
-   "multi_outlet": 9
+   "items": 97,
+   "clusters": 80,
+   "multi_outlet": 8
   },
   "sports": {
-   "items": 98,
-   "clusters": 75,
-   "multi_outlet": 17
+   "items": 99,
+   "clusters": 83,
+   "multi_outlet": 9
   },
   "culture": {
    "items": 100,
@@ -51,29 +53,32 @@
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 16,
+  "left_out": [
+   "uk"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 4,
    "US": 8,
-   "Middle East": 5,
+   "Business": 3,
+   "Middle East": 6,
    "World": 3
   }
  },
- "stories_folded": 36,
- "links_direct_pct": 26.4,
+ "stories_folded": 34,
+ "links_direct_pct": 23.6,
  "promo_filtered": {
+  "not an article": 16,
+  "shopping": 281,
   "no headline": 30,
-  "shopping": 271,
-  "betting picks": 7,
-  "not an article": 78,
-  "how to watch": 13,
-  "stock tips": 2,
-  "promo code": 5,
   "sponsored": 3,
-  "promo publisher": 2
+  "stock tips": 2,
+  "betting picks": 6,
+  "how to watch": 16,
+  "promo code": 6,
+  "promo publisher": 1,
+  "fantasy advice": 1
  }
 }
