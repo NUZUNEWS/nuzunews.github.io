@@ -1,54 +1,52 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T21:23:09Z",
- "build_seconds": 26.8,
+ "built_utc": "2026-11-29T21:38:09Z",
+ "build_seconds": 26.4,
  "feeds": {
   "total": 460,
   "ok": 436,
   "empty": 23,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 98,
-   "clusters": 88,
-   "multi_outlet": 7
+   "items": 99,
+   "clusters": 86,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 103,
-   "clusters": 76,
+   "items": 105,
+   "clusters": 77,
    "multi_outlet": 14
   },
   "world": {
-   "items": 98,
-   "clusters": 84,
+   "items": 100,
+   "clusters": 85,
    "multi_outlet": 10
   },
   "tech": {
-   "items": 88,
-   "clusters": 86,
-   "multi_outlet": 2
+   "items": 90,
+   "clusters": 87,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 93,
-   "clusters": 86,
+   "items": 95,
+   "clusters": 87,
    "multi_outlet": 4
   },
   "sports": {
    "items": 98,
-   "clusters": 93,
-   "multi_outlet": 3
+   "clusters": 89,
+   "multi_outlet": 7
   },
   "culture": {
-   "items": 99,
-   "clusters": 94,
-   "multi_outlet": 4
+   "items": 97,
+   "clusters": 90,
+   "multi_outlet": 6
   }
  },
  "video_tiles": {
@@ -61,23 +59,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 8,
-   "World": 7,
-   "US": 2,
-   "Business": 3
+   "Middle East": 7,
+   "World": 6,
+   "US": 3,
+   "Business": 4
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 24.2,
+ "stories_folded": 25,
+ "links_direct_pct": 24.0,
  "promo_filtered": {
-  "shopping": 277,
-  "promo publisher": 1,
+  "shopping": 269,
   "puzzle answers": 2,
-  "not an article": 6,
-  "no headline": 24,
-  "fantasy advice": 2,
-  "how to watch": 3,
+  "not an article": 7,
+  "no headline": 27,
   "promo code": 9,
-  "betting picks": 6
+  "fantasy advice": 3,
+  "how to watch": 4,
+  "betting picks": 8,
+  "promo publisher": 2
  }
 }
