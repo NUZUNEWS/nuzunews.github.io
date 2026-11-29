@@ -1,13 +1,13 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T10:43:15Z",
- "build_seconds": 152.7,
+ "built_utc": "2026-11-29T10:56:45Z",
+ "build_seconds": 63.4,
  "feeds": {
   "total": 459,
   "ok": 139,
   "empty": 0,
-  "failed": 320,
-  "skipped": 0,
+  "failed": 319,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
@@ -55,23 +55,23 @@
  },
  "sections": {
   "us": {
-   "items": 54,
-   "clusters": 45,
+   "items": 53,
+   "clusters": 44,
    "multi_outlet": 3
   },
   "mideast": {
    "items": 28,
    "clusters": 19,
-   "multi_outlet": 6
+   "multi_outlet": 7
   },
   "world": {
-   "items": 91,
-   "clusters": 75,
-   "multi_outlet": 8
+   "items": 90,
+   "clusters": 73,
+   "multi_outlet": 9
   },
   "tech": {
-   "items": 46,
-   "clusters": 44,
+   "items": 45,
+   "clusters": 43,
    "multi_outlet": 1
   },
   "business": {
@@ -81,8 +81,8 @@
   },
   "sports": {
    "items": 38,
-   "clusters": 36,
-   "multi_outlet": 2
+   "clusters": 35,
+   "multi_outlet": 3
   },
   "culture": {
    "items": 57,
@@ -92,40 +92,22 @@
  },
  "video_tiles": {
   "checked": 17,
-  "live": 0,
-  "left_out": [
-   "asia",
-   "australia",
-   "bloomberg",
-   "canada",
-   "china",
-   "culture",
-   "earth",
-   "europe",
-   "finance",
-   "france",
-   "germany",
-   "india",
-   "japan",
-   "mideast",
-   "uk",
-   "us1",
-   "us2"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 8,
-   "Middle East": 5,
+   "World": 9,
+   "Middle East": 4,
    "US": 6,
    "Business": 1
   }
  },
- "stories_folded": 10,
+ "stories_folded": 9,
  "links_direct_pct": 100.0,
  "promo_filtered": {
   "shopping": 47,
-  "how to watch": 3
+  "how to watch": 1
  }
 }
