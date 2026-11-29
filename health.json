@@ -1,17 +1,16 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T11:56:15Z",
- "build_seconds": 33.3,
+ "built_utc": "2026-11-29T12:11:26Z",
+ "build_seconds": 44.2,
  "feeds": {
   "total": 459,
   "ok": 139,
   "empty": 0,
-  "failed": 4,
-  "skipped": 316,
+  "failed": 3,
+  "skipped": 317,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "Times of Israel",
    "Trending"
   ]
  },
@@ -22,14 +21,14 @@
    "multi_outlet": 3
   },
   "mideast": {
-   "items": 28,
+   "items": 29,
    "clusters": 19,
    "multi_outlet": 6
   },
   "world": {
-   "items": 90,
-   "clusters": 71,
-   "multi_outlet": 9
+   "items": 89,
+   "clusters": 72,
+   "multi_outlet": 10
   },
   "tech": {
    "items": 45,
@@ -47,8 +46,8 @@
    "multi_outlet": 2
   },
   "culture": {
-   "items": 57,
-   "clusters": 57,
+   "items": 56,
+   "clusters": 56,
    "multi_outlet": 0
   }
  },
@@ -61,15 +60,15 @@
   "count": 20,
   "by_section": {
    "World": 9,
-   "Middle East": 3,
-   "US": 8
+   "Middle East": 5,
+   "US": 6
   }
  },
  "stories_folded": 9,
  "links_direct_pct": 100.0,
  "promo_filtered": {
+  "shopping": 44,
   "betting picks": 1,
-  "shopping": 45,
   "how to watch": 1
  }
 }
