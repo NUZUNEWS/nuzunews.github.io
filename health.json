@@ -1,62 +1,24 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T11:41:54Z",
- "build_seconds": 72.1,
+ "built_utc": "2026-11-29T11:56:15Z",
+ "build_seconds": 33.3,
  "feeds": {
   "total": 459,
   "ok": 139,
   "empty": 0,
-  "failed": 319,
-  "skipped": 1,
+  "failed": 4,
+  "skipped": 316,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "404 Media",
-   "ABC News",
-   "ABC News Australia",
-   "AFP Sports",
-   "AP Business",
-   "AP Entertainment",
-   "AP Health and Science",
-   "AP News",
-   "AP Sports",
-   "AP Technology",
-   "ARTnews",
-   "AV Club",
-   "Africanews",
-   "Agence France-Presse",
-   "Ahram Online",
-   "Al Arabiya",
-   "Al Jazeera",
-   "Al Jazeera World",
-   "Al-Monitor",
-   "American Banker",
-   "Anadolu Agency",
-   "Arab News",
-   "Ars Technica",
-   "Artnet News",
-   "Asharq Al-Awsat",
-   "Associated Press",
-   "Associated Press World",
-   "Atlantic Council ME",
-   "Automotive News",
-   "Autosport",
-   "Axios",
-   "Axios Markets",
-   "Axios Technology",
-   "BBC Culture",
-   "BBC News",
-   "BBC Science and Health",
-   "BBC Sport",
-   "BBC Technology",
-   "BBC World",
-   "Bangkok Post"
+   "Times of Israel",
+   "Trending"
   ]
  },
  "sections": {
   "us": {
-   "items": 53,
-   "clusters": 44,
+   "items": 52,
+   "clusters": 43,
    "multi_outlet": 3
   },
   "mideast": {
@@ -80,8 +42,8 @@
    "multi_outlet": 3
   },
   "sports": {
-   "items": 39,
-   "clusters": 37,
+   "items": 40,
+   "clusters": 38,
    "multi_outlet": 2
   },
   "culture": {
@@ -106,8 +68,8 @@
  "stories_folded": 9,
  "links_direct_pct": 100.0,
  "promo_filtered": {
+  "betting picks": 1,
   "shopping": 45,
-  "how to watch": 1,
-  "betting picks": 1
+  "how to watch": 1
  }
 }
