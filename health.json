@@ -1,79 +1,83 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T16:10:58Z",
- "build_seconds": 15.9,
+ "built_utc": "2026-11-29T18:54:09Z",
+ "build_seconds": 86.3,
  "feeds": {
   "total": 459,
-  "ok": 438,
-  "empty": 20,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 436,
+  "empty": 22,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 139,
-  "failed_names": []
+  "direct_ok": 138,
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 104,
-   "clusters": 84,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 83,
+   "multi_outlet": 10
   },
   "mideast": {
-   "items": 104,
-   "clusters": 82,
-   "multi_outlet": 8
+   "items": 106,
+   "clusters": 78,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 94,
-   "clusters": 81,
-   "multi_outlet": 9
+   "items": 93,
+   "clusters": 82,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 89,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 88,
+   "clusters": 84,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 91,
-   "clusters": 79,
-   "multi_outlet": 8
+   "items": 92,
+   "clusters": 82,
+   "multi_outlet": 6
   },
   "sports": {
-   "items": 99,
-   "clusters": 81,
-   "multi_outlet": 14
+   "items": 98,
+   "clusters": 84,
+   "multi_outlet": 10
   },
   "culture": {
-   "items": 96,
-   "clusters": 93,
-   "multi_outlet": 2
+   "items": 100,
+   "clusters": 91,
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 16,
+  "left_out": [
+   "uk"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 7,
-   "US": 4,
-   "Business": 4,
-   "World": 5
+   "Middle East": 6,
+   "US": 5,
+   "Business": 3,
+   "World": 6
   }
  },
- "stories_folded": 37,
- "links_direct_pct": 26.4,
+ "stories_folded": 39,
+ "links_direct_pct": 27.0,
  "promo_filtered": {
-  "shopping": 268,
-  "not an article": 15,
-  "no headline": 29,
-  "promo publisher": 6,
-  "how to watch": 15,
-  "betting picks": 7,
-  "stock tips": 1,
-  "fantasy advice": 1,
-  "promo code": 8
+  "shopping": 249,
+  "not an article": 13,
+  "no headline": 31,
+  "how to watch": 8,
+  "fantasy advice": 3,
+  "promo publisher": 3,
+  "betting picks": 10,
+  "promo code": 7,
+  "puzzle answers": 1
  }
 }
