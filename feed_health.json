@@ -1858,5 +1858,9 @@
   "https://news.google.com/rss/search?q=%22doctors%20without%22%20OR%20%22middle%20east%22%20OR%20%22musk%E2%80%99s%20starlink%22%20OR%20%22west%20bank%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 1,
     "last_fail": 1795962384
+  },
+  "https://www.france24.com/en/middle-east/rss": {
+    "fails": 1,
+    "last_fail": 1795979276
   }
 }
