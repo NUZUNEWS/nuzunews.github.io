@@ -1,17 +1,56 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T12:41:21Z",
- "build_seconds": 39.9,
+ "built_utc": "2026-11-29T12:56:58Z",
+ "build_seconds": 76.2,
  "feeds": {
   "total": 459,
   "ok": 139,
   "empty": 0,
-  "failed": 1,
-  "skipped": 319,
+  "failed": 317,
+  "skipped": 3,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "Trending"
+   "404 Media",
+   "ABC News",
+   "ABC News Australia",
+   "AFP Sports",
+   "AP Business",
+   "AP Entertainment",
+   "AP Health and Science",
+   "AP News",
+   "AP Sports",
+   "AP Technology",
+   "ARTnews",
+   "AV Club",
+   "Africanews",
+   "Agence France-Presse",
+   "Ahram Online",
+   "Al Arabiya",
+   "Al Jazeera",
+   "Al Jazeera World",
+   "Al-Monitor",
+   "American Banker",
+   "Anadolu Agency",
+   "Arab News",
+   "Ars Technica",
+   "Artnet News",
+   "Asharq Al-Awsat",
+   "Associated Press",
+   "Associated Press World",
+   "Atlantic Council ME",
+   "Automotive News",
+   "Autosport",
+   "Axios",
+   "Axios Markets",
+   "Axios Technology",
+   "BBC Culture",
+   "BBC News",
+   "BBC Science and Health",
+   "BBC Sport",
+   "BBC Technology",
+   "BBC World",
+   "Bangkok Post"
   ]
  },
  "sections": {
@@ -21,14 +60,14 @@
    "multi_outlet": 4
   },
   "mideast": {
-   "items": 29,
-   "clusters": 19,
+   "items": 30,
+   "clusters": 20,
    "multi_outlet": 5
   },
   "world": {
    "items": 88,
-   "clusters": 67,
-   "multi_outlet": 12
+   "clusters": 68,
+   "multi_outlet": 11
   },
   "tech": {
    "items": 43,
@@ -41,8 +80,8 @@
    "multi_outlet": 3
   },
   "sports": {
-   "items": 41,
-   "clusters": 40,
+   "items": 39,
+   "clusters": 38,
    "multi_outlet": 1
   },
   "culture": {
@@ -59,16 +98,16 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 8,
-   "US": 6,
+   "World": 10,
+   "US": 4,
    "Middle East": 6
   }
  },
  "stories_folded": 8,
  "links_direct_pct": 100.0,
  "promo_filtered": {
-  "betting picks": 1,
   "shopping": 44,
-  "how to watch": 1
+  "how to watch": 1,
+  "betting picks": 2
  }
 }
