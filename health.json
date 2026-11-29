@@ -1,52 +1,54 @@
 {
  "version": "2.5.0",
- "built_utc": "2026-11-29T15:10:50Z",
- "build_seconds": 9.0,
+ "built_utc": "2026-11-29T15:25:57Z",
+ "build_seconds": 16.1,
  "feeds": {
   "total": 459,
-  "ok": 144,
-  "empty": 0,
-  "failed": 0,
-  "skipped": 315,
+  "ok": 439,
+  "empty": 19,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 52,
-   "clusters": 45,
-   "multi_outlet": 3
+   "items": 101,
+   "clusters": 84,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 32,
-   "clusters": 22,
-   "multi_outlet": 3
+   "items": 106,
+   "clusters": 83,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 91,
-   "clusters": 77,
-   "multi_outlet": 10
+   "items": 95,
+   "clusters": 82,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 42,
-   "clusters": 40,
+   "items": 85,
+   "clusters": 84,
    "multi_outlet": 1
   },
   "business": {
-   "items": 25,
-   "clusters": 18,
-   "multi_outlet": 4
+   "items": 91,
+   "clusters": 82,
+   "multi_outlet": 5
   },
   "sports": {
-   "items": 47,
-   "clusters": 44,
-   "multi_outlet": 3
+   "items": 100,
+   "clusters": 86,
+   "multi_outlet": 9
   },
   "culture": {
-   "items": 62,
-   "clusters": 61,
-   "multi_outlet": 1
+   "items": 97,
+   "clusters": 93,
+   "multi_outlet": 3
   }
  },
  "video_tiles": {
@@ -57,18 +59,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 3,
-   "US": 3,
-   "World": 11,
-   "Business": 3
+   "Middle East": 7,
+   "Business": 3,
+   "US": 5,
+   "World": 5
   }
  },
- "stories_folded": 9,
- "links_direct_pct": 94.3,
+ "stories_folded": 39,
+ "links_direct_pct": 26.7,
  "promo_filtered": {
+  "shopping": 283,
+  "sponsored": 2,
+  "promo publisher": 7,
+  "not an article": 14,
+  "how to watch": 14,
+  "no headline": 24,
+  "stock tips": 1,
   "promo code": 3,
-  "shopping": 187,
-  "betting picks": 2,
-  "promo publisher": 3
+  "fantasy advice": 1,
+  "betting picks": 2
  }
 }
