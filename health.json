@@ -1,81 +1,83 @@
 {
- "version": "2.5.0",
- "built_utc": "2026-11-30T01:57:48Z",
- "build_seconds": 27.8,
+ "version": "2.5.2",
+ "built_utc": "2026-11-30T02:11:18Z",
+ "build_seconds": 16.5,
  "feeds": {
   "total": 460,
-  "ok": 437,
+  "ok": 435,
   "empty": 22,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 3,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 137,
-  "failed_names": []
+  "direct_ok": 138,
+  "failed_names": [
+   "Eurosport",
+   "NBA.com",
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
    "items": 104,
    "clusters": 87,
-   "multi_outlet": 10
-  },
-  "mideast": {
-   "items": 102,
-   "clusters": 78,
-   "multi_outlet": 11
-  },
-  "world": {
-   "items": 95,
-   "clusters": 81,
    "multi_outlet": 9
   },
+  "mideast": {
+   "items": 101,
+   "clusters": 79,
+   "multi_outlet": 9
+  },
+  "world": {
+   "items": 101,
+   "clusters": 81,
+   "multi_outlet": 10
+  },
   "tech": {
-   "items": 85,
-   "clusters": 80,
-   "multi_outlet": 4
+   "items": 81,
+   "clusters": 79,
+   "multi_outlet": 2
   },
   "business": {
-   "items": 82,
-   "clusters": 80,
+   "items": 80,
+   "clusters": 78,
    "multi_outlet": 2
   },
   "sports": {
    "items": 100,
-   "clusters": 91,
-   "multi_outlet": 7
+   "clusters": 96,
+   "multi_outlet": 4
   },
   "culture": {
    "items": 97,
-   "clusters": 90,
-   "multi_outlet": 7
+   "clusters": 88,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 16,
-  "left_out": [
-   "uk"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
   "by_section": {
+   "US": 6,
+   "World": 7,
    "Middle East": 6,
-   "World": 6,
-   "US": 7,
    "Business": 1
   }
  },
- "stories_folded": 50,
- "links_direct_pct": 22.1,
+ "stories_folded": 49,
+ "links_direct_pct": 23.8,
  "promo_filtered": {
+  "shopping": 241,
+  "promo code": 2,
+  "how to watch": 7,
+  "not an article": 12,
   "no headline": 25,
-  "shopping": 214,
-  "how to watch": 10,
-  "puzzle answers": 2,
-  "not an article": 7,
-  "promo publisher": 2,
-  "promo code": 5,
-  "fantasy advice": 3,
-  "betting picks": 4
+  "promo publisher": 1,
+  "puzzle answers": 3,
+  "betting picks": 3,
+  "fantasy advice": 3
  }
 }
