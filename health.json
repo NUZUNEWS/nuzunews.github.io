@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-11-30T12:18:12Z",
- "build_seconds": 28.0,
+ "built_utc": "2026-11-30T12:33:16Z",
+ "build_seconds": 30.7,
  "feeds": {
   "total": 459,
-  "ok": 445,
-  "empty": 13,
-  "failed": 0,
+  "ok": 443,
+  "empty": 14,
+  "failed": 1,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 137,
-  "failed_names": []
+  "failed_names": [
+   "Wall Street Journal"
+  ]
  },
  "sections": {
   "us": {
-   "items": 96,
-   "clusters": 85,
-   "multi_outlet": 6
+   "items": 94,
+   "clusters": 86,
+   "multi_outlet": 5
   },
   "mideast": {
    "items": 100,
-   "clusters": 92,
+   "clusters": 93,
    "multi_outlet": 7
   },
   "world": {
-   "items": 101,
+   "items": 98,
    "clusters": 86,
-   "multi_outlet": 10
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 87,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 88,
+   "clusters": 86,
+   "multi_outlet": 2
   },
   "business": {
-   "items": 100,
-   "clusters": 81,
+   "items": 101,
+   "clusters": 83,
    "multi_outlet": 8
   },
   "sports": {
-   "items": 101,
-   "clusters": 89,
-   "multi_outlet": 8
+   "items": 98,
+   "clusters": 88,
+   "multi_outlet": 7
   },
   "culture": {
-   "items": 99,
-   "clusters": 97,
-   "multi_outlet": 2
+   "items": 100,
+   "clusters": 99,
+   "multi_outlet": 1
   }
  },
  "video_tiles": {
@@ -59,24 +61,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 2,
-   "World": 9,
-   "US": 5,
-   "Middle East": 4
+   "Business": 5,
+   "World": 8,
+   "US": 4,
+   "Middle East": 3
   }
  },
- "stories_folded": 24,
- "links_direct_pct": 25.9,
+ "stories_folded": 26,
+ "links_direct_pct": 24.2,
  "promo_filtered": {
-  "no headline": 27,
-  "shopping": 182,
-  "puzzle answers": 3,
-  "how to watch": 3,
+  "no headline": 19,
+  "shopping": 184,
+  "betting picks": 4,
+  "stock tips": 2,
+  "puzzle answers": 2,
   "sponsored": 1,
-  "fantasy advice": 1,
-  "stock tips": 1,
-  "betting picks": 1,
-  "not an article": 3,
-  "promo publisher": 1
+  "not an article": 5,
+  "how to watch": 5,
+  "promo code": 1,
+  "fantasy advice": 1
  }
 }
