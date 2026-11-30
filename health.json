@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-11-30T05:41:15Z",
- "build_seconds": 15.3,
+ "built_utc": "2026-11-30T05:56:16Z",
+ "build_seconds": 15.9,
  "feeds": {
   "total": 459,
-  "ok": 434,
-  "empty": 24,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 436,
+  "empty": 22,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 102,
-   "clusters": 80,
-   "multi_outlet": 11
+   "items": 100,
+   "clusters": 82,
+   "multi_outlet": 10
   },
   "mideast": {
    "items": 102,
-   "clusters": 80,
-   "multi_outlet": 14
+   "clusters": 82,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 88,
-   "clusters": 78,
-   "multi_outlet": 9
+   "items": 94,
+   "clusters": 81,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 93,
-   "clusters": 78,
-   "multi_outlet": 8
+   "items": 90,
+   "clusters": 81,
+   "multi_outlet": 5
   },
   "business": {
-   "items": 86,
-   "clusters": 76,
-   "multi_outlet": 8
+   "items": 85,
+   "clusters": 73,
+   "multi_outlet": 7
   },
   "sports": {
    "items": 100,
-   "clusters": 90,
-   "multi_outlet": 7
+   "clusters": 88,
+   "multi_outlet": 10
   },
   "culture": {
-   "items": 98,
-   "clusters": 89,
-   "multi_outlet": 8
+   "items": 97,
+   "clusters": 90,
+   "multi_outlet": 6
   }
  },
  "video_tiles": {
@@ -57,22 +59,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 8,
+   "US": 5,
+   "World": 8,
    "Business": 2,
-   "World": 7,
-   "Middle East": 3
+   "Middle East": 5
   }
  },
- "stories_folded": 50,
- "links_direct_pct": 21.2,
+ "stories_folded": 48,
+ "links_direct_pct": 22.2,
  "promo_filtered": {
-  "no headline": 24,
-  "shopping": 239,
+  "shopping": 275,
   "puzzle answers": 1,
   "promo publisher": 2,
-  "how to watch": 8,
-  "not an article": 6,
-  "fantasy advice": 1,
-  "promo code": 1
+  "not an article": 8,
+  "how to watch": 3,
+  "sponsored": 1,
+  "no headline": 25,
+  "horoscope": 1,
+  "fantasy advice": 1
  }
 }
