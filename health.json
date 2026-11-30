@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-11-30T12:03:13Z",
- "build_seconds": 28.6,
+ "built_utc": "2026-11-30T12:18:12Z",
+ "build_seconds": 28.0,
  "feeds": {
   "total": 459,
   "ok": 445,
   "empty": 13,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 137,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 95,
-   "clusters": 86,
+   "items": 96,
+   "clusters": 85,
    "multi_outlet": 6
   },
   "mideast": {
    "items": 100,
-   "clusters": 85,
-   "multi_outlet": 10
+   "clusters": 92,
+   "multi_outlet": 7
   },
   "world": {
-   "items": 99,
+   "items": 101,
    "clusters": 86,
-   "multi_outlet": 8
+   "multi_outlet": 10
   },
   "tech": {
-   "items": 83,
-   "clusters": 81,
-   "multi_outlet": 2
+   "items": 87,
+   "clusters": 83,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 102,
-   "clusters": 83,
+   "items": 100,
+   "clusters": 81,
    "multi_outlet": 8
   },
   "sports": {
    "items": 101,
-   "clusters": 88,
-   "multi_outlet": 9
+   "clusters": 89,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 100,
-   "clusters": 99,
-   "multi_outlet": 1
+   "items": 99,
+   "clusters": 97,
+   "multi_outlet": 2
   }
  },
  "video_tiles": {
@@ -61,24 +59,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 3,
-   "World": 8,
-   "Middle East": 4,
-   "US": 5
+   "Business": 2,
+   "World": 9,
+   "US": 5,
+   "Middle East": 4
   }
  },
- "stories_folded": 25,
- "links_direct_pct": 26.2,
+ "stories_folded": 24,
+ "links_direct_pct": 25.9,
  "promo_filtered": {
-  "no headline": 22,
-  "shopping": 248,
+  "no headline": 27,
+  "shopping": 182,
   "puzzle answers": 3,
-  "how to watch": 2,
-  "betting picks": 1,
-  "stock tips": 1,
+  "how to watch": 3,
   "sponsored": 1,
-  "promo publisher": 1,
+  "fantasy advice": 1,
+  "stock tips": 1,
+  "betting picks": 1,
   "not an article": 3,
-  "fantasy advice": 1
+  "promo publisher": 1
  }
 }
