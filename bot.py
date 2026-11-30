@@ -2901,9 +2901,10 @@ def why_promo(raw_title, source=""):
 # "Biggest stories - yesterday" (the user's notes of 26 Nov 2026):
 #   shopping       - deal lists and deal posts: "I found 39 Black Friday tech deals actually worth
 #                    shopping", "... drops to $60 for Black Friday", "The 36 best gifts for dads",
-#                    buying guides ("Best Power Banks (2026): My Picks After Testing Over 100").
+#                    buying guides ("Best Power Banks (2026): My Picks After Testing Over 100"),
+#                    price-led "cheaper than" posts and "dupes" guides (2.5.1).
 #                    A news story ABOUT the shopping days (spending, shoppers, retailers, scams,
-#                    workers) stays.
+#                    workers, "a familiar Black Friday ritual returns") stays.
 #   not an article - membership, subscribe, donate, newsletter, login, shop and account pages;
 #                    archive, topic and stock-quote pages; 404 pages.
 #   no headline    - nothing left once the " - Publisher" tail is dropped ("- The New York Times"),
@@ -2926,21 +2927,28 @@ _NZ_DEAL_STRONG = re.compile(
     r"|\bdeals (&|and) steals\b|\bmornings deals\b|\bgift deals\b"
     r"|\bcoupons?( codes?)?:"
     r"|\b(lowest|best)[- ](seen |ever )?prices? (of the year|ever|yet)\b|\bnew price lows?\b|\blowest[- ]seen prices?\b"
-    r"|\b(best|top|favou?rite|perfect|editor[- ]approved|last[- ]minute|\d+\+?)\b[^.?!|]{0,40}\bgifts (for|to buy|under)\b|^gifts for\b"
+    # (2.5.2: a count of one to three digits - "50 gifts for teens", not "collects 10,000 gifts for foster children")
+    r"|\b(best|top|favou?rite|perfect|editor[- ]approved|last[- ]minute|(?<![\d,.])\d{1,3}(?!\d|[,.]\d)\+?)\b[^.?!|]{0,40}\bgifts (for|to buy|under)\b|^gifts for\b"
     r"|\b(\d+|ten|five|six|seven|eight|nine|twelve|fifteen|twenty) best [^.?!|]{1,40} (to buy|you can buy|to own)\b"
     r"|\bbest [^.?!|]{1,50} (of|for) (january|february|march|april|may|june|july|august|september|october|november|december) 20\d\d\b"
     r"|\bbest to (shop|buy)\b|\bgifts? under [$£€]\d|\b(give|gave) as gifts?\b|\bwhere to buy [^.?!|]{0,30}\bgifts?\b"
     r"|\b(our|my|the|\d+) (favou?rite|best|top)\b[^.?!|]{0,40}\bgifts?\b"
     r"|\b(drops?|dropped|falls?|fell|down) to [$£€]\d[\d,.]*\b[^.?!|]{0,20}\b(at|on) (amazon|walmart|best buy|target|newegg|costco|b&h)\b"
     r"|\b(amazon|walmart|best buy)['’]?s? (new )?all[- ]time low\b|\bshop the (best|edit|look|trend|sale)\b"
-    r"|^(the )?(\d+ )?(very )?best\b[^|]{0,90}\((19|20)\d\d\)|^which\b[^|]{0,40}\bto buy\b[^|]{0,60}\((19|20)\d\d\)",
+    r"|^(the )?(\d+ )?(very )?best\b[^|]{0,90}\((19|20)\d\d\)|^which\b[^|]{0,40}\bto buy\b[^|]{0,60}\((19|20)\d\d\)"
+    # NUZU 2.5.1: a price-led "cheaper than" post ("The $749 ABS Cyclone RTX 5060 Gaming PC Is More Powerful
+    # AND Less Expensive Than the Steam Machine" - not "$5 billion ...") and "dupes" guides ("Thuma Dupes: ... (2026)")
+    r"|^(the |this |a |an )?[$£€]\s?\d+([,.]\d+)*(?![\d,.])(?!\s?(k|m|bn|million|billion|trillion)\b)[^.?!|]{0,80}"
+    r"\b(less expensive|cheaper|more affordable) than\b"
+    r"|\bdupes?\b[^|]{0,90}\((19|20)\d\d\)|\b(best|cheap|cheaper|affordable)\b[^.?!|]{0,40}\bdupes\b",
     re.I)
 # A story ABOUT the shopping days is news: these words keep it.
 _NZ_NEWS_WORDS = re.compile(
     r"\b(shoppers?|consumers?|retailers?|retail sales|spending|spent|economy|economic|economists?|analysts?|survey|study|"
     r"workers?|strikes?|protests?|unions?|scams?|scammers?|fraud|warns?|warning|police|officials?|lawmakers?|ftc|"
     r"regulators?|lawsuit|sues|sued|investigation|parents|spot|safety|crowds?|stampede|tariffs?|inflation|futures|"
-    r"wall street|earnings|layoffs?|commentary|opinion|analysis|behind|researchers?|interest rates?|frenzy|playbook)\b"
+    r"wall street|earnings|layoffs?|commentary|opinion|analysis|behind|researchers?|interest rates?|frenzy|playbook|"
+    r"rituals?|traditions?|despite)\b"     # 2.5.1: "a familiar Black Friday ritual returns despite weeks of online deals"
     r"|\bhits? (a |an )?(new |20\d\d |record |all[- ]time )?highs?\b|\brecord (levels?|highs?|spending|numbers|turnout)\b"
     r"|\b(new )?(report|research|data|poll)\b[^.?!|]{0,20}\b(finds?|found|shows?|showed|says|reveals?)\b"
     r"|\b(finds?|found|shows?|says),? (a |new )?(report|research|data|poll)\b", re.I)
@@ -2971,6 +2979,19 @@ _NZ_NOT_DEALS = re.compile(
     r"oil|gas|energy|mining|minerals?|transfer|contracts?|plea|settlement|tax|debt|loans?|bonds?|sponsorship|shirt|"
     r"broadcast|media rights|signings?|free[- ]agents?|labou?r|government|china|russia|ukraine|iran|israel|eu|nato|"
     r"trump|biden|president|minister|congress|senate|white house|parliament|leaders?|talks)\b", re.I)
+# NUZU 2.5.2: who the deals touch, or what they earn - "Black Friday Deals and Holiday Sales Are Big Money
+# for Influencers", "Black Friday deals enticing Americans after Thanksgiving". Unlike the news words above,
+# these never save a headline that a deal-list or deal-post test also catches ("influencer-approved" no).
+_NZ_DEALS_NEWS = re.compile(
+    r"\b(influencers?|americans|bargain hunters|watchdogs?)\b(?![-’']\w)"
+    r"|\b(comparable|same[- ]store) sales\b|\bsales growth\b", re.I)
+
+
+def _nz_about_deals(t):
+    """NUZU 2.5.2: True for a news story about the deals named by the words just above."""
+    return bool(_NZ_DEALS_NEWS.search(t)) and not (
+        _NZ_DEAL_STRONG.search(t) or _NZ_FIRST_PERSON.search(t) or _NZ_DEAL_LIST.search(t)
+        or _NZ_EVENT_SHOP.search(t))
 
 
 def _nz_deals(head):
@@ -2979,6 +3000,8 @@ def _nz_deals(head):
     if _NZ_DEAL_STRONG.search(t):
         return True
     if _NZ_NEWS_WORDS.search(t):
+        return False
+    if _nz_about_deals(t):                   # NUZU 2.5.2
         return False
     if _NZ_EVENT.search(t) and (_NZ_DEAL_WORD.search(t) or _NZ_EVENT_SHOP.search(t) or _NZ_FIRST_PERSON.search(t)):
         return True
@@ -2992,8 +3015,9 @@ def _nz_shopping_news(head):
     "Four in five Black Friday deals are duds, research finds" - but not when a deal test
     above also fires ("I've spent two weeks with ... one of the best early Black Friday deals")."""
     t = head or ""
-    return bool(_NZ_NEWS_WORDS.search(t)) and not (
+    return (bool(_NZ_NEWS_WORDS.search(t)) and not (
         _NZ_DEAL_STRONG.search(t) or _NZ_FIRST_PERSON.search(t) or _NZ_DEAL_LIST.search(t))
+    ) or _nz_about_deals(t)                  # NUZU 2.5.2: "... Are Big Money for Influencers"
 
 
 _NZ_PAGE_NAMES = re.compile(
@@ -3015,7 +3039,8 @@ _NZ_PAGE_MARKS = re.compile(
     r"|\ball news (&|and) analysis about\b|:\s*latest news$|^(video\.? )?latest news bulletin\b"
     r"|\bstock (price|quote)\b[^|]{0,20}\||\|[^|]{0,60}\bstock quote\b|\bstock price, (news|quote)\b"
     r"|\bstock quote (price|and)\b|\bstock quotes$|^news archives? for\b|\bnews archive for\b"
-    r"|\bdeliver(ed)? to your inbox\b|\bshop top picks\b|^join our\b",
+    r"|\bdeliver(ed)? to your inbox\b|\bshop top picks\b|^join our\b"
+    r"|\s[-–—|:]\s*page \d{1,4}$",      # 2.5.2: a paged section listing ("Science - Page 5")
     re.I)
 _NZ_STORE_SOURCE = re.compile(r"\b(store|shop|bookstore)$", re.I)     # "F1 Store", "NBA Store", "... - Shop"
 _NZ_PAGE_TAIL = re.compile(r"\b(log ?in|login|sign in|sign up|subscribe|newsletters?)$", re.I)   # short titles only
@@ -10575,7 +10600,7 @@ try:
     _nz_dir = [(_nz_u, _nz_st) for _nz_u, (_nz_st, _nz_nm) in _nz_fl if _nz_u in _NZ_DIRECT_URLS]
     _nz_items = [it for _nz_s in SECTION_CLUSTERS for cl in SECTION_CLUSTERS[_nz_s]["combined"] for it in cl]
     _nz_health = {
-        "version": "2.5.0",
+        "version": "2.5.2",
         "built_utc": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "build_seconds": round(_nz_time.time() - _NZ_T0, 1),
         "feeds": {"total": len(_nz_fl), "ok": _nz_by.get("ok", 0), "empty": _nz_by.get("empty", 0),

@@ -1,75 +1,56 @@
-NUZU NEWS 2.5 - UPLOAD TO GITHUB (made with Argus 1.0.3, 27 November 2026)
-===========================================================================
+NUZU NEWS 2.5.2 - UPLOAD TO GITHUB (made with Argus 1.0.3, 29 November 2026)
+=============================================================================
 
-WHAT IS IN THIS FOLDER (only the files that changed; everything else on GitHub stays as it is)
-  bot.py                         NUZU's builder (2.5 - everything 2.4 does, plus the junk filter)
-  version.json                   2.5.0
-  CHANGELOG.md                   what changed, 2.5.0 at the top
-  README.md                      the site's read-me (builds every 15 minutes)
-  .github\workflows\refresh.yml  the refresh workflow: builds every 15 minutes
-  HOW TO INSTALL.txt             this note (do not upload it)
+WHAT IS IN THIS FOLDER (upload these three over 2.5.1)
+  bot.py               NUZU's builder: 2.5.1 plus the fixes below
+  version.json         2.5.2
+  CHANGELOG.md         what changed, 2.5.2 at the top
+  HOW TO INSTALL.txt   this note (do not upload it)
+  README.md and .github\workflows\refresh.yml stay as 2.5 made them. If 2.5 is not on GitHub
+  yet, upload 2.5 first (ALL PROJECTS FOLDER\NUZU Desktop Folder\NUZU 2.5 - upload to GitHub),
+  then these three. 2.5.2 already holds everything in 2.5.1.
 
-WHAT CHANGED (your notes of 26 November)
-  1. No deal lists. "I found 39 Black Friday tech deals actually worth shopping", the other
-     deal posts ("... drops to $60 for Black Friday") and buying guides ("Best Power Banks
-     (2026): My Picks After Testing Over 100") no longer show. News ABOUT Black Friday stays:
-     "Rising interest rates fail to dampen Black Friday sales frenzy", "Four in five Black
-     Friday deals are duds, research finds" (2.4 hid those two; 2.5 shows them).
-  2. Only articles. "Membership" (the warontherocks.com/membership-2/ link), subscribe, donate,
-     newsletter, login, shop and account pages, and archive, topic and stock-quote pages are
-     left out.
-  3. Every headline has words. "- The New York Times" and other items that are only the
-     publisher's name, or one or two words, are left out. The feeds carry no real headline for
-     them (checked on 650 such items), so there is nothing to recover.
-  4. A calmer pace: a build every 15 minutes (2.4: every 10).
-  Measured on exactly the same recorded news (26 Nov): the 2.4 page showed 30 such items (20 deal
-  posts, 5 non-article pages, 5 without a headline - your three examples among them); the 2.5
-  page shows 0. Every removal was read by eye so no real news is lost, and the build log lists
-  every item left out, so a wrong removal is easy to spot.
-  Untouched: nuzu-bundle.js, sw.js, manifest.json, .well-known, twa-manifest.json and every
-  Play Store file.
+WHAT CHANGED
+  1. News ABOUT the deals shows again. An older shopping rule still hid these real stories:
+       The New York Times  "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
+       CBS News            "Black Friday deals enticing Americans after Thanksgiving"
+       Reuters             "Bargain hunters beat the sunrise to Black Friday deals"
+       WBKB                "Watchdog says Amazon Black Friday sales aren't real deals"
+       CNBC                "Best Buy reports comparable sales growth of 6.1%, highest in five years"
+     Influencers, Americans, bargain hunters, watchdogs and a store's sales growth now mark a
+     news story, but never when the same headline is also a deal list or a deal post.
+  2. Big gift numbers are news. RNZ's "Auckland teen collects 10,000 gifts for foster
+     children" and "Disneyland Paris volunteers wrapped 8,000 gifts for kids in hospitals" were
+     taken for gift guides. "50 gifts for teens" is still left out.
+  3. Paged listings out. "Science - Page 5", "All Obituaries - Page 10", "Just In News | Page 1"
+     (a section, topic or author page, not an article) no longer show. One was on the page today.
+  Deal lists and shopping guides still go.
 
 HOW TO UPLOAD
   1. Open https://github.com/NUZUNEWS/nuzunews.github.io
-  2. Add file > Upload files. Drag in bot.py, version.json, CHANGELOG.md and README.md from this
-     folder. Commit message, for example: "NUZU 2.5". Commit changes.
-  3. Still on GitHub, open the folder .github, then workflows. Add file > Upload files. Drag in
-     refresh.yml from this folder's .github\workflows folder (it replaces the old one).
-     Commit changes.
-  4. Actions tab > refresh > Run workflow (this starts the new loop at once).
+  2. Add file > Upload files. Drag in bot.py, version.json and CHANGELOG.md from this folder.
+     Commit message, for example: "NUZU 2.5.2". Commit changes.
+  3. Nothing more is needed: the refresh run picks up the new bot.py at its next build (within
+     15 minutes). To start at once: Actions tab > refresh > Run workflow.
 
-CHECK (about 20 minutes after step 4)
-  - https://nuzunews.github.io/health.json shows "version": "2.5.0".
-  - The Science, Tech & Health section shows no "... Black Friday deals" lists.
-  - Actions tab: the refresh run shows "Build 2" about 15 minutes after "Build 1".
+CHECK (about 20 minutes after the upload)
+  - https://nuzunews.github.io/health.json shows "version": "2.5.2".
 
-YOUR QUESTION: IS THE PACE OK? (measured on the live site, 27 Nov)
-  Every 10 minutes worked: 98 site builds in the last 20 hours, all successful; 0 feeds failed;
-  no "too many requests" (429) answers. But it ran close to the edges. GitHub Pages allows about
-  10 builds an hour (2.4 made 6-7, plus the old daily-content.yml at 00:05 UTC). Each build makes
-  about 500 requests (327 of them to Google News) from GitHub's shared addresses, which Google can
-  slow down or block when many bots use them; one site (Harvard Business Review) did answer 429
-  to a test build from this PC today. Every 15 minutes means 4 builds an hour and a third fewer
-  requests (about 2,000 an hour instead of 3,000), and the news is at most about 15 minutes old.
-  Nothing shows a ban. Conditional requests ("only send it if it changed") were measured and not
-  added: only 4 of 25 feeds support them, Google News not at all.
-
-TESTED ON THIS PC (27 November 2026)
-  - A real build with live feeds: 60 seconds, 459 feeds (448 ok, 11 empty, 0 failed), all 140
-    direct outlet feeds OK, no junk on the page (an earlier test build got the one 429 above).
-  - Same recorded news as 2.4: BREAKING ticker 20 news stories (0 sports/culture/tech), 0
-    stories repeated across sections, about 25-28% of Read links open the outlet directly.
-  - Contrast: 0 failing text elements on desktop and phone, dark and light, with and without
-    video (8 runs, about 3,100 text elements each). The feature checks give the same results as
-    2.4's; the only console messages are the old harmless "navigator.vibrate" notices.
-  - Hidden-page pause still works (the silent tiles pause, the heard one plays on).
-  - Argus's own NUZU tests pass on this bot.py: nuzu_holds_the_heard_video,
-    nuzu_and_party_portal_first_visit, only_nuzu_news_remembers.
+TESTED ON THIS PC (29 November 2026, on these exact files)
+  - Every recorded feed item of 21, 26, 27, 28 and 29 November (140,362 items, eight
+    recordings, the six earlier ones and two from today) went through 2.5.1 and 2.5.2. Only
+    the stories above are kept now (9 items), and 79 paged listings are left out now. Nothing
+    else changed. Every one of those headlines was read. None is a deal list.
+  - A real build with live feeds: 154 seconds, 459 feeds (436 ok, 23 empty, 0 failed), 139 of
+    the 140 direct outlet feeds had news (one was empty, none failed), health.json 2.5.2. 711
+    headlines on the page, with no deal lists, non-article pages or empty headlines. Every
+    item it left out that earlier test builds had not seen was read (8: three paged listings,
+    five deal lists).
+  - Argus's own NUZU test passes on this bot.py: nuzu_holds_the_heard_video.
   - bot.py passes the Python 3.11 check GitHub needs (0 problems).
-
-STILL YOURS TO DECIDE (nothing was deleted)
-  daily-content.yml still builds and pushes once a day at 00:05 UTC; it is on 2.4's cleanup list.
-
-UNTIL YOU UPLOAD
-  Argus 1.0.3 works with NUZU as it is live now; this upload changes which items the page shows
-  and how often it rebuilds, nothing else.
+  - 29 made-up headlines checked: "Influencer-approved Black Friday deals" and "Black Friday
+    deals for Americans: TVs from just $199" stay out, the five stories above stay in.
+  - The page's look did not change (only which items it lists), so 2.5's contrast and feature
+    checks still hold.
+  Untouched: nuzu-bundle.js, sw.js, manifest.json, .well-known, twa-manifest.json and every
+  Play Store file.

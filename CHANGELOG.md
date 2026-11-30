@@ -1,5 +1,33 @@
 # NUZU NEWS - changelog
 
+## 2.5.2 - 29 November 2026 (made with Argus 1.0.3)
+
+- **More news about the deals back.** An older shopping rule still hid stories ABOUT Black
+  Friday deals: The New York Times' "Black Friday Deals and Holiday Sales Are Big Money for
+  Influencers" and CBS News' "Black Friday deals enticing Americans after Thanksgiving" show again, and so
+  do Reuters' "Bargain hunters beat the sunrise to Black Friday deals", "Watchdog says Amazon
+  Black Friday sales aren't real deals" and "Best Buy reports comparable sales growth of 6.1%".
+  Influencers, Americans, bargain hunters, watchdogs and a retailer's sales growth now mark a
+  news story - never when the headline is also a deal list or a deal post.
+- A news story with a big count of gifts (RNZ's "Auckland teen collects 10,000 gifts for foster
+  children") is no longer taken for a gift guide; "50 gifts for teens" still is.
+- Deal lists and shopping guides still go ("The best Black Friday TV deals").
+- **Paged listings out.** A section, topic or author page's "page N" ("Science - Page 5",
+  "All Obituaries - Page 10", "Just In News | Page 1") is not an article and no longer shows.
+- health.json says 2.5.2.
+- Files: `bot.py`, `version.json`, `CHANGELOG.md` (README.md and refresh.yml are 2.5's).
+
+## 2.5.1 - 28 November 2026 (made with Argus 1.0.3)
+
+- **Real news back.** AP's "Before sunrise at Macy's, a familiar Black Friday ritual returns
+  despite weeks of online deals" shows again (2.4 showed it; 2.5 took it for a deal post).
+  A ritual, a tradition or a "despite" now marks a news story about the shopping days.
+- **Two more kinds of deal post out.** A price-led "cheaper than" post ("The $749 ABS Cyclone
+  RTX 5060 Gaming PC Is More Powerful AND Less Expensive Than the Steam Machine") and "dupes"
+  buying guides ("Thuma Dupes: Japanese Joinery Bed Frames That Stack Up (2026)").
+- health.json says 2.5.1.
+- Files: `bot.py`, `version.json`, `CHANGELOG.md` (README.md and refresh.yml are 2.5's).
+
 ## 2.5.0 - 26 November 2026 (made with Argus 1.0.3)
 
 - **Junk out.** Deal lists, deal posts and buying guides ("I found 39 Black Friday tech deals
