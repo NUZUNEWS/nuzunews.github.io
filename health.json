@@ -1,54 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-11-30T06:41:16Z",
- "build_seconds": 15.9,
+ "built_utc": "2026-11-30T06:56:17Z",
+ "build_seconds": 15.7,
  "feeds": {
   "total": 459,
-  "ok": 435,
-  "empty": 22,
+  "ok": 434,
+  "empty": 23,
   "failed": 1,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
   "failed_names": [
-   "The Guardian US"
+   "MIT Technology Review"
   ]
  },
  "sections": {
   "us": {
-   "items": 106,
-   "clusters": 87,
-   "multi_outlet": 11
+   "items": 97,
+   "clusters": 88,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 107,
-   "clusters": 80,
-   "multi_outlet": 14
+   "items": 103,
+   "clusters": 79,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 94,
-   "clusters": 81,
-   "multi_outlet": 10
+   "items": 97,
+   "clusters": 82,
+   "multi_outlet": 9
   },
   "tech": {
-   "items": 89,
-   "clusters": 80,
+   "items": 91,
+   "clusters": 81,
    "multi_outlet": 7
   },
   "business": {
-   "items": 85,
-   "clusters": 77,
-   "multi_outlet": 6
+   "items": 89,
+   "clusters": 79,
+   "multi_outlet": 8
   },
   "sports": {
    "items": 99,
-   "clusters": 89,
+   "clusters": 90,
    "multi_outlet": 9
   },
   "culture": {
-   "items": 96,
-   "clusters": 87,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 90,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -59,22 +59,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
+   "World": 6,
    "Middle East": 6,
-   "US": 6,
-   "World": 5,
-   "Business": 3
+   "US": 4,
+   "Business": 4
   }
  },
- "stories_folded": 42,
- "links_direct_pct": 22.5,
+ "stories_folded": 39,
+ "links_direct_pct": 22.1,
  "promo_filtered": {
-  "shopping": 274,
-  "puzzle answers": 1,
+  "no headline": 27,
+  "shopping": 219,
+  "betting picks": 2,
+  "not an article": 8,
+  "how to watch": 3,
+  "puzzle answers": 2,
   "promo publisher": 2,
-  "not an article": 7,
-  "no headline": 24,
-  "sponsored": 1,
-  "how to watch": 4,
-  "fantasy advice": 1
+  "fantasy advice": 1,
+  "sponsored": 1
  }
 }
