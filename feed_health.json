@@ -1768,8 +1768,8 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 118,
-    "last_fail": 1796079137
+    "fails": 119,
+    "last_fail": 1796083634
   },
   "https://www.france24.com/en/sport/rss": {
     "fails": 0,
@@ -1862,5 +1862,9 @@
   "https://www.france24.com/en/middle-east/rss": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://consequence.net/feed/": {
+    "fails": 1,
+    "last_fail": 1796083632
   }
 }
