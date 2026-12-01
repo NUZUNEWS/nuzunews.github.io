@@ -1768,16 +1768,16 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 126,
-    "last_fail": 1796137427
+    "fails": 127,
+    "last_fail": 1796141925
   },
   "https://www.france24.com/en/sport/rss": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1796141923
   },
   "https://www.france24.com/en/americas/rss": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1796141927
   },
   "https://www.france24.com/en/rss": {
     "fails": 0,
@@ -1870,5 +1870,9 @@
   "https://www.france24.com/en/europe/rss": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://www.france24.com/en/asia-pacific/rss": {
+    "fails": 1,
+    "last_fail": 1796141925
   }
 }
