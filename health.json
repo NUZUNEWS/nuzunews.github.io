@@ -1,55 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-01T00:07:27Z",
- "build_seconds": 27.1,
+ "built_utc": "2026-12-01T00:22:29Z",
+ "build_seconds": 28.3,
  "feeds": {
   "total": 460,
-  "ok": 455,
+  "ok": 456,
   "empty": 3,
-  "failed": 2,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 137,
-  "failed_names": [
-   "Consequence",
-   "Times of Israel"
-  ]
+  "direct_ok": 138,
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 103,
-   "clusters": 83,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 76,
+   "multi_outlet": 13
   },
   "mideast": {
-   "items": 102,
-   "clusters": 83,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 84,
+   "multi_outlet": 8
   },
   "world": {
    "items": 97,
-   "clusters": 87,
-   "multi_outlet": 8
+   "clusters": 85,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 83,
-   "clusters": 81,
-   "multi_outlet": 2
+   "items": 87,
+   "clusters": 86,
+   "multi_outlet": 1
   },
   "business": {
-   "items": 93,
-   "clusters": 81,
-   "multi_outlet": 10
+   "items": 96,
+   "clusters": 83,
+   "multi_outlet": 8
   },
   "sports": {
    "items": 100,
-   "clusters": 91,
+   "clusters": 90,
    "multi_outlet": 7
   },
   "culture": {
-   "items": 96,
-   "clusters": 86,
-   "multi_outlet": 10
+   "items": 95,
+   "clusters": 84,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -62,23 +59,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
-   "Middle East": 2,
-   "World": 6,
-   "Business": 5
+   "US": 10,
+   "World": 3,
+   "Business": 4,
+   "Middle East": 3
   }
  },
- "stories_folded": 38,
- "links_direct_pct": 26.3,
+ "stories_folded": 35,
+ "links_direct_pct": 26.7,
  "promo_filtered": {
-  "shopping": 171,
-  "no headline": 15,
-  "betting picks": 7,
-  "not an article": 12,
-  "how to watch": 6,
+  "shopping": 147,
+  "no headline": 16,
+  "not an article": 10,
   "sponsored": 1,
-  "fantasy advice": 1,
-  "puzzle answers": 1,
-  "promo code": 2
+  "puzzle answers": 2,
+  "betting picks": 8,
+  "promo code": 4,
+  "how to watch": 8,
+  "fantasy advice": 1
  }
 }
