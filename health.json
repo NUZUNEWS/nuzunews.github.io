@@ -1,51 +1,53 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-02T21:43:50Z",
- "build_seconds": 19.1,
+ "built_utc": "2026-12-02T21:58:49Z",
+ "build_seconds": 18.5,
  "feeds": {
   "total": 460,
   "ok": 458,
   "empty": 1,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 103,
-   "clusters": 86,
+   "items": 99,
+   "clusters": 85,
    "multi_outlet": 8
   },
   "mideast": {
-   "items": 98,
-   "clusters": 79,
-   "multi_outlet": 11
+   "items": 99,
+   "clusters": 80,
+   "multi_outlet": 15
   },
   "world": {
-   "items": 90,
-   "clusters": 85,
-   "multi_outlet": 2
+   "items": 94,
+   "clusters": 86,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 90,
-   "clusters": 86,
+   "items": 89,
+   "clusters": 85,
    "multi_outlet": 2
   },
   "business": {
    "items": 102,
-   "clusters": 80,
-   "multi_outlet": 6
+   "clusters": 79,
+   "multi_outlet": 9
   },
   "sports": {
    "items": 101,
-   "clusters": 85,
-   "multi_outlet": 13
+   "clusters": 86,
+   "multi_outlet": 12
   },
   "culture": {
-   "items": 99,
-   "clusters": 90,
+   "items": 97,
+   "clusters": 88,
    "multi_outlet": 7
   }
  },
@@ -75,25 +77,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 3,
-   "US": 8,
-   "World": 1,
-   "Middle East": 8
+   "Business": 5,
+   "US": 6,
+   "World": 2,
+   "Middle East": 7
   }
  },
- "stories_folded": 27,
- "links_direct_pct": 31.8,
+ "stories_folded": 28,
+ "links_direct_pct": 32.3,
  "promo_filtered": {
   "no headline": 18,
-  "promo publisher": 2,
-  "not an article": 18,
+  "promo publisher": 3,
   "shopping": 11,
-  "how to watch": 7,
-  "betting picks": 7,
-  "fantasy advice": 3,
+  "not an article": 19,
+  "how to watch": 9,
   "promo code": 1,
-  "sponsored": 1,
   "stock tips": 1,
-  "lottery results": 1
+  "fantasy advice": 2,
+  "lottery results": 1,
+  "sponsored": 1,
+  "betting picks": 6
  }
 }
