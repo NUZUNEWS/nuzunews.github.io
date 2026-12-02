@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-02T22:58:51Z",
- "build_seconds": 19.7,
+ "built_utc": "2026-12-02T23:13:49Z",
+ "build_seconds": 18.6,
  "feeds": {
   "total": 460,
   "ok": 458,
   "empty": 1,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 90,
-   "clusters": 80,
-   "multi_outlet": 4
-  },
-  "mideast": {
-   "items": 101,
-   "clusters": 82,
-   "multi_outlet": 13
-  },
-  "world": {
-   "items": 94,
-   "clusters": 82,
-   "multi_outlet": 6
-  },
-  "tech": {
-   "items": 89,
+   "items": 93,
    "clusters": 80,
    "multi_outlet": 5
   },
-  "business": {
-   "items": 109,
+  "mideast": {
+   "items": 99,
+   "clusters": 84,
+   "multi_outlet": 10
+  },
+  "world": {
+   "items": 96,
    "clusters": 87,
    "multi_outlet": 7
   },
-  "sports": {
-   "items": 100,
-   "clusters": 95,
+  "tech": {
+   "items": 90,
+   "clusters": 83,
    "multi_outlet": 4
   },
+  "business": {
+   "items": 108,
+   "clusters": 87,
+   "multi_outlet": 8
+  },
+  "sports": {
+   "items": 100,
+   "clusters": 91,
+   "multi_outlet": 8
+  },
   "culture": {
-   "items": 99,
-   "clusters": 90,
-   "multi_outlet": 6
+   "items": 98,
+   "clusters": 87,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -77,23 +79,22 @@
   "by_section": {
    "Business": 5,
    "US": 3,
-   "Middle East": 8,
-   "World": 4
+   "Middle East": 7,
+   "World": 5
   }
  },
- "stories_folded": 24,
- "links_direct_pct": 31.5,
+ "stories_folded": 21,
+ "links_direct_pct": 31.3,
  "promo_filtered": {
-  "no headline": 21,
-  "shopping": 9,
-  "promo code": 3,
+  "shopping": 12,
+  "promo code": 5,
+  "not an article": 11,
   "stock tips": 1,
-  "not an article": 13,
-  "how to watch": 10,
-  "fantasy advice": 4,
-  "promo publisher": 2,
+  "how to watch": 9,
   "betting picks": 7,
-  "sponsored": 1,
-  "lottery results": 1
+  "no headline": 19,
+  "promo publisher": 2,
+  "fantasy advice": 4,
+  "sponsored": 1
  }
 }
