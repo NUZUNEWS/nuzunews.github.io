@@ -1,6 +1,260 @@
 {
-  "today_date": "2026-12-01",
+  "today_date": "2026-12-02",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Nvidia\u2019s Huang Accused of \u2018Willful Blindness\u2019 by US Lawmakers - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 9,
+        "lead_ts": 1796198582
+      },
+      {
+        "title": "Massive Southern California storm unleashes mudslides and widespread flooding - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AP",
+        "n_sources": 4,
+        "lead_ts": 1796194380
+      },
+      {
+        "title": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown - ABC News",
+        "link": "https://abcnews.com/US/wireStory/supreme-court-weighs-assault-weapons-bans-major-amendment-138590367?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 2,
+        "lead_ts": 1796199976
+      },
+      {
+        "title": "Warren Buffett\u2019s $160 billion fortune: Here\u2019s where it\u2019s expected to go - NewsNation",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXdxQzFlb0VLb0NqaTBuRVpwcFF5MmlTNXJIT0ZIdHctbnNDZkRlc0ZRbEFOVDh1RGdtSWlyd0xyN2F2WWpUTFF5d0FudjI0ZkxLbmRYVWhZMkVsV2tZQkVnU2ZMMXpmV0pvamYxM0p2ejI3SnZtUnJSc2w4cTBzctIBhgFBVV95cUxNVnozTzdlajBFNWlHUXJadGozcEh2U3Y4MWNXSVNqa0J5ekRJOUR1SDJuZ0wyMmlpM09OeHZmNXRxVHVVUEZRb28tY3VZWXRUbHVLemp4STFpNXgtcnBIVF9za0VNOUh0cmNPSkhpRlRBM1g2bUFRNjZuM0llYlhNRXFQWTAwdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NewsNation",
+        "n_sources": 2,
+        "lead_ts": 1796191795
+      },
+      {
+        "title": "Key milestones in Warren Buffett's life as a billionaire investor - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UdEgxeUVVSXBqd0hNX21kTU5mOGFlYzM0QU1IUWRkbGZIUDNDc2hSQnNJOEczWWpzUzRFd2tRNTFqVXJUV1l1ZmFBb3BpeHBCSW5jczlUMDE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1796190018
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Lebanese Gov't Faces Test Over Hezbollah Explosives Case - Yemen Online",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xN01zaEVJYkxKSEdpME1hblowY2VmWWswRzQ0RHV4Z2JUVWh2X1NZajdYTFNZY3Q1TUJmTlVuS3FRaW96UTBQdmJzc2E5N3dnTHdZ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yemen Online",
+        "n_sources": 5,
+        "lead_ts": 1796201350
+      },
+      {
+        "title": "Israel dismantles six West Bank settler outposts after wave of attacks - Al Arabiya English",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFE0VG5nYUMySXBDWDRUWDJCeWVrY21tTFN3dVh1STF2QURWSTYxMEZVVll1c0VYUTg3Mkh4WldXT2FMYzk3V25SRDc1eDBxNXdLSHNMaEd5OGI5SWpCRlZSdDlJWHNrNnVxbl9RTlBCQTRpV2g5REJNZEVYcWVaZExFY0FxRlN5TlFfVzQ2Q01BZVYxZV9JcWxGem4wQXpaVEpuY0FUOHR4MmlCYUZ1Q2dMTEN2aXJJTlRRUUVpVUQ3d2JYRGt30gHMAUFVX3lxTE9rUU4zb1VTQlgxRzlhb1Z6eEhTdERqbnQ4c0RDNTNuemlQUFphZ2FVQjR0blY5YmYxbEhGZVkxTWI2dC1yb1o4UW9fSlhTVndncXBsb2Etc0lUd0NPMTg2Vi1ORVFlVmNLU0E0M3FMYUxRcHV0X3BDNlh0QXVhOHpoeHNPa3BCNWR6bEJnRzBiR0N3QzlPTzF1bDJqM1RSVXNuSElwM2JnU0xURE9zS0l3ank2Q3BmaVVBRkkwMlI5Mks0N3J6anI1U2M4bg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Arabiya",
+        "n_sources": 5,
+        "lead_ts": 1796200620
+      },
+      {
+        "title": "Israeli opposition leader on the verge of forming new government - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTERFVVRpcDFvNzdpM2h6RjZCeS0zc2tFcjBiRG0zVHFiLUp1YkxCOFkxekE0d2JESVJxRHRIWEdKaEhxaC14eTNCZzYtM2JhOXJMbW1BUjlLeU41MkVrUW1ramRvRWhmYkhsdFNGTkNhWGVDWXRqYW10a0R4MGtLQ3poY0hMU0p0TXExdXA2NUhkWVRmbEozM21wOXdtUGpzOFFvZXo4akFXTWZJdXJPdGl3ZHdKeDYyQUJ3Skw5SlFLSkRNbWxtc1hlV2RiQmwyZnQ1dg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1796201112
+      },
+      {
+        "title": "United Nations accuses Israel of committing war crimes in Lebanon - CBS News",
+        "link": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 3,
+        "lead_ts": 1796198412
+      },
+      {
+        "title": "Kurdish leader says agreement reached with Baghdad to protect Kurdish rights - Arab News",
+        "link": "https://www.arabnews.com/middle-east/kurdish-leader-says-agreement-reached-with-baghdad-to-protect-kurdish-rights-3014863?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Arab News",
+        "n_sources": 2,
+        "lead_ts": 1796201448
+      }
+    ],
+    "world": [
+      {
+        "title": "Massive Ukraine drone attack kills at least three people in Russia, authorities say - France 24",
+        "link": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "France 24",
+        "n_sources": 4,
+        "lead_ts": 1796199566
+      },
+      {
+        "title": "Pentagon says China recently tested a space weapon - AP News",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGUxQURiSTIzZlZzTEZIZk9YQS1HbThQakFBNjRGUUhsSktPbVZYaWdRaHZjTmJqNDVyWDhaVk9rQ0R3LWVqZml5V28xQ2hVQzctWEFkU0pycmZNbFRUeXdZQmtwOGZvOXVzZkdrR2dPeWU4bm9Kc2h0YW1tT2dfclFCbDZEN1dyZFpZSGRIdUREU0JkZExDRU1ZQzZhV2M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AP",
+        "n_sources": 3,
+        "lead_ts": 1796199900
+      },
+      {
+        "title": "Kim Jong-un\u2019s Beijing entourage signals economy and geopolitics top Pyongyang\u2019s agenda - South China Morning Post",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3376552/kim-jong-uns-beijing-entourage-signals-economy-and-geopolitics-top-pyongyangs-agenda?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SCMP",
+        "n_sources": 2,
+        "lead_ts": 1796202016
+      },
+      {
+        "title": "Malaysia military officers suspected of smuggling tonnes of drugs - CNA",
+        "link": "https://www.channelnewsasia.com/asia/malaysia-military-officers-suspected-smuggling-tonnes-drugs-6598921?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNA",
+        "n_sources": 2,
+        "lead_ts": 1796201984
+      },
+      {
+        "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage - France 24",
+        "link": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "France 24",
+        "n_sources": 2,
+        "lead_ts": 1796159022
+      }
+    ],
+    "tech": [
+      {
+        "title": "AI tool that can detect heart attack a decade in advance approved for NHS use - Sky News",
+        "link": "https://news.sky.com/story/ai-tool-that-can-detect-heart-attack-a-decade-in-advance-approved-for-nhs-use-13619026?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky News",
+        "n_sources": 3,
+        "lead_ts": 1796192580
+      },
+      {
+        "title": "The Gaia space telescope has made an extraordinary map of our galaxy - New Scientist",
+        "link": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "New Scientist",
+        "n_sources": 2,
+        "lead_ts": 1796202125
+      },
+      {
+        "title": "Climate Change Could Alter Coffee Taste and Aroma - \uc870\uc120\uc77c\ubcf4",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS2xRMTFxTGJrUU11NnY0QUkxQWowZ1ItMGRqZDVWNThNRE92b195a3EzcVZMRWdQeDgxMHhtSmxHVlFKcGlaY3Ric3N6V3JkYVVHbEVMYmx4bVFSdTZ2MTdPdnd2cUp4bV8yWHQ0REVTX3pHNmRKc1hJckhubmoxQ25kd3lmVjdq?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "\uc870\uc120\uc77c\ubcf4",
+        "n_sources": 2,
+        "lead_ts": 1796188906
+      },
+      {
+        "title": "Recon: Sara Brenner to take over as acting FDA commissioner; Shionogi to buy out antifungal partner F2G for up to $1.55B - RAPS",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNnJMdXhuWnk5U0ZpZ3FzeTM3YUk1TFBuLWlialBEczRYVXlGd25BTk9JQ2dYSl80VHlBOWNnRk13R1owdVp1YlYtdHlZNlI2dWY5YS1haW0xY3Q0dXN0cWRTOFZrQXp6c0tSQWcwa1RhYmRVSUZXS3p4cVhQYVZTaWZNYnFCLUhiT2ZMNzZUSUw4QmRTaHltYzlxLUhXaERLUVBsWC1lMTAxS1FfZnFRMHpjSHhEU21yR0VaTHV4LTVucjhLZHhESElaNGc4RllUc21scGVFd1F6Mm1Cb2I2dF83QWl0dTQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "RAPS",
+        "n_sources": 2,
+        "lead_ts": 1796156340
+      }
+    ],
+    "business": [
+      {
+        "title": "US lawmakers hit out at Jensen Huang over alleged spy links - Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 8,
+        "lead_ts": 1796199300
+      },
+      {
+        "title": "Asian stocks mostly rise after a tech-led rebound on Wall Street - The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaHdhbUZ6U3VYZktEbkdJbWFTZVFlR3JYdWJTQ2FTSmhJN19peUh5eHJ0aS1MRG8tV1BkVnp5NzFoV1c4WWF5bHRJZU5hTDBuX0hRQmdTbnJlcHl2WHZqZmpGLURvdFFOZHI2N0ZGNFVkYlNpbWhyUTVza0lWTWpIT2NadFNTMUoyNTl3anVqYU1MWFphOVZJQlk2aDNpY1kwZ2lmMXZsVmRDMXlQRkhmV1dxTmM3Y0FHaUhZMmhhQVBjV0Y1NXFKUEFjcE5JZFg2X2RUZkh6TjR1Wjd0V1RFNVZR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Globe and Mail",
+        "n_sources": 8,
+        "lead_ts": 1796197950
+      },
+      {
+        "title": "Amazon to Deploy Faster AI Chip That Competes With Cerebras - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU19Bd0dmN3BFT28tM2tMYl80S011aDZPWTR5Q0xCdktwQWhYdEs3Yk1BbFRXY3BmM3RwTlc0X3dZTDJ0TGlEUlFHMWYxdXNOMzNyWnZSUTFZYnVCVkN3SU9Yb0QtY3ZIY2ZGUVhta3phbl9aX2l0RnB3cXdna1NxZHprc29fUmRXRHNvWnRiMTFWMjE2Rm9Ja1VTbXJ3YUlLSjYxVEVUQWlJTWVrNkZN?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 4,
+        "lead_ts": 1796159170
+      },
+      {
+        "title": "Watch Key Takeaways From Jensen Huang\u2019s House Testimony - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLU5Ta2tSbGcyNTAwZU1sMXlvUnlfckU4TThvT1FXbFJDWWNKa3lwX2dfbjVHQ2sxclYwT1p3T1A0RzQ1ZEhIeDQwTUViSUZmUmxtX014cGJwMUpuRkNlOHBJQUJhaXVLNWtlZFVJSU83V19PYkVyNkw3dFQ5QTU1Q1Q1MGg4YkVrZjlqTER5dVJ4LXE2c2dhV3ZwTG40SWZ5Qk5tLVZ1dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1796199124
+      },
+      {
+        "title": "Fidelity Fund Manager Turns Bullish on Stocks, US Hyperscalers - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmNGcWpYdFgxdHJveU9Mc184Y19ZZC1wYS1TY3RVOFE5aERzcUpsSjdidWpCWE9XVzdkYTVLcEVQeHBVREpyajd5MGFtWnVHdjR6YXFRQzl2WnJaVWZYdk83WWw2dGhFUHJGWG96d2dfUm5oS0dRdlFPWVh6RUVaZGFWUFl0bE96aWJlT3dETFYzSnduRHU4Z3RJLWdDZ1BGcDU5NGZLcEsydUxlVkpjcGZR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1796182380
+      }
+    ],
+    "sports": [
+      {
+        "title": "Man Utd news: Why were United fans demanding Wilcox's exit? - BBC",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSFdiajZuZGJtVDdTVDBMT1lGb0RKaFNTNkhneWFBdjU4YUk1akY5RG90R0ptM2dxNDh1VjFabmRCTjBiT1NoNWtpZEhobjJ4a0w2VWNyR2tORG11UVdMNG9mOGRpT0tlbjUxRW1EOXVmYldHdUw1RkxjdV9rMDBXV2ZoRG9HbDVuQmNnMlh2alZiYnJzNkpNYkE4VHlucFNuWG1XTkZlNjNVSTNWZDFIdzJ2LXZoSUktXzZlaXE5M3BWclZJdHNoVTRiZGdjVERyTy1zRXU4ajFfQUhiaUxoRENNcUNXVjFoMDQwQzd2bHBTQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 5,
+        "lead_ts": 1796201368
+      },
+      {
+        "title": "Football index, links to All-Big Central, county and postseason awards - Yahoo Sports",
+        "link": "https://sports.yahoo.com/high-school-sports/articles/football-index-links-big-central-085507418.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1796201707
+      },
+      {
+        "title": "Coventry 2-0 Ipswich: BBC Sport analysis of Premier League fixture - BBC",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWmplSTVyVDRCMjNuamNDaE40emw0Y2ZqanJaUk9mVlg1cnFVYVFWbHEwYnM0ME9ZLU5VcnNrX2Rldkx1X1Z2RU1qbnptZ3IwOUdIUjFRZ3hQRDBuQWJLSEdGNnVYeFlmN3VXM2hJdjM1cjllcjNqQmtzNjVJS3lqcVRQMHlFbE5UVnBFaHktenJQV2R6UW44N1g2SmlFeDN4Vm1ra0JKUE16MTZ6X3g0X0ljTldiUDR1aTgzQWJTUGxja1p0V2tlelNybmdTMzhIOTFnTTVrNTRmOGNZTEJ2M1A3VkQ4Z2VMLUtOdEtZX2daUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1796198194
+      },
+      {
+        "title": "NBA roundup: Clippers take down Suns to end 7-game skid - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUM5Ti1OaHFhVldfUHNMTmVQSEhnaXNkTjNDVldpd2x0Q1FRc2lFOTJPMlJSdTV5OFIyeGRndlZVNndKOGdRWjVLU0l6N2FYQjhfcGdjSGZfT1FTZEpodEFqejlCNDRYMVc0V0NyeXJiZDJpaTJ1NkIzSHlsUTBBdW5HV01tb3NFM0FMMnNFdjBCNzU4cGk5aWJNSUxPZThV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 2,
+        "lead_ts": 1796197500
+      },
+      {
+        "title": "Where the Panthers stand in NFL power rankings going into Week 13 - Panthers Wire",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWU5BWXN1MjhJZnNOeFduZDhiV281V2VvbGFzc0Ewa1pXbEVmdk1xU05SUlQ1VTFBbEU4X0ZCMWExUlNRN3V2YWRveEx1STYzSV9rMXNvc3dZTVBtVGdaSjdCRUFMRVNZUXFKVmNjZS1pYW94RVhQT1c0Z0RkYVlkUzhLWFQ5XzR1WEJyUUtHRlFCZXdfVGtCYXJuUG1NMzJFV2J2MVVUVUltVjF0VE9jNHZKUjM3UU1NS2lqdmpnRkI0MWtiQVFobDBR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Panthers Wire",
+        "n_sources": 2,
+        "lead_ts": 1796157000
+      }
+    ],
+    "culture": [
+      {
+        "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93 - CBS News",
+        "link": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 4,
+        "lead_ts": 1796172852
+      },
+      {
+        "title": "\u2018South Park\u2019 Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped - Deadline",
+        "link": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 3,
+        "lead_ts": 1796186521
+      },
+      {
+        "title": "Michael Caine \u2018blew bloody doors off\u2019: charming, complex and very colourful | Hollywood - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOWhFNTVMLTZVZTVxVEthSm1pekJ0NDNicXdNa18xNl9fMW15RnRybHFRZ1MtWnFRcHZobEhXeWtCX0pGQVU0NlJxX3pieWlIb1lZSlB1Q19jV2Jrcklwc2thYWl6b1VHWjZMbk5laTVsaTRtLWRObm9hbkZYVHhZYmxwQXNZLXgxYklZZnBKSjhPYk5YSHdDdTJtV3M0cHZkdWwzZGs4cmZ1aUc2QjVtSXhTVGhZalFMMl9YVm1mUER4NE9WcUJyUWxBajlfWEw1TjNJeklabV9jclJVbGVRcdIB5gFBVV95cUxOSmFabUdzMUF5RUpRYXFMVDhlV25tN0tSTThCamxESmgwM3Y3M0l5SnBjc0Y2dElESE5jLXlBLVBZU1dNcG5WbzBsdVFqbFYtb09fQVQxTU9JcXo5bmE5blpuWjNPN2c3MS01VDB1NUlPbnROVGlvN0JtVC1veWwyYUdYMFA1N0h0ZVFKYkVtZVluR3p0QzNEUGhobUUwYXM5dmdiNi04RlNWOHl4R19Kb2FfYjN0NWcyc2dudVQyelZzYTFkb3VodnJKTEp5a2E4R3FJek5TcC1KUllHQlREejNRbmJ4dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Hindustan Times",
+        "n_sources": 2,
+        "lead_ts": 1796201861
+      },
+      {
+        "title": "Shah Rukh Khan\u2019s \u2018King\u2019 Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE) - Variety",
+        "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Variety",
+        "n_sources": 2,
+        "lead_ts": 1796193600
+      },
+      {
+        "title": "Reviews: What Do the Critics Think of Inter Alia on Broadway? - Playbill",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzlTVVFpOTRqd2ltdlZmY2JtbExSU2xjcjM5TlR2ZFJiQ01KVjNUWVh4QWk4NmRDNjgyRGhEUzNVNEtoYmZGWER2ODRCeGlHSFgwS01UcS01T3lyNDdwU2hNSmpXMXkzZFZGWkZuem9yalJIeUM1UGxPTVdjZmdfREk3bENhZWk1ZE85b1pKTGR3UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Playbill",
+        "n_sources": 2,
+        "lead_ts": 1796185860
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy - The Washington Post",
@@ -258,267 +512,6 @@
         "source": "AV Club",
         "n_sources": 4,
         "lead_ts": 1796126750
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Spain's right wing heads for power as S\u00e1nchez resigns as Socialist Party leader - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 13,
-        "lead_ts": 1796047216
-      },
-      {
-        "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o, the Galician conservative poised to lead Spain after election win - Euronews",
-        "link": "https://www.euronews.com/2026/11/30/alberto-nunez-feijoo-the-galician-conservative-poised-to-lead-spain-after-election-win?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 12,
-        "lead_ts": 1796045694
-      },
-      {
-        "title": "Pedro S\u00e1nchez, Spain\u2019s left-wing anti-Trump, is ousted in national election - The Washington Post",
-        "link": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 12,
-        "lead_ts": 1796012215
-      },
-      {
-        "title": "Spain's conservative leader Feijoo mum on coalition plans after election win - The Hindu",
-        "link": "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 11,
-        "lead_ts": 1796010284
-      },
-      {
-        "title": "Jensen Huang faces high-risk testimony. Here\u2019s who\u2019s helping him win over lawmakers. - The Washington Post",
-        "link": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 11,
-        "lead_ts": 1796005265
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Eisenkot and Netanyahu meet to discuss Israel's unity government - Middle East Eye",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ24zczBCVzJKd0pOa1VhaURHbTYwQ2xBcUc4SzRkUUpka21kQ2VNZWdvcUx5Rk42WmxCUUV6RXJmcTdCSk1zbGIzc0ZVWWlZTW5fRTYzd3lpbk92bWZaYjVNdGdzZERDaE8tb01LcWdNeVNhNjRnRmlCbWpZM2RxcTQzRW04d2NuSktFRVdDVXFycFdKdzRRNEYtQ3NyRk02dDFfUXpoc25nOVBES2FwNTRoNGRiUWQ0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ME Eye",
-        "n_sources": 9,
-        "lead_ts": 1795999080
-      },
-      {
-        "title": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives - New York Times",
-        "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 9,
-        "lead_ts": 1795998926
-      },
-      {
-        "title": "Israel unity government talks collapse as Netanyahu and Eisenkot fail to agree - Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0d1M2NYYTFFSlBoUjJMd2dQcnZWdzBtcGxBY2o0bzBPNkltU0NhVUZBM1FadEp2czFzMWsyNmdOQjZzb2pzTGMxRVEtZFlXcEFIeE45X0llbnlaekR6Vmt6UjVqMzdMalR3ajM3Mi01eTVPRUJGN1JkVmE3NU0wSGJLa2RfZWptNWlhazFRWkJkNnBmZFVHWHdYSHBuR0gtbFFSemZwcGdxV1REQUxBenhXNU0yNHJXcTlrU2c3a9IB0gFBVV95cUxNTmZrakVYRWk2bDAyT2x1YnpseHZDNS1UdlFrdGRfTnowSVFDMC1oOXAzVVlaV2xuTUlVTm1iUlNUSkQtRTY0bnlVcmRPWG1ncXd4MGZDNTJ4SEh5RWE2NlhsdklDUXU1cFZneUREN3NORHROTW9FdFVtWG5xRWxIdDhVUkxZYVJfeG1Fb3RkZ3VzVFRLREdsNDBRU2pHUHZpSDZfTjZlT0JlaG0xbnFRZU1zTVVUZW9Lb29yUE1iUHFZSldRTW5XYkROck8xZVd4blE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gulf News",
-        "n_sources": 8,
-        "lead_ts": 1796004110
-      },
-      {
-        "title": "Israel approves limited deployment of international force in Gaza - The Washington Post",
-        "link": "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 7,
-        "lead_ts": 1796081892
-      },
-      {
-        "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government - The Jerusalem Post",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GX2YtdFlLVWx3cjlab0tmbmxZdGdDUnZseUphNm1KV0VhVW1sMlI5S2ZFeXNDbzFQNnE0ZVppTUU4NzY0Qy1VS1NES0owMGhyWVMyOWdRWllnQnVaajZvblV1dmYtWHFvVzJycWtPTzlSVG5BMjBNUUEtRWYxUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Jerusalem Post",
-        "n_sources": 7,
-        "lead_ts": 1796037396
-      }
-    ],
-    "world": [
-      {
-        "title": "Conservatives, far-right victorious in Spain's election - CBS News",
-        "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 10,
-        "lead_ts": 1795996637
-      },
-      {
-        "title": "Spain's conservatives and far right head for power, after eight years of  S\u00e1nchez - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 9,
-        "lead_ts": 1796034573
-      },
-      {
-        "title": "Spain: Right and far right parties win legislative elections - France 24",
-        "link": "https://www.france24.com/en/video/20261130-spain-right-and-far-right-parties-win-legislative-elections?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "France 24",
-        "n_sources": 9,
-        "lead_ts": 1796033481
-      },
-      {
-        "title": "Spain\u2019s conservatives win election, expected to rule with far right - Daily Maverick",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZFZPTDA1bURRVklxeDkwWjgzR3J4dnVVWERIdURKY1oxdUdEdWhUTW1GWURubmk3X1V3aDJOeXFhZkdfZlZHSzZaUDlyOXdCRU03aXJUR0hkZHdPSkpKUXhhYndLVWEyX2tfVWVOa0dmMTViSWw5TjVKOFltOW83bmpHT0dYb01sb2QteWdiRl8tSzIyOGRwSEx2V1FwajF1Q01YMURUekI5ZzBhbkxta0VxOExsMlNjb05WRnk1WnlpdGdES2dfU3B1eXVlN3QweUFTWmxTYmJYdW50b1JjWDhrUzdPc0Y0UlBXaFhJNU1NdDZBOFFneUxNUmhVRVNoLURXSFI1dGhGVWplVl82Mmh0Rk9VdWZZNUphMzZOeXJ1dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Daily Maverick",
-        "n_sources": 9,
-        "lead_ts": 1796006723
-      },
-      {
-        "title": "Conservative and far-right parties win Spain\u2019s national election, defeating S\u00e1nchez - AP News",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 9,
-        "lead_ts": 1795999500
-      }
-    ],
-    "tech": [
-      {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 7,
-        "lead_ts": 1796018535
-      },
-      {
-        "title": "Apple signs AP, BBC, CNN and other publishers to feed news into Siri AI - MLQ.ai",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3ZXcHA5QXNSQWQzZENmeTN2TzhkQVUyVHpZT0JSeEU3ek16QVNGT3dNdGZaUXA4T3VJc1llRXQ1VVBYNEFEVkEtLS1PenBMVzJMTlFwd1AteTVrQWd3WnJZV1VCc2ZQTFBYZ3hEUTFoV1VKSkFkVks2TUhJWnRmMHFwQnM1NzBYME1PZlFTSTh1Mmkt?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "MLQ.ai",
-        "n_sources": 5,
-        "lead_ts": 1796050894
-      },
-      {
-        "title": "Pakistani and 2 Chinese astronauts return to Earth after China\u2019s first space mission with foreigner - \u671d\u65e5\u65b0\u805e",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MUkdwNWxTc0UwUmxNYlVxYjlrNi02Y2NIaDFZemVuYjNINk55azVwV2J4b2VSX2lLdGh2a1dBUTRfNFJWeGN0bkNFWXgyeURpRHlybjJn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "\u671d\u65e5\u65b0\u805e",
-        "n_sources": 5,
-        "lead_ts": 1796015880
-      },
-      {
-        "title": "Trump calls Jensen Huang 'brilliant guy,' compares him to Babe Ruth - The Hill",
-        "link": "https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hill",
-        "n_sources": 5,
-        "lead_ts": 1796011195
-      },
-      {
-        "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false' - Al-Monitor",
-        "link": "https://www.al-monitor.com/originals/2026/11/spacex-says-report-iran-used-starlink-attack-us-forces-patently-false?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al-Monitor",
-        "n_sources": 5,
-        "lead_ts": 1795999642
-      }
-    ],
-    "business": [
-      {
-        "title": "White House downplays security risk of Jensen Huang\u2019s affair as the Nvidia CEO heads to Capitol Hill - Daily Herald",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNHFqNzdQSk56dHItNm1DQ05oYWlndXU1Uno5bC1ONTJ3TUx3Y3dCblpGck9QQzdHd3FPUkJNLXQ0MWR0dkR3Ql9RT0ZfbGZOZHc5cmNWNE95bTNxZlFjamtHT2NsNXdsNFlOZXF3MUZTXzVDVGJQRVA2MkNNU1ZWMDZaYTE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Daily Herald",
-        "n_sources": 10,
-        "lead_ts": 1796042672
-      },
-      {
-        "title": "White House downplays security risk of Jensen Huang\u2019s affair as the Nvidia CEO heads to Capitol Hill - The Press Democrat",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVhiejNsZkFQVlllbzI1T3VxSkRIODEzTlUxRlF0a2xFUENhRUdxeHUwQ3R5YnItdVdiVnhWR25mLTd4VU8zV2lSY05GNnlBNDRocU9veWlWRDNsektENTRNcmM5WVFlYkRvbW5HOHBuZHdJSHp3YU9wbjBmN0ZUWUs4dFhRSjg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Press Democrat",
-        "n_sources": 10,
-        "lead_ts": 1796042611
-      },
-      {
-        "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy - The Guardian",
-        "link": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 10,
-        "lead_ts": 1796040600
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang heads to Capitol Hill to testify amid questions of security risks - WJAR",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVBEUlRnVHFxQW1vSmZac1RMd2pqUHJWNkxvRnhDbDNoeG9JNXRHQlYzMExtMlJlODI5MkxwSUxUXzF6ZVRtaDd4clU5ak5uWGhxd1FYVndkbzRLQUZMR1h3d2lSSHBFSjc2WHk3M3gwWC1WMGIxSTRHXy1PeWpKelFxS0Y3TWNJcGRBbzF6NTc4NmFhakRmWk1RNTRnbTlMYWtXV0U4VTdHeTlWdHFLZ2RzZW15N0VQMDBNdWZ3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WJAR",
-        "n_sources": 10,
-        "lead_ts": 1796040475
-      },
-      {
-        "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 9,
-        "lead_ts": 1796031499
-      }
-    ],
-    "sports": [
-      {
-        "title": "Vikings waive former 49ers wide receiver Jauan Jennings after Week 12 game - NBC Sports Bay Area & California",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFhwWWdRWGdtZzBVSWxrNGpJenFud2R4VDQ1aXNKSmFSNHJFZEJfanZfOUYyUGtHc3FVd3dycmhaM2g0MjdSNGo2WHFEMWhnUnRzUGZIYlJQQ0JSNU5ZTVFEYlFBZUxLLUw3SnNDUXZRTzlTdVNISGtEQW5CXzFDOFkweFIwUGJxTmFWNWtUeDEyR2NRai0waFg3a01zWXdDUjN0T9IBrAFBVV95cUxNeDVXT3dxRHU3YURLb1RJa2dINmw1dVlrWVdDYzU5Qk1fR0pjWjBuTWdpNWZaX2JuZWVXZlBfV3QxaWZwcGZnYWZSTlA0RDFMQ2JRTDRUVzZER1dXalNNN19KSnluZExhcURjZEVoajUxQUFMME1rQ3BhWkk2UGh4Q0RtYkNpem92bUV5MGV0OTMweUtDcktnZEZ2cXJoRkJqUFFuM05aNHBvLXBC?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC Sports",
-        "n_sources": 5,
-        "lead_ts": 1796079987
-      },
-      {
-        "title": "F1 Daily: Antonelli Wins 10th Grand Prix and Dunne Takes F2 Championship Lead - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2g1LWtqeURYdnQ4UzVaU0ZMc05kMFczdWl4N0puSVE3WFJvZ0JIbmVobFdzamZ5VEMySFRvWHlscFBuYzI1TWZaV1RPbXVrMW5fR1doRXdYanlNVmF6b2hLZ0I1S05kLXhuaVgtY2I0a0ptS1BUOHNOanRUMHk0SnpCbXZBQ3M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1796031631
-      },
-      {
-        "title": "Vikings Waive Jauan Jennings After Disappointing Minnesota Stint - SuaraGarut.ID",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jNDlIdG4tRWpqY2xUYzVBaTUwczJEYkNESDZVZmZ6Z18tNkRuSHdObzlkSW9HQ1R4dTlQQXQwMGlyUGtmQ0dQVGZZNjVIeHEzWklWUVhNeVpRQkM3LTZuQzc0RQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "SuaraGarut.ID",
-        "n_sources": 4,
-        "lead_ts": 1796079420
-      },
-      {
-        "title": "Dodgers reportedly add starting pitcher Clay Holmes on 2-year, $34M deal - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYzFCajVkMnN2ckMweWZ1U0lyYWtfLXZuLURjem1UbjA1ZEljU0JpUGlxMGdQSEZhRWNaNDFFRnd6dllpYXREc0o1c2t2XzEwell1N0J4dVNnTlFVQ2ZhaDNYNnlVLXQ4Wk1IeThMOW11WW1fenFIR09vQ01jYzRrTThuRzBxb3RYVEJZZXlKYkMyRDl3RDAxazRnRUNVTmhhY3BEVndIS3lXMXpHMkIxSmFWRDNMQXRWbGc0a3U1REFZN2xJNWxUOHRyOTkyYnFIaXc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 4,
-        "lead_ts": 1796076694
-      },
-      {
-        "title": "A new report has provided behind-the-scenes details on Rayan Cherki's shock omission from the matchday squad as Manchester City battled to a controversial 2-2 draw with Arsenal at the Emirates Stadium. - Yahoo Sports",
-        "link": "https://sports.yahoo.com/soccer/articles/report-provided-behind-scenes-details-102000286.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 4,
-        "lead_ts": 1796034000
-      }
-    ],
-    "culture": [
-      {
-        "title": "All The Winners From The Fashion Awards 2026 - Vogue",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nczdqNzJOamlGZXRlZjc5azZQNmJpNkNoYkpwMlgycDM1b1hDWW5Ndkl6MHBRTVl5aTQzakwtYWhxS0NUdW44MnZLa3QzbHA0bG16eXNjNU1NRVp5dUtCVzZ1X0NhYmlvc0x3bUVNQmptakU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Vogue",
-        "n_sources": 3,
-        "lead_ts": 1796079466
-      },
-      {
-        "title": "Chanel\u2019s Matthieu Blazy Scoops Designer of the Year at Fashion Awards in London - WWD",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUVMQ0hFVlQzTnN2UFVFemQ3NmYzMW8tMnFrQnd5ZjNFLVBZVGlDVlFiVVR2Qmxic2ppQWJ2dkpXcWdZd1R4bHVtWHFBMnNQMUI0Q0NMWG96S1E1ZmFwS0Q5eU5YMHpEVl82ZnRta2RiSDRrR2h2YW5PdG5IMXZ0bl80NVkxd3FvOGpfWjBuYTg0cGkyeEJ3elU2V2dWbVkx?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WWD",
-        "n_sources": 3,
-        "lead_ts": 1796077800
-      },
-      {
-        "title": "Fashion Awards 2026: Stars on the red carpet in pictures - BBC",
-        "link": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 3,
-        "lead_ts": 1796075253
-      },
-      {
-        "title": "Record-Breaking Warner Bros. Films Chiefs Officially Moving To Netflix - IMDb",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90X2pHS29JLWtVQThrcm5UR0ZZcDhLQUdNdkd4Ylpncmg2MjFLUWsxWllrUm9xLUNuZ3pJU2UybTdLZDM0dHVyOUIyX2ZTUE4zQ3dFbXIwRlJ5dlMzc3FTaVF3bnhDTU0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "IMDb",
-        "n_sources": 3,
-        "lead_ts": 1796069401
-      },
-      {
-        "title": "Mike Love, the Beach Boys singer of classic hits like \u201cSurfin\u2019 U.S.A.\u201d and \u201cFun, Fun, Fun,\u201d has died at 85. He was a crucial part of the group\u2019s tight harmonies and contributed lyrics to classic songs, though he earned the ire of fans by repeatedly suing his bandm - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZzNtN1IwOU1Ka0drbkJXSFVrRjB4WE1xNUxUS095SXlxUjVGWFBjandtM0dETmhLUkpFQWxRbmxkNFZPeEFlWk8tVGM4NlA0NWVUSmowU1pBNnJxSE5oNmI4b2hPZ25aVkpoVmxOTjBOLVdndzFHLVlpdXZfWkJyM0JpMzI3NzZNc0RZdGJ2RlpLWVhSamZBQlR3a3RMUW9sLWVXeGo4QkRJdTVJVTB5Wmdyd3M2bnVacDZSTjVOcUdaMVNWS2ZHR3dvVEk4SHZvTHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 3,
-        "lead_ts": 1796019338
       }
     ]
   }

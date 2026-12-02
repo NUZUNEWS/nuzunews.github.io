@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-01T16:48:59Z",
- "build_seconds": 24.9,
+ "built_utc": "2026-12-02T09:09:14Z",
+ "build_seconds": 35.5,
  "feeds": {
   "total": 460,
-  "ok": 455,
-  "empty": 4,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 456,
+  "empty": 3,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 96,
-   "clusters": 78,
-   "multi_outlet": 10
-  },
-  "mideast": {
-   "items": 97,
-   "clusters": 82,
+   "items": 106,
+   "clusters": 89,
    "multi_outlet": 8
   },
+  "mideast": {
+   "items": 99,
+   "clusters": 77,
+   "multi_outlet": 14
+  },
   "world": {
-   "items": 103,
-   "clusters": 84,
+   "items": 94,
+   "clusters": 86,
    "multi_outlet": 5
   },
   "tech": {
-   "items": 90,
-   "clusters": 80,
-   "multi_outlet": 5
+   "items": 83,
+   "clusters": 78,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 93,
+   "items": 102,
    "clusters": 81,
-   "multi_outlet": 5
+   "multi_outlet": 7
   },
   "sports": {
    "items": 100,
    "clusters": 91,
-   "multi_outlet": 4
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 100,
-   "clusters": 91,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 87,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -59,22 +61,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 5,
-   "US": 8,
-   "Middle East": 2,
-   "Business": 5
+   "Business": 3,
+   "US": 4,
+   "Middle East": 7,
+   "World": 6
   }
  },
- "stories_folded": 28,
- "links_direct_pct": 29.7,
+ "stories_folded": 33,
+ "links_direct_pct": 27.2,
  "promo_filtered": {
-  "no headline": 17,
-  "not an article": 54,
-  "betting picks": 14,
+  "shopping": 44,
+  "stock tips": 1,
+  "no headline": 21,
   "promo code": 2,
-  "shopping": 92,
-  "fantasy advice": 7,
-  "how to watch": 11,
-  "puzzle answers": 1
+  "how to watch": 12,
+  "not an article": 108,
+  "sponsored": 1,
+  "betting picks": 11,
+  "promo publisher": 2
  }
 }
