@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-02T21:28:48Z",
- "build_seconds": 18.4,
+ "built_utc": "2026-12-02T21:43:50Z",
+ "build_seconds": 19.1,
  "feeds": {
   "total": 460,
   "ok": 458,
@@ -14,68 +14,86 @@
  },
  "sections": {
   "us": {
-   "items": 105,
-   "clusters": 87,
-   "multi_outlet": 7
+   "items": 103,
+   "clusters": 86,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 99,
-   "clusters": 80,
-   "multi_outlet": 13
+   "items": 98,
+   "clusters": 79,
+   "multi_outlet": 11
   },
   "world": {
    "items": 90,
-   "clusters": 83,
-   "multi_outlet": 4
+   "clusters": 85,
+   "multi_outlet": 2
   },
   "tech": {
    "items": 90,
    "clusters": 86,
-   "multi_outlet": 4
+   "multi_outlet": 2
   },
   "business": {
-   "items": 101,
-   "clusters": 84,
-   "multi_outlet": 5
+   "items": 102,
+   "clusters": 80,
+   "multi_outlet": 6
   },
   "sports": {
    "items": 101,
-   "clusters": 87,
-   "multi_outlet": 12
+   "clusters": 85,
+   "multi_outlet": 13
   },
   "culture": {
-   "items": 100,
-   "clusters": 93,
-   "multi_outlet": 5
+   "items": 99,
+   "clusters": 90,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 0,
+  "left_out": [
+   "asia",
+   "australia",
+   "bloomberg",
+   "canada",
+   "china",
+   "culture",
+   "earth",
+   "europe",
+   "finance",
+   "france",
+   "germany",
+   "india",
+   "japan",
+   "mideast",
+   "uk",
+   "us1",
+   "us2"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 2,
-   "US": 7,
-   "World": 3,
+   "Business": 3,
+   "US": 8,
+   "World": 1,
    "Middle East": 8
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 30.9,
+ "stories_folded": 27,
+ "links_direct_pct": 31.8,
  "promo_filtered": {
   "no headline": 18,
-  "betting picks": 13,
   "promo publisher": 2,
   "not an article": 18,
-  "shopping": 8,
-  "how to watch": 9,
-  "promo code": 3,
-  "fantasy advice": 4,
+  "shopping": 11,
+  "how to watch": 7,
+  "betting picks": 7,
+  "fantasy advice": 3,
+  "promo code": 1,
+  "sponsored": 1,
   "stock tips": 1,
-  "lottery results": 1,
-  "sponsored": 1
+  "lottery results": 1
  }
 }
