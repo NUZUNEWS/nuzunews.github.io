@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-03T06:18:38Z",
- "build_seconds": 25.8,
+ "built_utc": "2026-12-03T06:33:34Z",
+ "build_seconds": 23.2,
  "feeds": {
   "total": 460,
-  "ok": 457,
+  "ok": 456,
   "empty": 2,
-  "failed": 0,
+  "failed": 1,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Broad Middle East"
+  ]
  },
  "sections": {
   "us": {
-   "items": 97,
-   "clusters": 78,
+   "items": 98,
+   "clusters": 81,
    "multi_outlet": 10
   },
   "mideast": {
-   "items": 96,
-   "clusters": 85,
-   "multi_outlet": 10
+   "items": 98,
+   "clusters": 87,
+   "multi_outlet": 9
   },
   "world": {
-   "items": 92,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 90,
+   "clusters": 85,
+   "multi_outlet": 3
   },
   "tech": {
-   "items": 83,
-   "clusters": 81,
+   "items": 85,
+   "clusters": 84,
    "multi_outlet": 1
   },
   "business": {
-   "items": 109,
-   "clusters": 84,
-   "multi_outlet": 9
+   "items": 106,
+   "clusters": 83,
+   "multi_outlet": 10
   },
   "sports": {
-   "items": 101,
-   "clusters": 89,
-   "multi_outlet": 8
-  },
-  "culture": {
-   "items": 96,
+   "items": 100,
    "clusters": 88,
    "multi_outlet": 7
+  },
+  "culture": {
+   "items": 98,
+   "clusters": 88,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -59,24 +61,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 5,
-   "US": 7,
-   "World": 5,
-   "Middle East": 3
+   "Business": 4,
+   "US": 8,
+   "Middle East": 3,
+   "World": 5
   }
  },
- "stories_folded": 41,
- "links_direct_pct": 23.6,
+ "stories_folded": 35,
+ "links_direct_pct": 23.1,
  "promo_filtered": {
-  "not an article": 11,
-  "no headline": 31,
-  "promo publisher": 2,
-  "shopping": 7,
-  "sponsored": 1,
-  "how to watch": 3,
-  "betting picks": 6,
-  "fantasy advice": 6,
-  "promo code": 3,
-  "puzzle answers": 1
+  "not an article": 9,
+  "promo publisher": 3,
+  "no headline": 18,
+  "shopping": 10,
+  "betting picks": 11,
+  "how to watch": 5,
+  "puzzle answers": 1,
+  "promo code": 4,
+  "fantasy advice": 7,
+  "sponsored": 1
  }
 }
