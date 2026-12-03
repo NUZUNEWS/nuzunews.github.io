@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-02T23:58:48Z",
- "build_seconds": 18.4,
+ "built_utc": "2026-12-03T00:13:50Z",
+ "build_seconds": 19.6,
  "feeds": {
   "total": 460,
   "ok": 458,
@@ -14,67 +14,86 @@
  },
  "sections": {
   "us": {
-   "items": 96,
-   "clusters": 79,
-   "multi_outlet": 8
+   "items": 94,
+   "clusters": 80,
+   "multi_outlet": 5
   },
   "mideast": {
    "items": 102,
    "clusters": 85,
-   "multi_outlet": 12
+   "multi_outlet": 10
   },
   "world": {
-   "items": 92,
-   "clusters": 83,
+   "items": 93,
+   "clusters": 85,
    "multi_outlet": 7
   },
   "tech": {
-   "items": 87,
-   "clusters": 82,
-   "multi_outlet": 3
+   "items": 82,
+   "clusters": 78,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 105,
-   "clusters": 81,
-   "multi_outlet": 8
+   "items": 108,
+   "clusters": 80,
+   "multi_outlet": 7
   },
   "sports": {
    "items": 100,
    "clusters": 91,
-   "multi_outlet": 9
+   "multi_outlet": 8
   },
   "culture": {
    "items": 99,
    "clusters": 89,
-   "multi_outlet": 6
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 0,
+  "left_out": [
+   "asia",
+   "australia",
+   "bloomberg",
+   "canada",
+   "china",
+   "culture",
+   "earth",
+   "europe",
+   "finance",
+   "france",
+   "germany",
+   "india",
+   "japan",
+   "mideast",
+   "uk",
+   "us1",
+   "us2"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
    "Business": 6,
-   "US": 4,
-   "World": 2,
-   "Middle East": 8
+   "US": 5,
+   "Middle East": 7,
+   "World": 2
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 29.2,
+ "stories_folded": 29,
+ "links_direct_pct": 27.6,
  "promo_filtered": {
+  "not an article": 14,
+  "no headline": 21,
+  "promo publisher": 2,
+  "shopping": 13,
   "betting picks": 6,
   "fantasy advice": 4,
-  "how to watch": 5,
-  "not an article": 11,
-  "promo code": 7,
-  "no headline": 22,
-  "shopping": 12,
+  "how to watch": 7,
   "stock tips": 1,
-  "promo publisher": 2,
+  "promo code": 7,
+  "puzzle answers": 1,
   "sponsored": 1
  }
 }
