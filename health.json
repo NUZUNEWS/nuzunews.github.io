@@ -1,51 +1,53 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-03T05:33:35Z",
- "build_seconds": 23.4,
+ "built_utc": "2026-12-03T05:48:36Z",
+ "build_seconds": 24.3,
  "feeds": {
   "total": 460,
   "ok": 457,
   "empty": 2,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 107,
-   "clusters": 82,
-   "multi_outlet": 12
+   "items": 96,
+   "clusters": 78,
+   "multi_outlet": 9
   },
   "mideast": {
-   "items": 92,
-   "clusters": 77,
+   "items": 95,
+   "clusters": 81,
    "multi_outlet": 10
   },
   "world": {
    "items": 96,
-   "clusters": 85,
-   "multi_outlet": 6
+   "clusters": 87,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 93,
-   "clusters": 84,
-   "multi_outlet": 3
+   "items": 89,
+   "clusters": 87,
+   "multi_outlet": 1
   },
   "business": {
-   "items": 90,
+   "items": 101,
    "clusters": 85,
-   "multi_outlet": 3
+   "multi_outlet": 7
   },
   "sports": {
-   "items": 101,
-   "clusters": 91,
-   "multi_outlet": 6
+   "items": 100,
+   "clusters": 90,
+   "multi_outlet": 7
   },
   "culture": {
-   "items": 98,
-   "clusters": 87,
+   "items": 100,
+   "clusters": 89,
    "multi_outlet": 9
   }
  },
@@ -59,24 +61,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 8,
-   "World": 4,
-   "Middle East": 6,
-   "Business": 2
+   "Business": 3,
+   "US": 7,
+   "Middle East": 5,
+   "World": 5
   }
  },
- "stories_folded": 36,
- "links_direct_pct": 23.9,
+ "stories_folded": 33,
+ "links_direct_pct": 23.3,
  "promo_filtered": {
-  "no headline": 20,
-  "promo publisher": 2,
-  "puzzle answers": 1,
-  "how to watch": 5,
-  "sponsored": 1,
+  "not an article": 9,
   "shopping": 6,
   "promo code": 3,
-  "not an article": 10,
+  "no headline": 20,
+  "how to watch": 4,
+  "puzzle answers": 1,
+  "promo publisher": 2,
   "betting picks": 6,
-  "fantasy advice": 7
+  "fantasy advice": 6,
+  "sponsored": 1
  }
 }
