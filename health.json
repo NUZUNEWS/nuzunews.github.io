@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T12:07:55Z",
- "build_seconds": 27.2,
+ "built_utc": "2026-12-04T12:22:53Z",
+ "build_seconds": 25.4,
  "feeds": {
   "total": 460,
   "ok": 455,
   "empty": 4,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 112,
-   "clusters": 87,
+   "items": 118,
+   "clusters": 84,
    "multi_outlet": 11
   },
   "mideast": {
-   "items": 101,
-   "clusters": 84,
-   "multi_outlet": 12
+   "items": 99,
+   "clusters": 82,
+   "multi_outlet": 10
   },
   "world": {
-   "items": 95,
-   "clusters": 88,
-   "multi_outlet": 6
+   "items": 90,
+   "clusters": 87,
+   "multi_outlet": 3
   },
   "tech": {
-   "items": 80,
-   "clusters": 75,
-   "multi_outlet": 4
+   "items": 79,
+   "clusters": 76,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 89,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 87,
+   "clusters": 82,
+   "multi_outlet": 3
   },
   "sports": {
-   "items": 97,
-   "clusters": 87,
-   "multi_outlet": 8
+   "items": 98,
+   "clusters": 88,
+   "multi_outlet": 10
   },
   "culture": {
-   "items": 98,
-   "clusters": 91,
-   "multi_outlet": 6
+   "items": 100,
+   "clusters": 88,
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
@@ -59,24 +61,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 6,
-   "Business": 4,
-   "Middle East": 6,
-   "World": 4
+   "US": 7,
+   "Business": 3,
+   "Middle East": 8,
+   "World": 2
   }
  },
- "stories_folded": 39,
- "links_direct_pct": 32.1,
+ "stories_folded": 37,
+ "links_direct_pct": 32.3,
  "promo_filtered": {
-  "not an article": 102,
-  "no headline": 28,
-  "shopping": 4,
-  "how to watch": 8,
-  "betting picks": 8,
-  "sponsored": 1,
+  "shopping": 8,
+  "not an article": 34,
   "promo publisher": 1,
-  "fantasy advice": 2,
+  "no headline": 27,
+  "how to watch": 6,
+  "betting picks": 9,
+  "fantasy advice": 3,
   "promo code": 5,
-  "stock tips": 1
+  "sponsored": 1
  }
 }
