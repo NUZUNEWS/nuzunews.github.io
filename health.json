@@ -1,93 +1,93 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T16:11:08Z",
- "build_seconds": 75.9,
+ "built_utc": "2026-12-04T16:25:43Z",
+ "build_seconds": 51.7,
  "feeds": {
   "total": 460,
-  "ok": 139,
-  "empty": 0,
-  "failed": 321,
-  "skipped": 0,
+  "ok": 411,
+  "empty": 2,
+  "failed": 46,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "404 Media",
-   "ABC News",
-   "ABC News Australia",
-   "AFP Sports",
-   "AP Business",
-   "AP Entertainment",
-   "AP Health and Science",
-   "AP News",
    "AP Sports",
-   "AP Technology",
-   "ARTnews",
-   "AV Club",
-   "Africanews",
-   "Agence France-Presse",
-   "Ahram Online",
-   "Al Arabiya",
    "Al Jazeera",
-   "Al Jazeera World",
-   "Al-Monitor",
-   "American Banker",
    "Anadolu Agency",
-   "Arab News",
    "Ars Technica",
-   "Artnet News",
-   "Asharq Al-Awsat",
    "Associated Press",
-   "Associated Press World",
    "Atlantic Council ME",
-   "Automotive News",
-   "Autosport",
-   "Axios",
-   "Axios Markets",
-   "Axios Technology",
    "BBC Culture",
    "BBC News",
    "BBC Science and Health",
-   "BBC Sport",
-   "BBC Technology",
-   "BBC World",
-   "Bangkok Post"
+   "Bloomberg World",
+   "Broad Asia",
+   "CBS News",
+   "CNBC",
+   "CNN Business",
+   "Cricbuzz",
+   "ESPN",
+   "Entertainment Weekly",
+   "Eurosport",
+   "FactCheck.org",
+   "Foreign Policy",
+   "Golf Digest",
+   "Guardian Science",
+   "Haaretz",
+   "Hindustan Times",
+   "Korea Herald",
+   "L'Orient Today",
+   "Mexico News Daily",
+   "NBC News",
+   "NPR",
+   "NYT Business",
+   "Olympics",
+   "PBS NewsHour",
+   "Quanta Magazine",
+   "RNZ",
+   "Reuters Technology",
+   "The Economist",
+   "The Guardian Arts",
+   "The National UAE",
+   "The Wrap",
+   "Trending"
   ]
  },
  "sections": {
   "us": {
-   "items": 72,
-   "clusters": 51,
-   "multi_outlet": 8
+   "items": 104,
+   "clusters": 80,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 35,
-   "clusters": 31,
-   "multi_outlet": 3
+   "items": 99,
+   "clusters": 88,
+   "multi_outlet": 8
   },
   "world": {
-   "items": 99,
-   "clusters": 85,
-   "multi_outlet": 6
-  },
-  "tech": {
-   "items": 82,
-   "clusters": 77,
+   "items": 106,
+   "clusters": 92,
    "multi_outlet": 5
   },
+  "tech": {
+   "items": 91,
+   "clusters": 85,
+   "multi_outlet": 4
+  },
   "business": {
-   "items": 38,
-   "clusters": 33,
+   "items": 89,
+   "clusters": 79,
    "multi_outlet": 4
   },
   "sports": {
-   "items": 36,
-   "clusters": 33,
-   "multi_outlet": 3
+   "items": 99,
+   "clusters": 88,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 65,
-   "clusters": 57,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 93,
+   "multi_outlet": 6
   }
  },
  "video_tiles": {
@@ -101,18 +101,23 @@
   "count": 20,
   "by_section": {
    "US": 7,
-   "World": 9,
-   "Middle East": 1,
-   "Business": 3
+   "World": 4,
+   "Business": 4,
+   "Middle East": 5
   }
  },
- "stories_folded": 20,
- "links_direct_pct": 100.0,
+ "stories_folded": 27,
+ "links_direct_pct": 32.2,
  "promo_filtered": {
+  "promo code": 3,
+  "promo publisher": 1,
+  "how to watch": 5,
+  "no headline": 20,
+  "fantasy advice": 3,
+  "not an article": 27,
+  "betting picks": 8,
   "stock tips": 1,
-  "betting picks": 1,
-  "promo code": 1,
-  "fantasy advice": 1,
-  "shopping": 1
+  "shopping": 2,
+  "sponsored": 1
  }
 }
