@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T16:41:00Z",
- "build_seconds": 68.8,
+ "built_utc": "2026-12-04T16:56:08Z",
+ "build_seconds": 76.7,
  "feeds": {
   "total": 460,
   "ok": 139,
@@ -55,8 +55,8 @@
  },
  "sections": {
   "us": {
-   "items": 75,
-   "clusters": 56,
+   "items": 73,
+   "clusters": 54,
    "multi_outlet": 7
   },
   "mideast": {
@@ -65,14 +65,14 @@
    "multi_outlet": 3
   },
   "world": {
-   "items": 98,
-   "clusters": 80,
+   "items": 99,
+   "clusters": 81,
    "multi_outlet": 9
   },
   "tech": {
    "items": 84,
-   "clusters": 78,
-   "multi_outlet": 6
+   "clusters": 80,
+   "multi_outlet": 4
   },
   "business": {
    "items": 34,
@@ -85,9 +85,9 @@
    "multi_outlet": 1
   },
   "culture": {
-   "items": 67,
-   "clusters": 60,
-   "multi_outlet": 7
+   "items": 66,
+   "clusters": 58,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -100,18 +100,18 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 8,
-   "World": 9,
-   "Middle East": 1,
-   "Business": 2
+   "US": 5,
+   "World": 10,
+   "Middle East": 2,
+   "Business": 3
   }
  },
  "stories_folded": 20,
  "links_direct_pct": 100.0,
  "promo_filtered": {
-  "betting picks": 3,
-  "how to watch": 1,
   "stock tips": 1,
+  "betting picks": 2,
+  "how to watch": 1,
   "shopping": 1
  }
 }
