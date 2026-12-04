@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-03T16:59:03Z",
- "build_seconds": 24.4,
+ "built_utc": "2026-12-04T07:23:11Z",
+ "build_seconds": 44.4,
  "feeds": {
   "total": 460,
-  "ok": 457,
-  "empty": 2,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 456,
+  "empty": 3,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 93,
-   "clusters": 80,
-   "multi_outlet": 8
+   "items": 103,
+   "clusters": 88,
+   "multi_outlet": 9
   },
   "mideast": {
-   "items": 102,
-   "clusters": 84,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 91,
+   "multi_outlet": 6
   },
   "world": {
-   "items": 92,
-   "clusters": 83,
-   "multi_outlet": 8
+   "items": 93,
+   "clusters": 91,
+   "multi_outlet": 1
   },
   "tech": {
-   "items": 85,
-   "clusters": 76,
-   "multi_outlet": 6
+   "items": 82,
+   "clusters": 78,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 107,
-   "clusters": 78,
-   "multi_outlet": 6
+   "items": 96,
+   "clusters": 77,
+   "multi_outlet": 8
   },
   "sports": {
    "items": 99,
-   "clusters": 96,
-   "multi_outlet": 3
+   "clusters": 92,
+   "multi_outlet": 7
   },
   "culture": {
    "items": 99,
-   "clusters": 89,
-   "multi_outlet": 10
+   "clusters": 87,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -59,23 +61,22 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 4,
-   "US": 5,
-   "Middle East": 6,
-   "World": 5
+   "Business": 5,
+   "US": 9,
+   "Middle East": 5,
+   "World": 1
   }
  },
- "stories_folded": 33,
- "links_direct_pct": 29.7,
+ "stories_folded": 34,
+ "links_direct_pct": 25.9,
  "promo_filtered": {
-  "no headline": 21,
-  "not an article": 18,
-  "shopping": 10,
+  "shopping": 8,
+  "no headline": 24,
   "betting picks": 8,
-  "how to watch": 5,
-  "fantasy advice": 6,
-  "promo code": 3,
-  "promo publisher": 1,
+  "not an article": 33,
+  "how to watch": 7,
+  "fantasy advice": 4,
+  "promo code": 7,
   "sponsored": 1
  }
 }
