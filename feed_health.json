@@ -1176,8 +1176,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=%222026%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 3,
-    "last_fail": 1796406917
+    "fails": 4,
+    "last_fail": 1796407827
   },
   "https://news.google.com/rss/search?q=%22middle%20east%22%20OR%20%22hind%20rajab%22%20OR%20%225-year-old%22%20OR%20%22trump%20threatens%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1912,15 +1912,19 @@
     "last_fail": 1796405149
   },
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%22middle%20east%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 3,
-    "last_fail": 1796406921
+    "fails": 4,
+    "last_fail": 1796407832
   },
   "https://news.google.com/rss/search?q=%22jensen%20huang%22%20OR%20%22new%20york%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 2,
     "last_fail": 1796406918
   },
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jensen%20huang%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 2,
-    "last_fail": 1796406913
+    "fails": 3,
+    "last_fail": 1796407832
+  },
+  "https://news.google.com/rss/search?q=%22jensen%20huang%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
+    "fails": 1,
+    "last_fail": 1796407832
   }
 }
