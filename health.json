@@ -1,13 +1,13 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T17:10:56Z",
- "build_seconds": 64.7,
+ "built_utc": "2026-12-04T17:26:02Z",
+ "build_seconds": 71.3,
  "feeds": {
   "total": 460,
   "ok": 139,
   "empty": 0,
-  "failed": 320,
-  "skipped": 1,
+  "failed": 276,
+  "skipped": 45,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
@@ -19,7 +19,6 @@
    "AP Entertainment",
    "AP Health and Science",
    "AP News",
-   "AP Sports",
    "AP Technology",
    "ARTnews",
    "AV Club",
@@ -27,90 +26,93 @@
    "Agence France-Presse",
    "Ahram Online",
    "Al Arabiya",
-   "Al Jazeera",
    "Al Jazeera World",
    "Al-Monitor",
    "American Banker",
-   "Anadolu Agency",
    "Arab News",
-   "Ars Technica",
    "Artnet News",
    "Asharq Al-Awsat",
-   "Associated Press",
    "Associated Press World",
-   "Atlantic Council ME",
    "Automotive News",
    "Autosport",
    "Axios",
    "Axios Markets",
    "Axios Technology",
-   "BBC Culture",
    "BBC News",
-   "BBC Science and Health",
    "BBC Sport",
    "BBC Technology",
    "BBC World",
-   "Bangkok Post"
+   "Bangkok Post",
+   "Barron's",
+   "Billboard",
+   "Bleacher Report",
+   "Bloomberg",
+   "Bloomberg Technology",
+   "Broad Business",
+   "Broad Culture",
+   "Broad Europe"
   ]
  },
  "sections": {
   "us": {
    "items": 73,
    "clusters": 54,
-   "multi_outlet": 6
+   "multi_outlet": 7
   },
   "mideast": {
    "items": 37,
    "clusters": 32,
-   "multi_outlet": 4
+   "multi_outlet": 3
   },
   "world": {
-   "items": 97,
-   "clusters": 79,
+   "items": 98,
+   "clusters": 80,
    "multi_outlet": 10
   },
   "tech": {
-   "items": 84,
-   "clusters": 80,
+   "items": 83,
+   "clusters": 79,
    "multi_outlet": 4
   },
   "business": {
-   "items": 32,
-   "clusters": 29,
+   "items": 33,
+   "clusters": 30,
    "multi_outlet": 3
   },
   "sports": {
-   "items": 34,
-   "clusters": 33,
+   "items": 35,
+   "clusters": 34,
    "multi_outlet": 1
   },
   "culture": {
-   "items": 69,
-   "clusters": 61,
-   "multi_outlet": 8
+   "items": 73,
+   "clusters": 63,
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 16,
+  "left_out": [
+   "uk"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 10,
-   "US": 4,
+   "US": 9,
+   "World": 7,
    "Middle East": 3,
-   "Business": 3
+   "Business": 1
   }
  },
- "stories_folded": 21,
+ "stories_folded": 22,
  "links_direct_pct": 100.0,
  "promo_filtered": {
   "stock tips": 1,
-  "how to watch": 2,
   "betting picks": 4,
   "fantasy advice": 2,
+  "how to watch": 2,
   "shopping": 1
  }
 }
