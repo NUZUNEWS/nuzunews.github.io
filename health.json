@@ -1,25 +1,63 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T18:40:27Z",
- "build_seconds": 35.7,
+ "built_utc": "2026-12-04T18:56:04Z",
+ "build_seconds": 73.2,
  "feeds": {
   "total": 460,
   "ok": 139,
   "empty": 0,
-  "failed": 3,
-  "skipped": 318,
+  "failed": 273,
+  "skipped": 48,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "Times of Israel",
-   "Trending"
+   "404 Media",
+   "ABC News",
+   "ABC News Australia",
+   "AFP Sports",
+   "AP Business",
+   "AP Entertainment",
+   "AP Health and Science",
+   "AP News",
+   "AP Technology",
+   "ARTnews",
+   "AV Club",
+   "Africanews",
+   "Agence France-Presse",
+   "Ahram Online",
+   "Al Arabiya",
+   "Al Jazeera World",
+   "Al-Monitor",
+   "American Banker",
+   "Arab News",
+   "Artnet News",
+   "Asharq Al-Awsat",
+   "Associated Press World",
+   "Automotive News",
+   "Autosport",
+   "Axios",
+   "Axios Markets",
+   "Axios Technology",
+   "BBC News",
+   "BBC Sport",
+   "BBC Technology",
+   "BBC World",
+   "Bangkok Post",
+   "Barron's",
+   "Billboard",
+   "Bleacher Report",
+   "Bloomberg",
+   "Bloomberg Technology",
+   "Broad Business",
+   "Broad Culture",
+   "Broad Europe"
   ]
  },
  "sections": {
   "us": {
    "items": 69,
-   "clusters": 51,
-   "multi_outlet": 7
+   "clusters": 49,
+   "multi_outlet": 8
   },
   "mideast": {
    "items": 39,
@@ -32,8 +70,8 @@
    "multi_outlet": 11
   },
   "tech": {
-   "items": 85,
-   "clusters": 82,
+   "items": 84,
+   "clusters": 81,
    "multi_outlet": 3
   },
   "business": {
@@ -42,14 +80,14 @@
    "multi_outlet": 3
   },
   "sports": {
-   "items": 35,
-   "clusters": 34,
+   "items": 36,
+   "clusters": 32,
    "multi_outlet": 1
   },
   "culture": {
-   "items": 75,
-   "clusters": 67,
-   "multi_outlet": 8
+   "items": 76,
+   "clusters": 69,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -71,10 +109,10 @@
  "stories_folded": 20,
  "links_direct_pct": 100.0,
  "promo_filtered": {
-  "how to watch": 1,
-  "shopping": 2,
-  "betting picks": 3,
+  "stock tips": 1,
+  "betting picks": 6,
   "fantasy advice": 2,
-  "stock tips": 1
+  "how to watch": 1,
+  "shopping": 2
  }
 }
