@@ -1,78 +1,39 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-04T17:41:08Z",
- "build_seconds": 76.4,
+ "built_utc": "2026-12-04T17:55:27Z",
+ "build_seconds": 35.4,
  "feeds": {
   "total": 460,
   "ok": 139,
   "empty": 0,
-  "failed": 276,
-  "skipped": 45,
+  "failed": 5,
+  "skipped": 316,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "404 Media",
-   "ABC News",
-   "ABC News Australia",
-   "AFP Sports",
-   "AP Business",
-   "AP Entertainment",
-   "AP Health and Science",
-   "AP News",
-   "AP Technology",
-   "ARTnews",
-   "AV Club",
-   "Africanews",
-   "Agence France-Presse",
-   "Ahram Online",
-   "Al Arabiya",
-   "Al Jazeera World",
-   "Al-Monitor",
-   "American Banker",
-   "Arab News",
-   "Artnet News",
-   "Asharq Al-Awsat",
-   "Associated Press World",
-   "Automotive News",
-   "Autosport",
-   "Axios",
-   "Axios Markets",
-   "Axios Technology",
-   "BBC News",
-   "BBC Sport",
-   "BBC Technology",
-   "BBC World",
-   "Bangkok Post",
-   "Barron's",
-   "Billboard",
-   "Bleacher Report",
-   "Bloomberg",
-   "Bloomberg Technology",
-   "Broad Business",
-   "Broad Culture",
-   "Broad Europe"
+   "Trending"
   ]
  },
  "sections": {
   "us": {
-   "items": 71,
+   "items": 70,
    "clusters": 52,
-   "multi_outlet": 7
+   "multi_outlet": 6
   },
   "mideast": {
    "items": 39,
-   "clusters": 35,
-   "multi_outlet": 3
+   "clusters": 33,
+   "multi_outlet": 4
   },
   "world": {
-   "items": 96,
+   "items": 97,
    "clusters": 79,
-   "multi_outlet": 10
+   "multi_outlet": 11
   },
   "tech": {
    "items": 84,
-   "clusters": 80,
-   "multi_outlet": 4
+   "clusters": 79,
+   "multi_outlet": 5
   },
   "business": {
    "items": 33,
@@ -85,9 +46,9 @@
    "multi_outlet": 1
   },
   "culture": {
-   "items": 71,
-   "clusters": 64,
-   "multi_outlet": 7
+   "items": 70,
+   "clusters": 61,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -100,8 +61,8 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
-   "World": 8,
+   "US": 6,
+   "World": 9,
    "Middle East": 3,
    "Business": 2
   }
@@ -109,10 +70,10 @@
  "stories_folded": 22,
  "links_direct_pct": 100.0,
  "promo_filtered": {
-  "stock tips": 1,
-  "betting picks": 2,
+  "how to watch": 2,
   "fantasy advice": 2,
-  "how to watch": 1,
-  "shopping": 1
+  "betting picks": 2,
+  "shopping": 2,
+  "stock tips": 1
  }
 }
