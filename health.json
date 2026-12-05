@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-05T16:23:20Z",
- "build_seconds": 18.6,
+ "built_utc": "2026-12-05T16:38:21Z",
+ "build_seconds": 19.8,
  "feeds": {
   "total": 459,
   "ok": 456,
@@ -14,9 +14,9 @@
  },
  "sections": {
   "us": {
-   "items": 103,
+   "items": 110,
    "clusters": 86,
-   "multi_outlet": 7
+   "multi_outlet": 12
   },
   "mideast": {
    "items": 98,
@@ -24,56 +24,74 @@
    "multi_outlet": 11
   },
   "world": {
-   "items": 100,
-   "clusters": 88,
-   "multi_outlet": 6
+   "items": 98,
+   "clusters": 86,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 75,
-   "clusters": 75,
+   "items": 74,
+   "clusters": 74,
    "multi_outlet": 0
   },
   "business": {
-   "items": 105,
-   "clusters": 78,
+   "items": 100,
+   "clusters": 76,
    "multi_outlet": 10
   },
   "sports": {
    "items": 100,
-   "clusters": 86,
-   "multi_outlet": 9
+   "clusters": 85,
+   "multi_outlet": 12
   },
   "culture": {
    "items": 99,
-   "clusters": 95,
+   "clusters": 94,
    "multi_outlet": 4
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 0,
+  "left_out": [
+   "asia",
+   "australia",
+   "bloomberg",
+   "canada",
+   "china",
+   "culture",
+   "earth",
+   "europe",
+   "finance",
+   "france",
+   "germany",
+   "india",
+   "japan",
+   "mideast",
+   "uk",
+   "us1",
+   "us2"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 4,
+   "US": 6,
    "Business": 4,
-   "World": 5,
-   "Middle East": 7
+   "World": 4,
+   "Middle East": 6
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 28.2,
+ "stories_folded": 33,
+ "links_direct_pct": 29.9,
  "promo_filtered": {
-  "no headline": 27,
   "shopping": 5,
-  "betting picks": 25,
-  "fantasy advice": 1,
-  "promo code": 4,
-  "not an article": 31,
+  "no headline": 28,
+  "betting picks": 24,
+  "fantasy advice": 2,
+  "not an article": 30,
+  "how to watch": 7,
+  "promo code": 3,
   "promo publisher": 2,
-  "stock tips": 2,
-  "how to watch": 8
+  "stock tips": 2
  }
 }
