@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-05T18:53:21Z",
- "build_seconds": 19.3,
+ "built_utc": "2026-12-05T19:08:21Z",
+ "build_seconds": 19.4,
  "feeds": {
   "total": 459,
   "ok": 456,
@@ -14,63 +14,45 @@
  },
  "sections": {
   "us": {
-   "items": 104,
-   "clusters": 85,
+   "items": 107,
+   "clusters": 84,
    "multi_outlet": 12
   },
   "mideast": {
-   "items": 101,
+   "items": 97,
    "clusters": 78,
    "multi_outlet": 12
   },
   "world": {
-   "items": 94,
-   "clusters": 83,
-   "multi_outlet": 3
+   "items": 98,
+   "clusters": 85,
+   "multi_outlet": 4
   },
   "tech": {
    "items": 78,
-   "clusters": 77,
-   "multi_outlet": 1
+   "clusters": 76,
+   "multi_outlet": 2
   },
   "business": {
-   "items": 107,
-   "clusters": 77,
-   "multi_outlet": 12
+   "items": 103,
+   "clusters": 76,
+   "multi_outlet": 10
   },
   "sports": {
-   "items": 96,
-   "clusters": 85,
-   "multi_outlet": 6
+   "items": 100,
+   "clusters": 87,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 97,
-   "clusters": 95,
-   "multi_outlet": 2
+   "items": 96,
+   "clusters": 93,
+   "multi_outlet": 3
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 0,
-  "left_out": [
-   "asia",
-   "australia",
-   "bloomberg",
-   "canada",
-   "china",
-   "culture",
-   "earth",
-   "europe",
-   "finance",
-   "france",
-   "germany",
-   "india",
-   "japan",
-   "mideast",
-   "uk",
-   "us1",
-   "us2"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
@@ -81,18 +63,17 @@
    "Business": 3
   }
  },
- "stories_folded": 45,
- "links_direct_pct": 25.7,
+ "stories_folded": 40,
+ "links_direct_pct": 24.4,
  "promo_filtered": {
-  "not an article": 33,
-  "no headline": 28,
-  "shopping": 3,
-  "stock tips": 2,
-  "betting picks": 20,
-  "how to watch": 8,
-  "sponsored": 1,
-  "fantasy advice": 1,
+  "how to watch": 9,
+  "no headline": 26,
+  "not an article": 32,
+  "betting picks": 21,
   "promo publisher": 1,
-  "promo code": 3
+  "shopping": 4,
+  "promo code": 5,
+  "sponsored": 1,
+  "stock tips": 1
  }
 }
