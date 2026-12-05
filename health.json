@@ -1,47 +1,45 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-05T05:41:54Z",
- "build_seconds": 31.1,
+ "built_utc": "2026-12-05T05:56:52Z",
+ "build_seconds": 30.1,
  "feeds": {
   "total": 460,
-  "ok": 455,
+  "ok": 456,
   "empty": 3,
-  "failed": 1,
+  "failed": 0,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Barron's"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 94,
-   "clusters": 86,
-   "multi_outlet": 6
+   "items": 96,
+   "clusters": 84,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 104,
+   "items": 100,
    "clusters": 77,
    "multi_outlet": 11
   },
   "world": {
-   "items": 88,
+   "items": 93,
    "clusters": 83,
-   "multi_outlet": 4
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 75,
+   "items": 74,
    "clusters": 72,
    "multi_outlet": 2
   },
   "business": {
-   "items": 117,
-   "clusters": 81,
+   "items": 113,
+   "clusters": 79,
    "multi_outlet": 10
   },
   "sports": {
-   "items": 99,
+   "items": 98,
    "clusters": 89,
    "multi_outlet": 8
   },
@@ -62,23 +60,23 @@
   "count": 20,
   "by_section": {
    "Business": 3,
-   "Middle East": 4,
-   "US": 5,
-   "World": 8
+   "Middle East": 3,
+   "World": 8,
+   "US": 6
   }
  },
- "stories_folded": 39,
- "links_direct_pct": 29.6,
+ "stories_folded": 41,
+ "links_direct_pct": 29.0,
  "promo_filtered": {
-  "not an article": 26,
   "no headline": 19,
-  "promo code": 2,
   "shopping": 5,
-  "betting picks": 13,
-  "fantasy advice": 3,
-  "sponsored": 1,
-  "promo publisher": 1,
+  "how to watch": 6,
+  "not an article": 21,
+  "promo code": 2,
   "stock tips": 3,
-  "how to watch": 6
+  "promo publisher": 1,
+  "betting picks": 12,
+  "fantasy advice": 2,
+  "sponsored": 1
  }
 }
