@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-05T18:23:21Z",
- "build_seconds": 19.2,
+ "built_utc": "2026-12-05T18:38:20Z",
+ "build_seconds": 18.2,
  "feeds": {
   "total": 459,
   "ok": 456,
   "empty": 2,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 108,
+   "items": 106,
    "clusters": 87,
    "multi_outlet": 13
   },
   "mideast": {
-   "items": 96,
-   "clusters": 78,
-   "multi_outlet": 10
+   "items": 101,
+   "clusters": 80,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 95,
-   "clusters": 81,
-   "multi_outlet": 8
+   "items": 92,
+   "clusters": 80,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 72,
-   "clusters": 71,
+   "items": 78,
+   "clusters": 77,
    "multi_outlet": 1
   },
   "business": {
-   "items": 104,
-   "clusters": 79,
-   "multi_outlet": 10
+   "items": 107,
+   "clusters": 80,
+   "multi_outlet": 11
   },
   "sports": {
-   "items": 99,
-   "clusters": 88,
-   "multi_outlet": 7
+   "items": 97,
+   "clusters": 87,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 97,
-   "clusters": 92,
-   "multi_outlet": 5
+   "items": 96,
+   "clusters": 93,
+   "multi_outlet": 3
   }
  },
  "video_tiles": {
@@ -75,23 +77,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 6,
-   "US": 7,
-   "Middle East": 5,
-   "Business": 2
+   "World": 5,
+   "Middle East": 6,
+   "Business": 3,
+   "US": 6
   }
  },
- "stories_folded": 46,
- "links_direct_pct": 25.3,
+ "stories_folded": 43,
+ "links_direct_pct": 26.3,
  "promo_filtered": {
-  "not an article": 33,
-  "no headline": 29,
-  "betting picks": 19,
-  "promo code": 1,
-  "how to watch": 9,
-  "fantasy advice": 1,
+  "no headline": 30,
+  "not an article": 31,
   "promo publisher": 2,
-  "shopping": 4,
-  "stock tips": 2
+  "betting picks": 20,
+  "fantasy advice": 1,
+  "stock tips": 2,
+  "how to watch": 8,
+  "promo code": 3,
+  "shopping": 3
  }
 }
