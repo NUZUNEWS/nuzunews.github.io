@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-05T14:08:23Z",
- "build_seconds": 21.9,
+ "built_utc": "2026-12-05T14:23:21Z",
+ "build_seconds": 19.5,
  "feeds": {
   "total": 460,
   "ok": 456,
@@ -14,82 +14,66 @@
  },
  "sections": {
   "us": {
-   "items": 93,
-   "clusters": 85,
-   "multi_outlet": 8
-  },
-  "mideast": {
-   "items": 101,
-   "clusters": 81,
-   "multi_outlet": 14
-  },
-  "world": {
-   "items": 95,
-   "clusters": 81,
-   "multi_outlet": 7
-  },
-  "tech": {
-   "items": 82,
-   "clusters": 77,
-   "multi_outlet": 3
-  },
-  "business": {
-   "items": 105,
-   "clusters": 82,
+   "items": 106,
+   "clusters": 86,
    "multi_outlet": 10
   },
-  "sports": {
-   "items": 100,
+  "mideast": {
+   "items": 99,
    "clusters": 86,
+   "multi_outlet": 10
+  },
+  "world": {
+   "items": 88,
+   "clusters": 82,
+   "multi_outlet": 6
+  },
+  "tech": {
+   "items": 80,
+   "clusters": 76,
+   "multi_outlet": 2
+  },
+  "business": {
+   "items": 101,
+   "clusters": 80,
    "multi_outlet": 9
   },
+  "sports": {
+   "items": 102,
+   "clusters": 91,
+   "multi_outlet": 7
+  },
   "culture": {
-   "items": 99,
-   "clusters": 96,
+   "items": 97,
+   "clusters": 94,
    "multi_outlet": 3
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 2,
-  "left_out": [
-   "asia",
-   "australia",
-   "bloomberg",
-   "canada",
-   "china",
-   "culture",
-   "earth",
-   "europe",
-   "finance",
-   "germany",
-   "india",
-   "mideast",
-   "uk",
-   "us1",
-   "us2"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 6,
-   "Middle East": 8,
-   "Business": 4,
-   "US": 2
+   "US": 6,
+   "Middle East": 4,
+   "Business": 5,
+   "World": 5
   }
  },
- "stories_folded": 36,
- "links_direct_pct": 31.3,
+ "stories_folded": 39,
+ "links_direct_pct": 30.0,
  "promo_filtered": {
-  "promo publisher": 3,
-  "betting picks": 22,
-  "how to watch": 10,
-  "stock tips": 3,
+  "not an article": 33,
   "no headline": 29,
-  "not an article": 35,
-  "fantasy advice": 1,
+  "betting picks": 23,
+  "how to watch": 13,
+  "stock tips": 3,
   "shopping": 7,
+  "promo publisher": 2,
+  "fantasy advice": 1,
   "promo code": 1
  }
 }
