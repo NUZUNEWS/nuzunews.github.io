@@ -3,11 +3,25 @@
   "today_top_by_section": {
     "us": [
       {
+        "title": "LIVE UPDATES: Nidal Hasan execution at Fort Hood - KEYE",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSGxySXNWSGV0bjdhLXVEY25QaW5hSzNjamJRUVVVMjQ3M0EzQlZyQUlSSzdTMWNfZ1VaVDhQQXF5TXVHSFBtMG8yNFlKOTdIcGVSRVZyUXZ6MzhpMzFGOThncTdXbG5BR0E3RUE0Y3dpaUVTWHBhT3l1bVpPRlVIN0UwWjl6N0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "KEYE",
+        "n_sources": 7,
+        "lead_ts": 1796515163
+      },
+      {
         "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad - New York Times",
         "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "NYT",
         "n_sources": 6,
         "lead_ts": 1796514647
+      },
+      {
+        "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - PBS",
+        "link": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "PBS",
+        "n_sources": 4,
+        "lead_ts": 1796514780
       },
       {
         "title": "The Post is at Fort Hood, where the Army briefed media on the planned execution - The Washington Post",
@@ -22,20 +36,6 @@
         "source": "NBC News",
         "n_sources": 4,
         "lead_ts": 1796509703
-      },
-      {
-        "title": "What you need to know about new White House press secretary Mike Waltz - NPR",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 3,
-        "lead_ts": 1796508060
-      },
-      {
-        "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 3,
-        "lead_ts": 1796502900
       }
     ],
     "mideast": [
@@ -47,11 +47,18 @@
         "lead_ts": 1796514480
       },
       {
-        "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says - Al Jazeera",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera",
         "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Al Jazeera",
-        "n_sources": 4,
+        "n_sources": 6,
         "lead_ts": 1796513658
+      },
+      {
+        "title": "American pilot downed in Middle East investigated as friendly fire - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXgwUTVnaDZ3enZMOEFpMnoxeGl4czBiZFh6OVNPeW05UGpaY3hyMmctRGFTdGRmWGI5eDZMUG1uZHpHZFJaeXhZSm1sQlIzandSMk5rT0YwVzlWWFlzQXAybGZwa0Q0dmU5R0RqYmhCWjdWeE1uamtWZDNYWVFrVW40UnRjeTFibDBlTk43cDBnaERFUmJpV0ZrNXMwZTZGZU1OU0pSWk5OX3dXa2p5MWh3MGZLeWZsNS1sR1NMdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 5,
+        "lead_ts": 1796514734
       },
       {
         "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
@@ -61,21 +68,35 @@
         "lead_ts": 1796509120
       },
       {
-        "title": "American pilot downed in Middle East investigated as friendly fire - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXgwUTVnaDZ3enZMOEFpMnoxeGl4czBiZFh6OVNPeW05UGpaY3hyMmctRGFTdGRmWGI5eDZMUG1uZHpHZFJaeXhZSm1sQlIzandSMk5rT0YwVzlWWFlzQXAybGZwa0Q0dmU5R0RqYmhCWjdWeE1uamtWZDNYWVFrVW40UnRjeTFibDBlTk43cDBnaERFUmJpV0ZrNXMwZTZGZU1OU0pSWk5OX3dXa2p5MWh3MGZLeWZsNS1sR1NMdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
-        "n_sources": 3,
-        "lead_ts": 1796514734
-      },
-      {
-        "title": "International leaders voice concern over Iran-U.S. war at Doha Forum - The Globe and Mail",
-        "link": "https://www.theglobeandmail.com/world/article-international-leaders-voice-concern-over-iran-us-war-at-doha-forum/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Globe and Mail",
-        "n_sources": 3,
-        "lead_ts": 1796507336
+        "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news - El Dorado News-Times",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkE3T29Sd0NsUDU0RVY5dmpEeVRrejlKbXZmMmFoNFViUTZfVFU3MXYydzc5TF83UUZmMFc1TGw2cXFQQ0hnREYwRk0zSTRCSnVMY29FOU9zWWxrRDBtSWMwb1BnY2xYenllUEQ1UmJLUV8tWi11bUJpaV8takhXeDZpRDRRdE95ZjVlT2ExYmRxUG53YnRma1Zn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "El Dorado News-Times",
+        "n_sources": 4,
+        "lead_ts": 1796508000
       }
     ],
     "world": [
+      {
+        "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AP",
+        "n_sources": 7,
+        "lead_ts": 1796514480
+      },
+      {
+        "title": "Evelyn Shores scores and the USWNT downs Mexico 3-1 for 3rd place at the W Championship - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/evelyn-shores-scores-uswnt-downs-mexico-3-1-138695505?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 2,
+        "lead_ts": 1796513904
+      },
+      {
+        "title": "Watch: What we know about attack on Pakistan mine - BBC News",
+        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1796511541
+      },
       {
         "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - ABC News - Breaking News, Latest News and Videos",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -89,13 +110,6 @@
         "source": "The Kyiv Independent",
         "n_sources": 2,
         "lead_ts": 1796504776
-      },
-      {
-        "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 2,
-        "lead_ts": 1796461117
       }
     ],
     "tech": [
@@ -137,25 +151,25 @@
         "lead_ts": 1796490016
       },
       {
+        "title": "What happens to a Bitcoin-backed loan when Bitcoin falls? Margin calls and forced sales explained - Nacionale",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXFZczRHalZDa2ZxQTF3V0Njdk54WTZNdEZXNUJhVGdJR2ZNeHNmTklzTmZaa1UzR2FsRDk2YUdPbE1tcWEyMkNQdU5LMHc1Tmt4bjRYYzNjd0NXWXBjM0xvNkV1ZXdEa3JYelhrMXgzcVJhMVN6bE1JdVZSV3htWHl4Q0ZqSHVwaURfYlo1ODE5dlpyaFRZQWFDWlNRYWVWQkFwLXhxOEFHaUhmZUVjMUtWblRNQm15T2dmWDVB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Nacionale",
+        "n_sources": 3,
+        "lead_ts": 1796485025
+      },
+      {
+        "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats - Business Insider",
+        "link": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Business Insider",
+        "n_sources": 2,
+        "lead_ts": 1796493780
+      },
+      {
         "title": "Real estate stocks gain in November despite sharp selloff in broader markets (XLRE:NYSEARCA) - Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVBqZldxclBnSmU2b2d2RUpvMUI1Rjl5NUVoZy1JdE9KYTBXaVJ0WFhfalI4VndsQVZCMnZQMW95VkFIZ0ZqYUtSR1JERmJNbjQteVpVMHBFMmR4aUEyUTFMRDg4S2FZeVRCdVJfb0hBNl9fTS1PczlPZFVoUEhHQ0VKQWlNY2ZQeFlSazlXem5sYVpKRTgzcGhNeGtLSzMwdGdTclBBUjdxOGxzZklOckFBZDY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Seeking Alpha",
         "n_sources": 2,
         "lead_ts": 1796490008
-      },
-      {
-        "title": "What happens to a Bitcoin-backed loan when Bitcoin falls? Margin calls and forced sales explained - Nacionale",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWXFZczRHalZDa2ZxQTF3V0Njdk54WTZNdEZXNUJhVGdJR2ZNeHNmTklzTmZaa1UzR2FsRDk2YUdPbE1tcWEyMkNQdU5LMHc1Tmt4bjRYYzNjd0NXWXBjM0xvNkV1ZXdEa3JYelhrMXgzcVJhMVN6bE1JdVZSV3htWHl4Q0ZqSHVwaURfYlo1ODE5dlpyaFRZQWFDWlNRYWVWQkFwLXhxOEFHaUhmZUVjMUtWblRNQm15T2dmWDVB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Nacionale",
-        "n_sources": 2,
-        "lead_ts": 1796485025
-      },
-      {
-        "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 2,
-        "lead_ts": 1796470543
       }
     ],
     "sports": [
@@ -165,6 +179,13 @@
         "source": "CBC News",
         "n_sources": 4,
         "lead_ts": 1796514853
+      },
+      {
+        "title": "Norris on top in final Abu Dhabi Grand Prix practice - AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndkJnblljQjdJVWZxbm5kQmRrMENFdGhGeEFUcURfb1pCY3lqdjlNYVoyRjNwWDZ4ZUprWU9RNkMxdjI2SWpoZFlfbkN2RHBRcGlpbkIzdmlfWDktNmxJZnpIS3NxaUJTWUhQZll1NDNIdTAtUHZ0Rw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AFP",
+        "n_sources": 3,
+        "lead_ts": 1796472175
       },
       {
         "title": "Seahawks RB Jadarian Price out for season with torn ACL - Seattle Sports",
@@ -186,13 +207,6 @@
         "source": "Sky Sports",
         "n_sources": 2,
         "lead_ts": 1796509102
-      },
-      {
-        "title": "Sunday carries more weight for Sam Burns, Xander Schauffele at Hero World Challenge - PGA Tour",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHVJRnZIWVI4YU1uRDM4c3hyVGNJLS01VEp1QUZGY1RDZkg2WmM3UElfTVNPY2JPeTV1aUxyTE9rYndYMktUeDRzUHpLeldBM0R6V1MwNDgydEk1RU9fQTlrRzd4SFRDSERuSlZZN25yRmMwb1BWckdMNi1GU2s5U3hRUjZFUjNXYjYxWXpFak1oclhmbXdWRzVQQ2l2dFIyN0k3RXMxRE45b2pVS1hjTXl1c0wwQzhDOXBfNndkUjBkM0t0V2lhTWlUN1F1YzUwNHhFQVpRaVRhV0U?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "PGA Tour",
-        "n_sources": 2,
-        "lead_ts": 1796508826
       }
     ],
     "culture": [
