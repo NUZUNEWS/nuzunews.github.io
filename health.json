@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-06T08:10:33Z",
- "build_seconds": 27.0,
+ "built_utc": "2026-12-06T10:56:27Z",
+ "build_seconds": 118.5,
  "feeds": {
   "total": 460,
-  "ok": 453,
-  "empty": 6,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 450,
+  "empty": 9,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 103,
-   "clusters": 87,
-   "multi_outlet": 8
+   "items": 100,
+   "clusters": 80,
+   "multi_outlet": 10
   },
   "mideast": {
-   "items": 97,
-   "clusters": 72,
-   "multi_outlet": 12
+   "items": 100,
+   "clusters": 75,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 95,
-   "clusters": 87,
-   "multi_outlet": 6
+   "items": 91,
+   "clusters": 84,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 86,
-   "clusters": 76,
-   "multi_outlet": 6
+   "items": 94,
+   "clusters": 84,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 99,
-   "clusters": 87,
+   "items": 93,
+   "clusters": 88,
    "multi_outlet": 5
   },
   "sports": {
-   "items": 99,
-   "clusters": 88,
-   "multi_outlet": 9
+   "items": 98,
+   "clusters": 84,
+   "multi_outlet": 11
   },
   "culture": {
-   "items": 99,
+   "items": 98,
    "clusters": 84,
-   "multi_outlet": 10
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -59,24 +61,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 1,
-   "Middle East": 7,
-   "Business": 5,
-   "World": 7
+   "US": 6,
+   "Middle East": 6,
+   "World": 6,
+   "Business": 2
   }
  },
- "stories_folded": 31,
- "links_direct_pct": 21.1,
+ "stories_folded": 35,
+ "links_direct_pct": 24.6,
  "promo_filtered": {
   "puzzle answers": 1,
-  "no headline": 24,
-  "promo publisher": 3,
-  "shopping": 6,
-  "how to watch": 15,
-  "not an article": 23,
-  "betting picks": 12,
+  "how to watch": 13,
+  "no headline": 31,
+  "not an article": 31,
+  "promo publisher": 2,
   "fantasy advice": 2,
+  "betting picks": 16,
+  "sponsored": 1,
   "stock tips": 1,
-  "sponsored": 1
+  "shopping": 4
  }
 }
