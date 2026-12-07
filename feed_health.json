@@ -1768,8 +1768,8 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 190,
-    "last_fail": 1796601592
+    "fails": 191,
+    "last_fail": 1796605622
   },
   "https://www.france24.com/en/sport/rss": {
     "fails": 0,
@@ -1934,5 +1934,9 @@
   "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://www.nasa.gov/news-release/feed/": {
+    "fails": 1,
+    "last_fail": 1796605622
   }
 }
