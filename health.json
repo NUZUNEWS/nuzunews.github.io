@@ -1,54 +1,55 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-07T14:30:34Z",
- "build_seconds": 26.7,
+ "built_utc": "2026-12-07T14:45:33Z",
+ "build_seconds": 26.1,
  "feeds": {
   "total": 459,
-  "ok": 447,
+  "ok": 448,
   "empty": 8,
   "failed": 3,
-  "skipped": 1,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 135,
+  "direct_ok": 136,
   "failed_names": [
-   "France 24"
+   "France 24",
+   "Times of Israel"
   ]
  },
  "sections": {
   "us": {
-   "items": 99,
-   "clusters": 82,
-   "multi_outlet": 9
-  },
-  "mideast": {
-   "items": 97,
-   "clusters": 75,
+   "items": 96,
+   "clusters": 81,
    "multi_outlet": 11
   },
-  "world": {
-   "items": 94,
-   "clusters": 88,
-   "multi_outlet": 3
+  "mideast": {
+   "items": 101,
+   "clusters": 81,
+   "multi_outlet": 12
   },
-  "tech": {
-   "items": 97,
-   "clusters": 82,
+  "world": {
+   "items": 90,
+   "clusters": 87,
    "multi_outlet": 2
   },
+  "tech": {
+   "items": 87,
+   "clusters": 86,
+   "multi_outlet": 1
+  },
   "business": {
-   "items": 86,
-   "clusters": 74,
-   "multi_outlet": 5
+   "items": 102,
+   "clusters": 80,
+   "multi_outlet": 6
   },
   "sports": {
-   "items": 99,
-   "clusters": 87,
-   "multi_outlet": 10
+   "items": 100,
+   "clusters": 90,
+   "multi_outlet": 8
   },
   "culture": {
    "items": 99,
-   "clusters": 77,
-   "multi_outlet": 8
+   "clusters": 73,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -61,23 +62,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 6,
-   "Business": 3,
-   "Middle East": 8,
+   "Business": 5,
+   "Middle East": 5,
+   "US": 7,
    "World": 3
   }
  },
- "stories_folded": 35,
- "links_direct_pct": 30.8,
+ "stories_folded": 33,
+ "links_direct_pct": 30.2,
  "promo_filtered": {
+  "shopping": 6,
   "sponsored": 2,
-  "shopping": 5,
   "no headline": 20,
-  "how to watch": 7,
-  "fantasy advice": 1,
-  "betting picks": 9,
-  "not an article": 6,
-  "stock tips": 1,
-  "promo publisher": 1
+  "not an article": 5,
+  "betting picks": 10,
+  "how to watch": 8,
+  "promo publisher": 1,
+  "stock tips": 2,
+  "fantasy advice": 1
  }
 }
