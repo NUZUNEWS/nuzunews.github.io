@@ -1,54 +1,53 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-07T06:07:15Z",
- "build_seconds": 29.1,
+ "built_utc": "2026-12-07T06:22:18Z",
+ "build_seconds": 31.7,
  "feeds": {
   "total": 459,
   "ok": 439,
   "empty": 18,
-  "failed": 2,
-  "skipped": 0,
+  "failed": 1,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 137,
   "failed_names": [
-   "NASA",
-   "Times of Israel"
+   "NASA"
   ]
  },
  "sections": {
   "us": {
-   "items": 111,
-   "clusters": 87,
-   "multi_outlet": 13
+   "items": 105,
+   "clusters": 83,
+   "multi_outlet": 14
   },
   "mideast": {
-   "items": 101,
+   "items": 102,
    "clusters": 79,
-   "multi_outlet": 12
+   "multi_outlet": 13
   },
   "world": {
-   "items": 91,
-   "clusters": 87,
-   "multi_outlet": 3
+   "items": 92,
+   "clusters": 86,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 85,
-   "clusters": 84,
-   "multi_outlet": 1
+   "items": 88,
+   "clusters": 85,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 86,
-   "clusters": 77,
-   "multi_outlet": 8
+   "items": 92,
+   "clusters": 80,
+   "multi_outlet": 9
   },
   "sports": {
-   "items": 100,
-   "clusters": 86,
+   "items": 99,
+   "clusters": 87,
    "multi_outlet": 10
   },
   "culture": {
    "items": 97,
-   "clusters": 88,
+   "clusters": 87,
    "multi_outlet": 5
   }
  },
@@ -62,25 +61,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
-   "Middle East": 7,
-   "World": 3,
-   "Business": 3
+   "Middle East": 9,
+   "US": 6,
+   "Business": 2,
+   "World": 3
   }
  },
- "stories_folded": 41,
- "links_direct_pct": 23.8,
+ "stories_folded": 40,
+ "links_direct_pct": 23.6,
  "promo_filtered": {
   "sponsored": 3,
-  "puzzle answers": 1,
-  "how to watch": 10,
   "no headline": 21,
-  "promo publisher": 1,
-  "not an article": 8,
+  "not an article": 6,
   "shopping": 4,
-  "fantasy advice": 1,
+  "promo publisher": 2,
+  "how to watch": 10,
   "stock tips": 1,
   "promo code": 1,
-  "betting picks": 5
+  "betting picks": 4,
+  "fantasy advice": 1,
+  "puzzle answers": 1
  }
 }
