@@ -1,51 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-07T05:52:15Z",
- "build_seconds": 29.3,
+ "built_utc": "2026-12-07T06:07:15Z",
+ "build_seconds": 29.1,
  "feeds": {
   "total": 459,
-  "ok": 440,
+  "ok": 439,
   "empty": 18,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 2,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 138,
-  "failed_names": []
+  "direct_ok": 137,
+  "failed_names": [
+   "NASA",
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 100,
-   "clusters": 84,
-   "multi_outlet": 10
+   "items": 111,
+   "clusters": 87,
+   "multi_outlet": 13
   },
   "mideast": {
-   "items": 104,
-   "clusters": 80,
-   "multi_outlet": 15
+   "items": 101,
+   "clusters": 79,
+   "multi_outlet": 12
   },
   "world": {
    "items": 91,
-   "clusters": 86,
-   "multi_outlet": 4
-  },
-  "tech": {
-   "items": 88,
-   "clusters": 83,
+   "clusters": 87,
    "multi_outlet": 3
   },
+  "tech": {
+   "items": 85,
+   "clusters": 84,
+   "multi_outlet": 1
+  },
   "business": {
-   "items": 94,
-   "clusters": 78,
+   "items": 86,
+   "clusters": 77,
    "multi_outlet": 8
   },
   "sports": {
    "items": 100,
-   "clusters": 89,
+   "clusters": 86,
    "multi_outlet": 10
   },
   "culture": {
-   "items": 96,
-   "clusters": 87,
+   "items": 97,
+   "clusters": 88,
    "multi_outlet": 5
   }
  },
@@ -59,25 +62,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 9,
-   "Business": 4,
-   "US": 5,
-   "World": 2
+   "US": 7,
+   "Middle East": 7,
+   "World": 3,
+   "Business": 3
   }
  },
- "stories_folded": 43,
- "links_direct_pct": 24.1,
+ "stories_folded": 41,
+ "links_direct_pct": 23.8,
  "promo_filtered": {
   "sponsored": 3,
   "puzzle answers": 1,
+  "how to watch": 10,
+  "no headline": 21,
   "promo publisher": 1,
-  "how to watch": 9,
-  "shopping": 5,
-  "no headline": 22,
-  "promo code": 1,
-  "betting picks": 5,
-  "not an article": 6,
+  "not an article": 8,
+  "shopping": 4,
+  "fantasy advice": 1,
   "stock tips": 1,
-  "fantasy advice": 1
+  "promo code": 1,
+  "betting picks": 5
  }
 }
