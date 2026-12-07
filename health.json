@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-07T15:15:36Z",
- "build_seconds": 28.2,
+ "built_utc": "2026-12-07T20:10:02Z",
+ "build_seconds": 32.9,
  "feeds": {
-  "total": 459,
-  "ok": 449,
-  "empty": 9,
-  "failed": 0,
-  "skipped": 1,
+  "total": 460,
+  "ok": 453,
+  "empty": 6,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 93,
-   "clusters": 79,
-   "multi_outlet": 10
+   "items": 99,
+   "clusters": 75,
+   "multi_outlet": 16
   },
   "mideast": {
-   "items": 98,
+   "items": 102,
    "clusters": 83,
-   "multi_outlet": 8
+   "multi_outlet": 14
   },
   "world": {
-   "items": 91,
-   "clusters": 84,
+   "items": 90,
+   "clusters": 85,
    "multi_outlet": 5
   },
   "tech": {
-   "items": 90,
-   "clusters": 85,
-   "multi_outlet": 2
+   "items": 89,
+   "clusters": 84,
+   "multi_outlet": 4
   },
   "business": {
    "items": 99,
-   "clusters": 83,
-   "multi_outlet": 4
+   "clusters": 76,
+   "multi_outlet": 10
   },
   "sports": {
    "items": 99,
-   "clusters": 91,
-   "multi_outlet": 5
+   "clusters": 89,
+   "multi_outlet": 9
   },
   "culture": {
-   "items": 103,
-   "clusters": 69,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 89,
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
@@ -59,24 +61,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 4,
+   "Business": 6,
+   "US": 9,
    "Middle East": 3,
-   "World": 6,
-   "US": 7
+   "World": 2
   }
  },
- "stories_folded": 35,
- "links_direct_pct": 30.2,
+ "stories_folded": 36,
+ "links_direct_pct": 26.2,
  "promo_filtered": {
-  "shopping": 5,
-  "not an article": 5,
-  "no headline": 17,
+  "shopping": 6,
+  "no headline": 15,
   "sponsored": 2,
-  "how to watch": 7,
+  "not an article": 7,
   "stock tips": 2,
-  "betting picks": 8,
-  "promo code": 2,
-  "fantasy advice": 1,
+  "how to watch": 5,
+  "betting picks": 3,
+  "fantasy advice": 2,
   "promo publisher": 1
  }
 }
