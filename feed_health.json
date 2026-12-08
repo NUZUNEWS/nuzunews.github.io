@@ -1504,8 +1504,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:autonews.com+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1796691999
   },
   "https://news.google.com/rss/search?q=site:abc.net.au+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1768,8 +1768,8 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 204,
-    "last_fail": 1796687505
+    "fails": 205,
+    "last_fail": 1796692005
   },
   "https://www.france24.com/en/sport/rss": {
     "fails": 0,
