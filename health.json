@@ -1,54 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-08T13:51:37Z",
- "build_seconds": 25.3,
+ "built_utc": "2026-12-08T16:26:07Z",
+ "build_seconds": 32.4,
  "feeds": {
   "total": 459,
-  "ok": 454,
+  "ok": 455,
   "empty": 3,
   "failed": 1,
-  "skipped": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
   "failed_names": [
-   "Foreign Affairs"
+   "Times of Israel"
   ]
  },
  "sections": {
   "us": {
-   "items": 96,
-   "clusters": 77,
+   "items": 97,
+   "clusters": 84,
    "multi_outlet": 8
   },
   "mideast": {
-   "items": 99,
-   "clusters": 84,
-   "multi_outlet": 11
+   "items": 102,
+   "clusters": 83,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 98,
-   "clusters": 85,
-   "multi_outlet": 8
+   "items": 93,
+   "clusters": 87,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 90,
-   "clusters": 80,
-   "multi_outlet": 6
-  },
-  "business": {
-   "items": 100,
-   "clusters": 84,
+   "items": 91,
+   "clusters": 81,
    "multi_outlet": 7
   },
+  "business": {
+   "items": 99,
+   "clusters": 87,
+   "multi_outlet": 8
+  },
   "sports": {
-   "items": 100,
-   "clusters": 93,
-   "multi_outlet": 6
+   "items": 101,
+   "clusters": 89,
+   "multi_outlet": 8
   },
   "culture": {
    "items": 99,
-   "clusters": 91,
-   "multi_outlet": 6
+   "clusters": 89,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -61,24 +61,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
-   "World": 5,
-   "Business": 3,
-   "Middle East": 5
+   "US": 6,
+   "Business": 2,
+   "World": 4,
+   "Middle East": 8
   }
  },
- "stories_folded": 28,
- "links_direct_pct": 27.9,
+ "stories_folded": 24,
+ "links_direct_pct": 26.0,
  "promo_filtered": {
-  "promo publisher": 2,
-  "how to watch": 7,
-  "no headline": 11,
-  "betting picks": 1,
   "shopping": 11,
-  "promo code": 2,
-  "stock tips": 2,
-  "not an article": 29,
-  "fantasy advice": 3,
+  "no headline": 14,
+  "how to watch": 7,
+  "fantasy advice": 4,
+  "promo publisher": 2,
+  "not an article": 23,
+  "promo code": 3,
+  "betting picks": 1,
   "sponsored": 1
  }
 }
