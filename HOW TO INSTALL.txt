@@ -1,56 +1,25 @@
-NUZU NEWS 2.5.2 - UPLOAD TO GITHUB (made with Argus 1.0.3, 29 November 2026)
-=============================================================================
+NUZU NEWS 2.6 - UPLOAD TO GITHUB (made with Argus, 7 December 2026)
+===================================================================
 
-WHAT IS IN THIS FOLDER (upload these three over 2.5.1)
-  bot.py               NUZU's builder: 2.5.1 plus the fixes below
-  version.json         2.5.2
-  CHANGELOG.md         what changed, 2.5.2 at the top
+WHAT IS IN THIS FOLDER (upload these three over 2.5.2)
+  bot.py               NUZU's builder: 2.5.2 plus the changes below
+  version.json         2.6.0
+  CHANGELOG.md         what changed, 2.6.0 at the top
   HOW TO INSTALL.txt   this note (do not upload it)
-  README.md and .github\workflows\refresh.yml stay as 2.5 made them. If 2.5 is not on GitHub
-  yet, upload 2.5 first (ALL PROJECTS FOLDER\NUZU Desktop Folder\NUZU 2.5 - upload to GitHub),
-  then these three. 2.5.2 already holds everything in 2.5.1.
+  Everything else stays as it is on GitHub (made from your December 7th backup).
+
+HOW
+  1. github.com/NUZUNEWS/nuzunews.github.io -> Add file -> Upload files.
+  2. Drag in bot.py, version.json and CHANGELOG.md -> Commit changes.
+  3. Actions -> the refresh workflow -> Run workflow. The site rebuilds in a few minutes.
 
 WHAT CHANGED
-  1. News ABOUT the deals shows again. An older shopping rule still hid these real stories:
-       The New York Times  "Black Friday Deals and Holiday Sales Are Big Money for Influencers"
-       CBS News            "Black Friday deals enticing Americans after Thanksgiving"
-       Reuters             "Bargain hunters beat the sunrise to Black Friday deals"
-       WBKB                "Watchdog says Amazon Black Friday sales aren't real deals"
-       CNBC                "Best Buy reports comparable sales growth of 6.1%, highest in five years"
-     Influencers, Americans, bargain hunters, watchdogs and a store's sales growth now mark a
-     news story, but never when the same headline is also a deal list or a deal post.
-  2. Big gift numbers are news. RNZ's "Auckland teen collects 10,000 gifts for foster
-     children" and "Disneyland Paris volunteers wrapped 8,000 gifts for kids in hospitals" were
-     taken for gift guides. "50 gifts for teens" is still left out.
-  3. Paged listings out. "Science - Page 5", "All Obituaries - Page 10", "Just In News | Page 1"
-     (a section, topic or author page, not an article) no longer show. One was on the page today.
-  Deal lists and shopping guides still go.
-
-HOW TO UPLOAD
-  1. Open https://github.com/NUZUNEWS/nuzunews.github.io
-  2. Add file > Upload files. Drag in bot.py, version.json and CHANGELOG.md from this folder.
-     Commit message, for example: "NUZU 2.5.2". Commit changes.
-  3. Nothing more is needed: the refresh run picks up the new bot.py at its next build (within
-     15 minutes). To start at once: Actions tab > refresh > Run workflow.
-
-CHECK (about 20 minutes after the upload)
-  - https://nuzunews.github.io/health.json shows "version": "2.5.2".
-
-TESTED ON THIS PC (29 November 2026, on these exact files)
-  - Every recorded feed item of 21, 26, 27, 28 and 29 November (140,362 items, eight
-    recordings, the six earlier ones and two from today) went through 2.5.1 and 2.5.2. Only
-    the stories above are kept now (9 items), and 79 paged listings are left out now. Nothing
-    else changed. Every one of those headlines was read. None is a deal list.
-  - A real build with live feeds: 154 seconds, 459 feeds (436 ok, 23 empty, 0 failed), 139 of
-    the 140 direct outlet feeds had news (one was empty, none failed), health.json 2.5.2. 711
-    headlines on the page, with no deal lists, non-article pages or empty headlines. Every
-    item it left out that earlier test builds had not seen was read (8: three paged listings,
-    five deal lists).
-  - Argus's own NUZU test passes on this bot.py: nuzu_holds_the_heard_video.
-  - bot.py passes the Python 3.11 check GitHub needs (0 problems).
-  - 29 made-up headlines checked: "Influencer-approved Black Friday deals" and "Black Friday
-    deals for Americans: TVs from just $199" stay out, the five stories above stay in.
-  - The page's look did not change (only which items it lists), so 2.5's contrast and feature
-    checks still hold.
-  Untouched: nuzu-bundle.js, sw.js, manifest.json, .well-known, twa-manifest.json and every
-  Play Store file.
+  1. UNITED STATES VIDEO = CNN 24/7 (youtube.com/watch?v=yD2DZt0lq24). Checked 7 Dec: live since 14 Oct and
+     allowed in other sites. Note: it is CNN's 24/7 stream of CNN Originals (their shows), not the live newsroom.
+     ABC News Live is live today, but ABC starts a NEW stream every day, so the fixed address NUZU kept as
+     its backup went dead - that is the month of no US video. CNN's and ABC's current live streams are the
+     backups now.
+  2. PHONES: no videos down the page any more. Only France 24, moved to the top just under the top 10 stories.
+  3. PHONES open with video OFF and in BLACK mode. Turn video on with the video switch; it is remembered.
+     Desktop is unchanged (video on, follows the computer's light/dark setting until you pick one).
+  Argus's NUZU tab keeps working the same way (nuzu_video_on and #ob-skip are untouched).

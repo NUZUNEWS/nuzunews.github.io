@@ -1,5 +1,14 @@
 # NUZU NEWS - changelog
 
+## 2.6.0 - 7 December 2026
+- United States video: CNN's 24/7 stream (youtube.com/watch?v=yD2DZt0lq24, live since 14 Oct 2026), with
+  CNN's and ABC News's current live streams as backups. ABC News starts a new stream every day, so its fixed
+  backup id had been dead for a month.
+- Phones: the five videos down the page are gone (they took forever to load). The ONE phone video is France 24,
+  at the top just under the top 10 stories, as the desktop's video row sits under them.
+- Phones open with video OFF (nothing loads until it is turned on) and in black mode (the phone's light setting
+  is followed only on desktop). A choice you make with the toggles is remembered as before.
+
 ## 2.5.2 - 29 November 2026 (made with Argus 1.0.3)
 
 - **More news about the deals back.** An older shopping rule still hid stories ABOUT Black

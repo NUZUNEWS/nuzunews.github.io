@@ -7600,7 +7600,7 @@ ts_html += '''<div class="search-bar-wrap">
 import json as _nzjson
 
 NZ_VIDEO_TILES = {
-    "us1":       ("United States",      ["live:@ABCNews", "vid:fcQXGWwEbMo"]),
+    "us1":       ("United States",      ["vid:yD2DZt0lq24", "live:@CNN", "live:@ABCNews"]),  # 2.6: CNN 24/7 (ABC starts a new stream daily; its fixed id went dead for a month)
     "france":    ("France",             ["vid:HvZt-nh9sGg", "live:@France24_en"]),
     "bloomberg": ("Bloomberg Business", ["vid:QB5BNdBFujE"]),
     "europe":    ("Europe",             ["vid:pykpO5kQJ98", "live:@euronews"]),
@@ -7629,13 +7629,11 @@ NZ_WAITING_ROOM = ["us1", "france", "us2", "europe", "australia", "india",
 NZ_BACKUPS = ["uk", "japan", "asia", "canada"]
 # The single video at the top of a section on phones (sports removed 7 Nov 2026:
 # no reliable 24/7 sports stream - and NUZU shows no dead links).
-NZ_PHONE_SECTIONS = {
-    "section-us":       ("us1",       "U.S. Live"),
-    "section-world":    ("france",    "World Live"),
-    "section-mideast":  ("mideast",   "Middle East Live"),
-    "section-business": ("bloomberg", "Bloomberg Live"),
-    "section-culture":  ("culture",   "Culture Live"),
-}
+# 2.6 (the user, 7 Dec 2026): phones show NO video down the page - they took forever to load.
+NZ_PHONE_SECTIONS = {}
+# 2.6: the ONE phone video - France 24 - at the top, just under the top 10 stories, as the desktop's
+# video row sits under them. Phones open with video OFF and in black (dark) mode.
+NZ_PHONE_TOP = ("france", "France 24 Live")
 
 _NZ_YT_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -7739,6 +7737,15 @@ for _vk in NZ_MAIN_LIVE:
                 '      <span class="feed-country-label">' + NZ_VIDEO_TILES[_vk][0] + '</span>\n'
                 '    </div>\n')
 ts_html += '  </div>\n</div>\n'
+if NZ_VIDEO_IDS.get(NZ_PHONE_TOP[0]):
+    ts_html += (
+        '<!-- 2.6: the one phone video, under the top 10 (hidden on desktop) -->\n'
+        '<div class="mobile-section-video-wrap" data-msv-section="top">'
+        '<iframe data-msv-src="https://www.youtube.com/embed/' + NZ_VIDEO_IDS[NZ_PHONE_TOP[0]]
+        + '?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0&playsinline=1&enablejsapi=1"'
+        ' allow="autoplay;encrypted-media" allowfullscreen></iframe>'
+        '<span class="msv-label">' + NZ_PHONE_TOP[1] + '</span></div>\n'
+    )
 
 html_parts.append(ts_html)
 
@@ -8658,7 +8665,7 @@ window._nz_scroll = function(el, behavior) {{
   try {{ stored = localStorage.getItem(LKEY); }} catch(e) {{}}
   if (stored === '1') {{
     setMode(true);
-  }} else if (stored === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {{
+  }} else if (stored === null && window.innerWidth > 900 && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {{
     setMode(true);
   }} else {{
     setMode(false); // default dark
@@ -8672,7 +8679,7 @@ window._nz_scroll = function(el, behavior) {{
     window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', function(e) {{
       var storedPref = null;
       try {{ storedPref = localStorage.getItem(LKEY); }} catch(ex) {{}}
-      if (storedPref === null) setMode(e.matches);
+      if (storedPref === null && window.innerWidth > 900) setMode(e.matches);
     }});
   }}
 }})();
@@ -8688,7 +8695,11 @@ window._nz_scroll = function(el, behavior) {{
       ifr.src = ifr.getAttribute('data-msv-src'); ifr.removeAttribute('data-msv-src');
     }});
   }}
-  _loadMSV();
+  // 2.6: a phone opens with video OFF (the user, 7 Dec 2026) - nothing loads until it is turned on.
+  var savedV = null;
+  try {{ savedV = localStorage.getItem(VKEY); }} catch(e) {{}}
+  var phoneOff = savedV === null && window.innerWidth <= 900;
+  if (savedV !== '0' && !phoneOff) _loadMSV();
   function _killMSV() {{
     document.querySelectorAll('.mobile-section-video-wrap').forEach(function(el) {{
       el.classList.add('msv-killed');
@@ -8728,15 +8739,13 @@ window._nz_scroll = function(el, behavior) {{
     vtoggle.checked = !on;
     try {{ localStorage.setItem(VKEY, on ? '1' : '0'); }} catch(e) {{}}
   }}
-  var savedV = null;
-  try {{ savedV = localStorage.getItem(VKEY); }} catch(e) {{}}
-  if (savedV === '0') setVideoMode(false);
+  if (savedV === '0' || phoneOff) setVideoMode(false);
   vtoggle.addEventListener('change', function() {{ setVideoMode(!vtoggle.checked); }});
   // Wire mobile video toggle to same setVideoMode
   var mobileVToggle = document.getElementById('mobile-video-toggle');
   if (mobileVToggle) {{
     // Sync initial state
-    if (savedV === '0') mobileVToggle.checked = true;
+    if (savedV === '0' || phoneOff) mobileVToggle.checked = true;
     mobileVToggle.addEventListener('change', function() {{
       setVideoMode(!mobileVToggle.checked);
       if (vtoggle) vtoggle.checked = mobileVToggle.checked;
