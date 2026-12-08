@@ -1,6 +1,239 @@
 {
-  "today_date": "2026-12-07",
+  "today_date": "2026-12-08",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch - The Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 5,
+        "lead_ts": 1796687164
+      },
+      {
+        "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways - PBS NewsHour",
+        "link": "https://www.pbs.org/newshour/show/beating-death-of-chinese-immigrant-chef-sparks-protests-for-justice-and-safer-nyc-subways?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "PBS",
+        "n_sources": 5,
+        "lead_ts": 1796687131
+      },
+      {
+        "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls - CNBC",
+        "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 5,
+        "lead_ts": 1796686183
+      },
+      {
+        "title": "Schumer sets Democratic agenda: \u2018Economic populism with a middle-American flavor\u2019 - Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/07/schumer-sets-democratic-agenda-economic-populism-with-middle-american-flavor/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1796687477
+      },
+      {
+        "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjZLSlZlWElCSlZ5bFdyWVptR0ZoUk8zOV9KREFBNGlYQldhTlhJYWF5VWo1NEFOblNXeVR5TTVjRTNudzFvZnM3UVRBZzRiNEJBd2hIZERrdWtPaUdwVmNxX0tDQnpxRGVQZEtQVjRuMXVmUW5yNm9IMno3OFZ3NTBBUkV4WWNuNHlMbzRIejM0YVJHdmc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WSJ",
+        "n_sources": 2,
+        "lead_ts": 1796685540
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Gadi Eisenkot, whose son died in Gaza, is poised to lead Israel after a dogged rise - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 5,
+        "lead_ts": 1796684923
+      },
+      {
+        "title": "Israel\u2019s Eisenkot Is Close to Forming a Coalition Government - Foreign Policy",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktsX0ZuT0pFcUh1aHZrbU9KdE1CaVcwNW5oUldjcjZiemFXOVNndVRWaVh4Y1dSTUw2QUlKQjU2ZDdGVzU2MXRYSVQ2V2FTem1BVndpWUlZdWl6cVo4Q2YyaFQtdUE2eVZZQmdtZGhjQzRKeEk0Y1NnNEdoYjlpT0RhX3F0RGo0d2Y1cjhzNnpKbkJsQVZSemF2RGgzbmtZR1NsT0tPRzVFMFo0SXBUUDN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Foreign Policy",
+        "n_sources": 5,
+        "lead_ts": 1796681970
+      },
+      {
+        "title": "UAE trained Colombian mercenaries to fight in Sudan in support of paramilitaries, report says - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUUtRM2ZmUDhRbHJ6bGQ0WVdWSWtDRFNQWDFVel85TWxaT0gxMElhTWRoU19OaEZqNEVnSjBZci1sR0Y1LXJIOFhScVZzMnVDa2ZFWmZFVDBFU243UFF2VUQzUUlwQ2hhR1VLT1BDVGQ5QWtvNU5Gc0JzeksyeGViMVYzOVBBWUNYeDl3X01FVDdsVnFJNEhRc2k5Mmp0U3J1VWhsQ2tmOFJkd3U3RFJFbFowSlF2Q0s4R0l1ZlJ1UktnbWNfRUxBQkRKUFhLTVk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1796683644
+      },
+      {
+        "title": "Iran's Araghchi to visit Baghdad, Erbil on Wednesday: Foreign ministry - Region - World - Ahram Online",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81UUR4a1A4NjhvVjl6VGJHY0pEMllKb19ob09yTHZyVjE0c1UtbG1wd2dRSHRobllZal9mYktyUy1SUHhXbUthSWZVb19WUUt5SnlMWVhtMkI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Ahram Online",
+        "n_sources": 3,
+        "lead_ts": 1796641805
+      },
+      {
+        "title": "BBC News taps Marsh as Middle East biz correspondent - Talking Biz News",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONktXVWc0QzRPZ2pkTG8wOTFmamlXQXNTM3VIb25RQndGNlJLZFlCdGg1RmpuSHNHME40Q3l5N3pyWkdBQVNWNDItNzhiUGtNSGdYaHZ0bk5lSERkaHZWMmZtYkY5TW4tSDc2QXYtVVgtNnFBZDA5cWI5ZElpcmIzTExLSXNKQUFlVnZtc3JNaTQwNkFtbVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Talking Biz News",
+        "n_sources": 2,
+        "lead_ts": 1796685281
+      }
+    ],
+    "world": [
+      {
+        "title": "UK sets May 2027 start date for sweeping social media ban on under-16s - France 24",
+        "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "France 24",
+        "n_sources": 5,
+        "lead_ts": 1796683957
+      },
+      {
+        "title": "Wall Street\u2019s New Overnight Session Kicks Off in Asia with Nvidia-Led Tech Weakness - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMlNyNUxySXg3UVlCUG5QYTN0VHd0WFpBTTBmNVQ3Zi1fMi02TkFFTkVCWUVOTDA5RFJPN1RHNG1hM3pLbVRSRktVdE5KQVJGaWR2dXFDbmhrenRRZUJvWXRGck5OaTBPamdlWUVjbExKM0E5LTBIUTM4cWNoSlpfRkxmTE56R05rdmNtaWlwejZpUEFDWWQtQjdSWS1ZYXlLSzQ5VHRqMkNDUjJOa1MzY0VCS3NZdlVRX2dCd0piQ0huakg5V1VuSUI4dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 4,
+        "lead_ts": 1796684509
+      },
+      {
+        "title": "U.S. Fed interest rate decision looms, global markets brace - Ticker News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Ticker News",
+        "n_sources": 2,
+        "lead_ts": 1796681376
+      },
+      {
+        "title": "Nigeria Ebola: WHO Confirms country is free of Bundibugyo virus - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BSERPVXdKVUlkbmd3aFFndmdsNmYwbzhGbzNXQW5Ea0F6WHBDUkNzQzV2LUREbWsxZ08tQTFmMy1YRlJiRzlJRjZzWldneFRUQmxTYzZkcFpzSFhoWnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1796644370
+      }
+    ],
+    "tech": [
+      {
+        "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 3,
+        "lead_ts": 1796640472
+      },
+      {
+        "title": "Here are the first photos from NASA\u2019s new Roman Space Telescope - The Verge",
+        "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Verge",
+        "n_sources": 2,
+        "lead_ts": 1796687161
+      },
+      {
+        "title": "A24 raises $400 million at a $5-billion valuation after a record box office year - Los Angeles Times",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE1NZzExT2cxQVRsbWFMRjloeDhzTWVGTEcxeXpsWEJkaUt6WFkwTW5nSTJEMUh5bFgwdE00NHp6eEZrMTY1SlMxTEVIMnV0SHZ2SGZ3QVBSYkpTYkxjZU9tSG5hRWl1cW42Nzcxc25xTk5xRVUzdHF0UFg2cV9FbkxzcmRqMG9XUG5XYWF1dk9hekxuVGdoQ00xRjVaZnlqUVA4Q2xyOERobmF1S3phXw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "LAT",
+        "n_sources": 2,
+        "lead_ts": 1796670964
+      }
+    ],
+    "business": [
+      {
+        "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript - CNBC",
+        "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 6,
+        "lead_ts": 1796688031
+      },
+      {
+        "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall - CNBC",
+        "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 6,
+        "lead_ts": 1796686575
+      },
+      {
+        "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours - MarketWatch",
+        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "MarketWatch",
+        "n_sources": 4,
+        "lead_ts": 1796684760
+      },
+      {
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing - BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 3,
+        "lead_ts": 1796678190
+      },
+      {
+        "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1796684938
+      }
+    ],
+    "sports": [
+      {
+        "title": "Austin Simmons Reportedly Declaring for 2027 NFL Draft, What is Missouri QB's Projected Draft Stock? - Bleacher Report",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcFg5RmRGT0s1TFRXVG51ME5SWmlNWkMzV1YxTTFoMXFYZTNPN0RQU0JEckxDWTRQaUZfM3hVQkE3ZkhoOWJPVHpkYVR2clhFa0hfMlRsLS1FSUdtZ09XVXZISkhLM2NJQW5ES0pldEk3LVUwYlpnTEJsOEYtazQtb1dEOHlreW5uTEREN0NRUXZXa1ZfT3c0UUhlNkVEQmxDcjB0T2tTRjNZVTF4eHo1LWtFNEpZdEh5dnRUMVREV0JHU21oVVptVXE2SFFyUXZV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "B/R",
+        "n_sources": 5,
+        "lead_ts": 1796686650
+      },
+      {
+        "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites - NCAA.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVFzN09odWlJcVFUR1NBU0s2UWRmTlRPdkxLWEYyZVAzZWNHOHBJdGxxbDZ6Tk1pUlBmTzJlcFFXeENxbUx0YXZEYjFUN2stNnppR2VkWnNaT0U3dUZJNUJQeUhaQnNXTlpwMnVybERfMVRlVUpoR3ZYTW9STlBObVhQTTNJSGlUMlBvWkE2TXl4YkhudzZyNmltb3hrREx1VXFCQVBMTW4ydTFwVVFzRVZ6ZkM1Z0FwdmfSAb8BQVVfeXFMTVMtUDZONDJyclNhWV9RMk9xX3YzNmdEX1lVSWhKYnBWRC1qN2MwbklvUU1xekdVYjdrOEtJQmN3Y2lxYWJtYy1rVDFnLVYtZ3RmZEtuWG5ZUzlTQ0YwMVp1UTJBbGZqZmJBS1VmRUFLdVRKZERtUjQxa1Z3ZWUtMm5LUEI1d0RjNVVzNHJaNDJPMEFjb0o5eWw2WEJDWVhUVS1Oa2huSGNRY0FZb0NUcW5OQW5NM2t0aF9IajVHNUU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NCAA",
+        "n_sources": 4,
+        "lead_ts": 1796688074
+      },
+      {
+        "title": "Cowboys vs. Seahawks live updates, inactives, where to watch: Seattle fighting for playoff spot, Dallas tries to rebound from crushing Thanksgiving Day loss - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nfl/live/cowboys-seahawks-score-live-updates-week-13-monday-night-football-stats-highlights-where-to-watch-235218987.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1796687538
+      },
+      {
+        "title": "NBA Says It Was Unaware of Jontay Porter's Gambling Before His 'Misconduct' as a Player - Bleacher Report",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVBQY0J2T1pGM3hJMWktdGp1RXFyZ1ZzRGtLV1RKdzdnejQ3QUY5S1d3ZTI0S3NnbUtrT1plbFZMLU13ZFJzZ0xzYmVHVklWbHNCdm1iVnY1UlFZb1dCbVJUQm92bFBCMnVXMU5UT0tlX1FpazJTT0VtVFhtSGhKNHJGY0FhWW9hXzlRUWNuNTVORS0talVmVHFOU2FsRGdLaHVJVkEwVU90TUNvcG9KbWJ1QXk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "B/R",
+        "n_sources": 2,
+        "lead_ts": 1796685786
+      },
+      {
+        "title": "Pioneer, captain, record-breaker: Heather Knight retires from all cricket - The Guardian",
+        "link": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 2,
+        "lead_ts": 1796684160
+      }
+    ],
+    "culture": [
+      {
+        "title": "Kate O\u2019Flynn Explains How Christmas Came Early With Golden Globe Nominations For Her Roles In \u2018Widow\u2019s Bay\u2019 And \u2018Tender Loving Care\u2019 - Deadline",
+        "link": "https://deadline.com/2026/12/kate-o-flynn-golden-globes-widows-bay-tender-loving-care-1237243697/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 5,
+        "lead_ts": 1796688382
+      },
+      {
+        "title": "Halle Berry\u2019s ex claims she mocked their son\u2019s testimony during Thanksgiving amid custody battle - Entertainment Weekly",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0txMC1pOXN1ZFBDRVYzT21KV3IybjE5cHllNFRWdGxrY2pZQVF4cFVNdVRVdklpbDdKVlVKX2JnRGRwVXJVbmQyOTNkczJJaDJ5SUhxaEt4TXEtSVhQS2R4aWRVdW0xbGVuUms1ZUJQTVl6SVgwMUIxM0x0blZKUUpFNWI3QXZ2dnQxXzdSYlRmNU9n?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "EW",
+        "n_sources": 3,
+        "lead_ts": 1796683244
+      },
+      {
+        "title": "Taylor Sheridan & Ron Howard To Urge Congress To Quickly Pass Federal Tax Incentive; Set To Testify At Hearing This Week - Deadline",
+        "link": "https://deadline.com/2026/12/federal-film-tax-backers-testimony-cost-1237243425/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 2,
+        "lead_ts": 1796681918
+      },
+      {
+        "title": "Florence Pugh Swaps \u2018Dune\u2019 Method Dressing for Iris van Herpen\u2019s Otherworldly Couture - WWD",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTI3WkNKVDRES09GeC1iNkJxTDVySm9DMWZtYVJjR193V1l3a095UTJKMGNsNDhKVjFUazh1WEJ2ZXJBSHItU3pDZ1dVU1lreTZqMDF0Ujc2UWVPMmZKWnp5RDhUbHd4dDBHYUpuMng5MkdDZmNxSHdEWDgwQlFJeTNGWWU0OG1vTG44S0Z3d3RVaExaamZNR0RmSFF4V0l4Z0hqSU1Ea3RLQ0MwZ0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WWD",
+        "n_sources": 2,
+        "lead_ts": 1796679918
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript - CNBC",
@@ -258,267 +491,6 @@
         "source": "Deadline",
         "n_sources": 7,
         "lead_ts": 1796674555
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes - TechCrunch",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVdOUDBBS2Ftbk90eF8weFZYUXFrall6X2FVMDY4QTZPdVIyUDFBQldzOVdjOFgxWjVydnFIcmVjdFB6T0JTTW11VUt5c25MdGhvZUhIVUd4M3cxS2EtTnJweE5Oc0JuMC01bXMybk9meXg4SUNJOTNxNlozLW1LTEV1RTRZbUQ3SnZyR2RWQjJUWEdlSVJYWDlJQmdmWGxJbGs0Z0JYdDc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TechCrunch",
-        "n_sources": 9,
-        "lead_ts": 1796588962
-      },
-      {
-        "title": "Sen. Chuck Schumer says he will not seek re-election in 2028 - NBC News",
-        "link": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
-        "n_sources": 9,
-        "lead_ts": 1796565075
-      },
-      {
-        "title": "Fort Hood gunman Nidal Hasan executed by firing squad - CBS News",
-        "link": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 9,
-        "lead_ts": 1796521455
-      },
-      {
-        "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNN",
-        "n_sources": 8,
-        "lead_ts": 1796592801
-      },
-      {
-        "title": "Chuck Schumer, Senate Democratic Leader, Won\u2019t Seek Re-Election in 2028, Ending a Nearly Half-Century Run - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 8,
-        "lead_ts": 1796588381
-      }
-    ],
-    "mideast": [
-      {
-        "title": "The New York Times. . The Israeli opposition leader Gadi Eisenkot told the country\u2019s president on Sunday that he was ready to form a new government. If he succeeds, it would clear the way for him to replace Prime Minister Benjamin Netanyahu as Israel\u2019s lea - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOE9HTzRzaEhwSllSR0RSeHRSRDZVcTBPSkZheko3cXV1andKckJqR2tJM3hKbVU2VDNlN24wRng3V3ZIa0NKVmpBb0E0SmpBYlRVc1U3dUFJemI3d2xuWVJPbm1mYlg3VVhURkVZbldWd2FockVrSE1VWGpRdzQwWnpmenQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 18,
-        "lead_ts": 1796592905
-      },
-      {
-        "title": "Israel\u2019s Eisenkot announces formation of new government to oust Netanyahu \u2013 latest updates - The Guardian",
-        "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 16,
-        "lead_ts": 1796592278
-      },
-      {
-        "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel - New York Times",
-        "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 8,
-        "lead_ts": 1796598931
-      },
-      {
-        "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 8,
-        "lead_ts": 1796514480
-      },
-      {
-        "title": "US says F-16 likely downed by \u2018incorrect targeting\u2019 near Iran - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFHSAacBQVVfeXFMTkVjbnB6NzhWOTlNWmlTVXVlU0J5bWdpTjEzRjc0alY4X19qQTlxZzdkdjRjdkY2eE5RdmJrQjAyNGt5WERRQnVpUlZxQW1PbFVVMmJMSmpIdXFRNDg1YmFNMHk1RHM1djBjUThEQ1JyRzlZSEVzN3NZblFkbkcwV2RrTTBPRWZyWGZTN1ZVRTBiLTFuRGJsN2lYaE9aRXNoaDJBQ0JLQlk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 7,
-        "lead_ts": 1796600250
-      }
-    ],
-    "world": [
-      {
-        "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 7,
-        "lead_ts": 1796514480
-      },
-      {
-        "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZE92a2pmczlfZFRCTHN6ZHA3amp5azNGcEppMENUM0p0UVBqSmJ5SU1WbEJVT01xenZFQVZiV1kwSjZtUUxCQmNYTHhFZXlQTlRoTDVJdFlxcUR6Nnc1YWhMLTN5OEJrMWJVdHN6cVNEODU4RHlSVm9DZE5UdE51RjctMHR6MVJhYi1QV282SU50N0NISlNyN3dXZ3cxYm50ckQyRlh5V3I0NXEyeWdCN2hYT2xWdDByT1NvS2NRVUNsak9rUVgyS3I4b1FZb05G?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1796534100
-      },
-      {
-        "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief - The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1796534100
-      },
-      {
-        "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjgyWEFpdDhDMDF1N2NYV0tNZzRPSUlRQm9adEQ5UkpKSE85NC1KVHRfTHBtM01JQlZvMWZrYkVrazdVSkVhNjFzRVBPaG5ObHRqWkJJbnI0ZndBMnpQZVlUcWtWaUxSZWNzMFUxcXl6TnNNbmNUeUFjaHd3MUtGQ2Jfcm1zcGtsb3A5UVhuSWhfM3FEbWp6WE9NNnVQMmZoUC1DXzhWNmhQaUtldXNjUmRoSVNwS3diTDFPNDdSckt6N210Z1JMTmxGcmdrZUpj?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1796524680
-      },
-      {
-        "title": "One Australian hostage killed by militants in Pakistan mine attack - The Guardian",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1796515740
-      }
-    ],
-    "tech": [
-      {
-        "title": "Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says - ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenEtNEtDQUZEQlZKdUlKZ0ROTWJBcko3cEI0cnZKb2FSOUNVNnBQNlZwaWhfcVpnQWxCcC1rdU1Odm5wVF9BN05zSXBmb1BJVjdRa0JNZmlwQUFDYXVjWmxydC0xY0I5RnpGeFE3VDNLQ2ZnV2J5Q2MwVmNUb0JmckZpaVQ4NlVkcTN3UzZvOG5ld9IBlwFBVV95cUxQZUdkS1FEWjUtOWtOZXlhZkZ2S001RnBUNFpINVlsc0hYZnpLd2dKRndEREVFd0lVM09WOUYwMjZVNW5pb3lPNUxLSHdQbEk5Y1JST1RTZVAxMTdJYmZJeFk3QXItbnBSZm9ITVFKMGw3bUgwY2hTVzVISHZucHhqeF9odklTTWNZb1JNQ1diUU1MM2JMeXQw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 13,
-        "lead_ts": 1796570332
-      },
-      {
-        "title": "Kate McKinnon gave Bowen Yang's Jensen Huang a grillin' on last night\u2019s SNL - A.V. Club",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzdnNVlacktPOVExQTdEMW56NjBReEs0c3l1cFlWdTVSVTd0RGtObW9qYjJMeW5Gc1g2dWpiN1U2VTNWUkxLcHBJc1dDMWs1eWdoWnVnUnZZcEdJSXhrLXlCZ3ZzWG93T2QtUzFpUUt0Njg2WHZSTG9xaUs4VWZsbEh0ZXJOUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AV Club",
-        "n_sources": 12,
-        "lead_ts": 1796570045
-      },
-      {
-        "title": "Bowen Yang and Kate McKinnon return to 'SNL' in spoof of Jensen Huang hearing - Mashable",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzFpaHN2cWUyR2Y5V1lWMjFodUFoZE15RVhNZS1rbGZhWGd0cTF1RXduS2pGT3hScll2R1dNbmZpWC1mYzBwaDB6XzdRSE5oOXZYSUo3TUJBNWdDUXN4ZEItRzVvemUtcUZQMjVHUE1sSUZmNGs0UkdCeWtQbnE1czRVT21aZHNpN2VYRDZmQ3owLV9zcWpYa2NXdHg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Mashable",
-        "n_sources": 9,
-        "lead_ts": 1796568043
-      },
-      {
-        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
-        "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 9,
-        "lead_ts": 1796552654
-      },
-      {
-        "title": "On \u2018S.N.L.,\u2019 Yang and McKinnon Skewer Jensen Huang\u2019s Senate Testimony - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1Y3Q0Rwd2VHQXhxaGJwZFp3anBwako4ZFJhQTJWS3Vvc1FDNmZvaURPYkJzczB6NU03dGxwS3J0UTdPWHRyaFozUWhYVWZ2Y1BueVdWUktmMDUwYmxvZ3hQTHhqSnlJR2dTR0dsNHhzTk83aXhWUFlTd0twVzJNRGp2ZEk5OGhUSl9yajlraGlhUDVIbFpibTFqUGR4N0hNUEE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 8,
-        "lead_ts": 1796565198
-      }
-    ],
-    "business": [
-      {
-        "title": "\u2018I Don\u2019t Dispute That There Is Smuggling\u2019: 5 Takeaways From Nvidia CEO Jensen Huang\u2019s House Interview - Barron's",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Barron's",
-        "n_sources": 9,
-        "lead_ts": 1796510280
-      },
-      {
-        "title": "Transcript reveals new details in Jensen Huang's closed-door testimony - CBS News",
-        "link": "https://www.cbsnews.com/video/transcript-reveals-new-details-in-jensen-huangs-closed-door-testimony/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 8,
-        "lead_ts": 1796521706
-      },
-      {
-        "title": "Kate McKinnon gave Bowen Yang's Jensen Huang a grillin' on last night\u2019s SNL - A.V. Club",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUzdnNVlacktPOVExQTdEMW56NjBReEs0c3l1cFlWdTVSVTd0RGtObW9qYjJMeW5Gc1g2dWpiN1U2VTNWUkxLcHBJc1dDMWs1eWdoWnVnUnZZcEdJSXhrLXlCZ3ZzWG93T2QtUzFpUUt0Njg2WHZSTG9xaUs4VWZsbEh0ZXJOUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AV Club",
-        "n_sources": 7,
-        "lead_ts": 1796569922
-      },
-      {
-        "title": "CIA director pressed on Nvidia CEO Jensen Huang's security clearance, China concerns - Fox Business",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMURYNGUzNWdfYkgxa2kxWFNTZnJtQ1Z6MXFETmVXa0JYWDA0TW42Njcwc19GZEFsdjJnc1YtbjFJTkpSNnhLak1Qb1RRekdNb2FWTkI2bmlfN0tXWnp1c2FkdjRQNjBTLWYxUW15anpGYnVIZ0JHQTFtcnZLem90OFBtT29Va2xGU3poYm8tZ3FVdXhhVzV4TDBBMEdtVWRKUjduaVZRWXRyemlBanFVUDEzTzUxWGfSAbwBQVVfeXFMUGNoakU3eHI0R3lyZzVpV0xLS3RkT1JsU05wdjhOcWt1NFJQOWNVNkZzUEhTYjM5WXVHTlhZLXhBOGhuM0ZTV3NOdWNNdnlaVVV1TlRrR3FWVFNzQ2ZNaHFsbU43cDVERW1nUnNKSlhQdDg3SjN4Vl9UY1hKekRkR21XenY5OHYtbDdGZmhWMUpwZEJuY29haVRaVkJZZ3p2WnE4bnFhLTVQaXNxZ092Z1hGY0pZQTJibTl2dWs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Fox Business",
-        "n_sources": 7,
-        "lead_ts": 1796535780
-      },
-      {
-        "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNN",
-        "n_sources": 6,
-        "lead_ts": 1796592801
-      }
-    ],
-    "sports": [
-      {
-        "title": "Verstappen caps sensational race to win season-ending F1 Abu Dhabi GP - Yahoo Sports",
-        "link": "https://sports.yahoo.com/f1/articles/verstappen-caps-sensational-race-win-154839376.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 11,
-        "lead_ts": 1796572119
-      },
-      {
-        "title": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of the season - The Guardian",
-        "link": "https://www.theguardian.com/sport/2026/dec/06/max-verstappen-wins-abu-dhabi-f1-grand-prix-oscar-piastri-kimi-antonelli?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 10,
-        "lead_ts": 1796572020
-      },
-      {
-        "title": "Max Verstappen wins final F1 race of 2026 season in gripping Abu Dhabi GP \u2013 live reaction - The Guardian",
-        "link": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 10,
-        "lead_ts": 1796571165
-      },
-      {
-        "title": "College Football Playoff bracket, schedule, rankings, seeds - NCAA.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUs2d0RiNElTSzk3MjM2WUtZdVp6RDVVX0JncW8yM3VhTjA4VmMzd1VnaXdjQXdEdW1hMWMtREpCTV81NzJYNkhfV1VHRVRqVHdCT2xwYkgxcm1RVmU0MDJqTXlaUlNrUVFGQW5fWlNLZEM0ZzMzbGlJYWNnbHFJQjNIRjVFRDgzQnh2TXFyaWxuLWtNX0FuUFIzRExacTZ3X3JuVF9MLUFzOVdZUVVv0gG0AUFVX3lxTE1GQU9xQjltOXN1dF9OZEtRUllMdW5PbnVyUE5zcW1JVWtYdFpmdzNMZVREaVlrbktJWU1YbGJqckkxRUVIV3NXRXFCRjNnZTFmbEpyTmRfM1VzamE0dzRheFNJdGtZV18yWUpfeXFtaURKM0NNNnpzWFctSW1UUmYwRnU4RlZPUlJraXpJcmY2c3RQN2std3RWSlFWNDRIejl3dkNMajJBMmlOMXc4ZGl6cWF5ZQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NCAA",
-        "n_sources": 8,
-        "lead_ts": 1796588056
-      },
-      {
-        "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\" - Autosport",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0hrbV9neW1ieWxDc0RNR182NWd6QUpGOV9LUE5zRzNLencxOXBMMzVoalVrVDVSTk1VYTZUTk5RUHpjTTNlZndPZzE2Z0RzXzZsdlROOWZ5OVZmcXBJckxQekxDakJMNEZpYW81VzRqV1M5empmSU9aUWFvRHJwajJ0VndjSnl0VGNBRlFTRXVhVnE4LXdzV0xLM0Z5cGFvOUJmN0QzOXlvcldYT3BVNXRPYWpSS0xtMFJGaTNfaV9fcThiTmc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Autosport",
-        "n_sources": 8,
-        "lead_ts": 1796573372
-      }
-    ],
-    "culture": [
-      {
-        "title": "'Hunger Games' prequel tops N. America box office for third week running - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb2VkWUcwSllhaFZSZll4SnlWM3pTNm92bXVOejZHYmRCSU11emI2cF95a1dPVzZ3d2pxcXhNU2I2Z2JPbUpZMFFlZmFnWDRyMWxrcVNiSWdDMlliM3BDYTUwaEJSWXlJbVVMX29QQTA0SHM3UEU2Q1dSeXN1MTB1dGFSNGZDUWxPaGtZVk1seURuUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AFP",
-        "n_sources": 5,
-        "lead_ts": 1796599283
-      },
-      {
-        "title": "Amanda Seyfried Sends a Not-So-Subtle Nod to Elizabeth Holmes During Her \u201cSNL\u201d Monologue - Harper's BAZAAR",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3FnZTdTTVJheGd3ZjA2SDhfTlQtWE82R0syaU1jRU9BZVdIOVJkYkhCMS0yZ0RMcjNScmlGNlZWc00wUG5IY0lBVXRSdmI2TGI3MTZyYlhJN0RoT3VZT0dwZVVWY2ZNS09lYzFzTFBXN2E5ZU9FQUtGU3kxM3l2XzhVRGk2TE9fRmtMV1QtQjJJRmRzNDhqc2hHRmRTQjNSODVhSEQ5ZXJ2ek9hdno4NXN5bmR4MllXWUJKTmlyMlZpWnNEcUduOVlnVQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Harper's Bazaar",
-        "n_sources": 5,
-        "lead_ts": 1796572140
-      },
-      {
-        "title": "Amanda Seyfried Hosts SNL for the First Time and Pitches Mamma Mia 3 From Studio 8H - The Eastern Herald",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVFNTXJET0IzazZWdkZvQ1M4N2QtT2JYYllVWVMwQWNETXNkVzlXM1J6TU1XV2RBU1pVNks5YmJJYkFZLTlGRjB5eUthOWpndDlocGFNSk5hTmFKOEI1blRBaG94YkFKa2dicWZTQUI5RGVvSENwM0RIUWFVd1RqekM2RnlrZFJheFgwU2lLaw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Eastern Herald",
-        "n_sources": 5,
-        "lead_ts": 1796554485
-      },
-      {
-        "title": "Actor Marlyne Barrett, who starred in \u2018Chicago Med,\u2019 dies at 48 - WCTV",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWc2TWxBN1Q5OS12OFRMdTRVOTJXTFBERmhqamNhalFFeW1RSjJhcWo5dDlFQTRxN2lGUUI0eTF3dlpSMUFSV3RCejZ2U1RfVG02LXpCTk82Y0h3WVVCcW9mZ3g1X3poTmpBV2tkXzBROG9vc0t0YjdpZkpDZUhNcjUtODNKNklqaUhyUGdB0gGiAUFVX3lxTFBGTjJ5SHNWMVYyNWhVU20wM1ZURUo0cE0yVDRYUWFxbHlMNFJYMWlNMHFaQVd6S19wRDB5bWlxenQwT2NJZWl4MGpUZ0JPSHl1OUM0VzNCbTU4bnZveFJrc0liZDk4WE8zTXMxOEZPa1NnR1lubE5FRnpxOXVSQjktRTlhRlY5dUdDb3oyMGRDdDlqUVlsOHFUaHM2cHZCLWdrZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WCTV",
-        "n_sources": 5,
-        "lead_ts": 1796535660
-      },
-      {
-        "title": "Actor Marlyne Barrett, who starred in \u2018Chicago Med,\u2019 dies at 48 - WITN",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa1JXSi01TC1mU3FSY2g1MlpBbzJQRTU4YjFMb3J0V3VnZEJBRDhQeVAyNVlBT2F3NlVfdEtJQ19jZE9oQXVXQzlXZTM4dDdadG5vY0RFRWFNMDFfbVRrTjdCcDhRTzUzV3VXd25rOXhKRXVCYWtYdnBYNTlTNkdFYVV1UnBXSUdYNXRRTUlKSdIBowFBVV95cUxNdGlFT2ZQaE4yNU94bnpQLVdUM1p4ZVpCOUdDVklXWU43MXA0enhvNE9IZnpIZzV1bnhfdjhZRlFRQTZLckhER213dzMtSm5yd19DSzIwbWFMb2VzcUlyQ3U5Y1l3bkZSUTR1b2R3T3Z5X1doOUpCNkRQaUtmc1JWVjNoV19vU21QNUhacWVwcVl2Rnp1Tl9OTWxHS24tMXZXT0Yw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WITN",
-        "n_sources": 5,
-        "lead_ts": 1796535660
       }
     ]
   }
