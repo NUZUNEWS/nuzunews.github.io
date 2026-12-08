@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-08T13:36:35Z",
- "build_seconds": 23.4,
+ "built_utc": "2026-12-08T13:51:37Z",
+ "build_seconds": 25.3,
  "feeds": {
   "total": 459,
   "ok": 454,
@@ -9,45 +9,45 @@
   "failed": 1,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 137,
+  "direct_ok": 138,
   "failed_names": [
-   "Space.com"
+   "Foreign Affairs"
   ]
  },
  "sections": {
   "us": {
-   "items": 98,
-   "clusters": 80,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 77,
+   "multi_outlet": 8
   },
   "mideast": {
    "items": 99,
-   "clusters": 83,
-   "multi_outlet": 13
+   "clusters": 84,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 96,
-   "clusters": 83,
-   "multi_outlet": 7
+   "items": 98,
+   "clusters": 85,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 97,
-   "clusters": 81,
-   "multi_outlet": 7
+   "items": 90,
+   "clusters": 80,
+   "multi_outlet": 6
   },
   "business": {
-   "items": 91,
-   "clusters": 81,
-   "multi_outlet": 4
+   "items": 100,
+   "clusters": 84,
+   "multi_outlet": 7
   },
   "sports": {
-   "items": 98,
-   "clusters": 94,
-   "multi_outlet": 3
+   "items": 100,
+   "clusters": 93,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 100,
-   "clusters": 92,
+   "items": 99,
+   "clusters": 91,
    "multi_outlet": 6
   }
  },
@@ -61,24 +61,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 5,
    "US": 7,
-   "Business": 2,
-   "Middle East": 6
+   "World": 5,
+   "Business": 3,
+   "Middle East": 5
   }
  },
- "stories_folded": 31,
- "links_direct_pct": 27.0,
+ "stories_folded": 28,
+ "links_direct_pct": 27.9,
  "promo_filtered": {
-  "shopping": 11,
-  "how to watch": 6,
+  "promo publisher": 2,
+  "how to watch": 7,
   "no headline": 11,
-  "betting picks": 3,
-  "not an article": 27,
-  "sponsored": 1,
-  "stock tips": 2,
-  "promo publisher": 3,
+  "betting picks": 1,
+  "shopping": 11,
   "promo code": 2,
-  "fantasy advice": 1
+  "stock tips": 2,
+  "not an article": 29,
+  "fantasy advice": 3,
+  "sponsored": 1
  }
 }
