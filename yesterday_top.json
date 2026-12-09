@@ -6,7 +6,7 @@
         "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "AP",
-        "n_sources": 9,
+        "n_sources": 10,
         "lead_ts": 1796778660
       },
       {
@@ -40,6 +40,13 @@
     ],
     "mideast": [
       {
+        "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHlpMF93NXV0Tl9YRW1BVVhoRlJ4OUVJc2lfU0toZEtQbEV5WnhqRnU4VTlzRkJkT2dQLTR6aTB5YjNqa3o5d3FpQ0QxQ2xKQ1g3MWZKQ0hOeEZ2Mkpadjh4RnpRcmRMc0NNYnBVNzR4QjJqRkY5ckJONDN6cEdMRXhPTnZzRVMySVp1M3FHZTlwVEJIeWtaalhNZmI5TG85clhNVXU3U2JUeU1vQ1QxTGtwOXB2Q09UNW4zQnZEdDVhdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 4,
+        "lead_ts": 1796780040
+      },
+      {
         "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower - The Hindu",
         "link": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "The Hindu",
@@ -66,13 +73,6 @@
         "source": "Jerusalem Post",
         "n_sources": 3,
         "lead_ts": 1796767782
-      },
-      {
-        "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says - Al-Monitor",
-        "link": "https://www.al-monitor.com/originals/2026/12/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al-Monitor",
-        "n_sources": 2,
-        "lead_ts": 1796777187
       }
     ],
     "world": [
@@ -105,14 +105,21 @@
         "lead_ts": 1796770431
       },
       {
-        "title": "German state elects far-right candidate for first time since WWII - NBC News",
-        "link": "https://www.nbcnews.com/video/german-state-elects-far-right-candidate-for-first-time-since-wwii-274905157759?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
+        "title": "Woolworths hack follows Australia's worst-ever month for cyber attacks - ABC News (Australia)",
+        "link": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
         "n_sources": 2,
-        "lead_ts": 1796774191
+        "lead_ts": 1796779526
       }
     ],
     "tech": [
+      {
+        "title": "Amazon tests robots for the curb-to-doorstep commute, The Verge reports - Digg",
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UTEZub3djNDlkZEQ0VXE0b2tWc2hoY25HYnc5a1VNeU04QU5zaTEydUdSR2lRQ0M1dEZMbWxxdVJZdkVk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Digg",
+        "n_sources": 2,
+        "lead_ts": 1796779828
+      },
       {
         "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection - NPR",
         "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -140,13 +147,6 @@
         "source": "UA.NEWS",
         "n_sources": 2,
         "lead_ts": 1796771928
-      },
-      {
-        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers - TechCrunch",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkpqTGpBY21tNlFDaHYxeDc4djczUkNIZFZBZTE5dGtnLWRiSkVoNjVhZENmRVJvejhoTk55bGxMOW54U2NVNFBUakhtS1J6bnJGMzlHdnBhZnBSUVh4Q3lCdnRyRy05cXRIVWRDMGVYZVpTX2xtMU1SeUo4U2dhSzFnZkpfVnRfRDVyeWVhd1JJbDc3OC16NTJnRWxYUFV6ak93YVZtNHhJR3Y3RU92N1hBX1N6Q2ljMjB0X2pYX2wwNUp1NWxjMFdB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TechCrunch",
-        "n_sources": 2,
-        "lead_ts": 1796771211
       }
     ],
     "business": [
@@ -209,18 +209,18 @@
         "lead_ts": 1796773071
       },
       {
-        "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen\u2019s Abu Dhabi win - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY250SVBzdk9pbFB3Yzl4M1lYb3JwZjFvd1g5YVNRNEh1WDBVTkVJcjBJa0tGVFFWbHJ1UE5CQmZaZW5TWUg4WmtwVFNmZjZCT0xxQjJLeE9adHVubW1ySk9fTkozM0lGZjB2dmZfWTJSVkJlLUpOcjZFejZ2MnBjMVlObDJiV29Y?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 2,
-        "lead_ts": 1796776680
+        "title": "Steph Curry scores 47 points on injury return to join Michael Jordan and LeBron James in NBA history - Olympics",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd19uSWtpcF8ya21DZDk0VEJuLXlyOW9GLWt6VndmUnRSVm5jbFFDcnFHbjBiM3FPUWxPaVQwa3pYaUJ2YkU5akxtMGloLW9EOXpLYlVGci1ONGcwdTYxdWw3endBZDB2cWI1WmQ5ejc5WEJDbVlZYnNWM1RiY3JQQzgzM1FDZzRrZ3NaRm1XQzNKdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Olympics",
+        "n_sources": 3,
+        "lead_ts": 1796728740
       },
       {
-        "title": "Real Madrid vs. Arsenal FC - December 09, 2026 - Bleacher Report",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UG56bzhzOGdNOWgyOW5xWkRjZVdrNUI3UlFVaVJidlpPVERxbktPNmdsTjl6TXhIczRCbTZmSHBxcGdEZExtejY3Y2d2Y3ppNXk2Mld6RHk3WVpoZ0dVdUFUR3lrZlFXc1ZmWWNUMjI0SWtabTZpV09B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "B/R",
+        "title": "Man Utd 1-1 RB Leipzig: Mason Mount scores in battling Champions League draw as Mauricio Pochettino's side show fight in wake of protests - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNG15UXpfWC1yRHY1OUFNclZNS2k2M25wLUt1aHJHM2JsT0JrZ2w2STkxMlVNLVBucHQ5aF9fUFdBUUlOSkQtUjAxZ19aazJqSGFGRjdBN2Q3WUtJdzlYdW4tNl9KMlV2bjlrN1FnOXdGS0JpMnZzRUdPcUpodTJxcDdvU20td2hsc0xzM2JhaUhOSTBERWFabTFIY3l3V0JFYnVVazRtNzRjR0VyTUYxaW5XczlMcFNDazVKNHlXOHkxeFV1N3ZualBrT0VQQ2Zva0stSEFlOERENWVHTllxOEQyZU9oamxoQmZBQlFabE5NVUY4bkFNWlgyYWVrdmZHaXVuRm1HR1lRRFZUSkI1ck5R?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
         "n_sources": 2,
-        "lead_ts": 1796774851
+        "lead_ts": 1796779644
       }
     ],
     "culture": [
