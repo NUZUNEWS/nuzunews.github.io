@@ -17,6 +17,13 @@
         "lead_ts": 1796778660
       },
       {
+        "title": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges - The Washington Post",
+        "link": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 8,
+        "lead_ts": 1796789135
+      },
+      {
         "title": "Ocasio-Cortez announces Senate bid to replace Schumer - CBS News",
         "link": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "CBS News",
@@ -29,13 +36,6 @@
         "source": "AP",
         "n_sources": 6,
         "lead_ts": 1796779680
-      },
-      {
-        "title": "Yonkers mayor eyes\u00a0Senate run following Ocasio-Cortez\u00a0announcement - The Hill",
-        "link": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hill",
-        "n_sources": 6,
-        "lead_ts": 1796776615
       }
     ],
     "mideast": [
@@ -43,7 +43,7 @@
         "title": "Yemen's Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported - DW.com",
         "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "DW.com",
-        "n_sources": 6,
+        "n_sources": 7,
         "lead_ts": 1796790180
       },
       {
@@ -114,6 +114,20 @@
     ],
     "tech": [
       {
+        "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies - CBS News",
+        "link": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 2,
+        "lead_ts": 1796792134
+      },
+      {
+        "title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1796790729
+      },
+      {
         "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business - CNBC",
         "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "CNBC",
@@ -133,20 +147,6 @@
         "source": "Gizmodo",
         "n_sources": 2,
         "lead_ts": 1796780620
-      },
-      {
-        "title": "Amazon tests robots for the curb-to-doorstep commute, The Verge reports - Digg",
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1UTEZub3djNDlkZEQ0VXE0b2tWc2hoY25HYnc5a1VNeU04QU5zaTEydUdSR2lRQ0M1dEZMbWxxdVJZdkVk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Digg",
-        "n_sources": 2,
-        "lead_ts": 1796779828
-      },
-      {
-        "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection - NPR",
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 2,
-        "lead_ts": 1796778327
       }
     ],
     "business": [
@@ -179,11 +179,11 @@
         "lead_ts": 1796778284
       },
       {
-        "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2xvQXZIaHpvOTdLRnl5SkZjSUlVV0tZLVdVNGxSZW5DWm1udjJLanNBUk5IVXFkTkFtc0ZPdUh4ekxSQm1KeHJjSElIUkxYLTZsYk5heFN1QTQzZ2Nnb0JmQTRjVGZBS2NrYWVhUVZ6X1Z5anQzclpnUjF6dmd3M09vSkU3dTVxRjQ3M09PVi0wZ3RjVU5DclVsa2d4bG5tbjVvS0puVHYzTE9NOWhKaXpINEpFNF9IbmF1WUFVVlk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ClickOnDetroit | WDIV Local 4",
+        "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - WRAL",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa09HeTdrZmVxc1pKNHl2LW8yYk5uYzUwU0I1VHltNXRaQnZIUHZkU0drcVdNX3pQRkJJMU5ybmd3Vng1VTRwbkJYNkR3YjMxMHRDREdOdG55UDhCSHJkWTdZbjd2ZjhzaE55U2NUS21aemdEWHgwalZFX012ekdoOWxEQXozelY4TGV3blB2eHp6cG9KSHRMWXlKaEFHcV9RMDNpNE1FdXdseDQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WRAL",
         "n_sources": 4,
-        "lead_ts": 1796791040
+        "lead_ts": 1796791170
       }
     ],
     "sports": [
@@ -209,18 +209,18 @@
         "lead_ts": 1796789328
       },
       {
-        "title": "Seahawks work out Joe Mixon again - NBC Sports",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY1VROXEzTGVqdlFCcVRDdW5fOUdxQTd4S0paRG5DSFBXNm5BTVhPMl9TTzBreFJmUzJpMm9nTExvbUs3aW9KNWtNbnJXTTY4Z29zMnFfVnlTaGlFZXpMZE91SWR1NTFLc1BBb2ttOWZpa2hFa21PTWdfWFVXcVNHaUxrREI1SlhpWmo0WXlQUkU2RWg4dmx1NHIxa2U3dkdo?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC Sports",
+        "title": "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMR3RuVXkyaWE3bV9IWmNsYmZTZnRjN2lzeUlxTzFaNW1fbjRaUDFPQjExX2owMjNEYlpnX2UxX0VfYmpfNlJIR01sTGg4R0kxLW9ibHRoMDNLZzg0b21obG0ydVRSbnAyTDdyY2hJVnN0VDEwY1F2eTVLWEFUXzNpeEZBc3haWktlbi1PZW11dHpSd05yaFoxQ3V2SU05dEVocmxIdDJWajFObkJEbjJGcw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ESPN",
         "n_sources": 3,
-        "lead_ts": 1796786589
+        "lead_ts": 1796788620
       },
       {
-        "title": "Spurs vs. Grizzlies NBA Cup live updates, score: Victor Wembanyama - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXpQZmEyTFJlNHowVHZLRDFOTnJfWXd5eS1KamRJcDZ5STRhbGpXMC13c1hKakhHQmlRZExaWDF6ZnhHQkRRMVlESmRteFo3X0Zoc1d3eDMxNG9OZnd6c2xQN1JaR1p3dzdhcjlLOVhHZWdvUjY5OEc0a0ZFaTFCQS1ZdGxucGYtOWJ0aXVZNVZ2QkFoXzlwR1hqY2JuTzNNM01mLUdDUjZMbHRON1B0QlVRU1pHcmU0TDBHYVZvU0xVbXVSRy1kZHA0NHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
+        "title": "NBA Cup winners and losers: Jayson Tatum, Payton Pritchard shine as Celtics advance to final - CBS Sports",
+        "link": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
         "n_sources": 3,
-        "lead_ts": 1796780640
+        "lead_ts": 1796787668
       }
     ],
     "culture": [
