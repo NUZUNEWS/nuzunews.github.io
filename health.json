@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-09T01:09:13Z",
- "build_seconds": 24.6,
+ "built_utc": "2026-12-09T01:24:14Z",
+ "build_seconds": 25.9,
  "feeds": {
   "total": 459,
-  "ok": 453,
-  "empty": 5,
-  "failed": 1,
-  "skipped": 0,
+  "ok": 446,
+  "empty": 12,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 106,
-   "clusters": 81,
-   "multi_outlet": 12
+   "items": 102,
+   "clusters": 82,
+   "multi_outlet": 9
   },
   "mideast": {
-   "items": 96,
+   "items": 97,
    "clusters": 83,
-   "multi_outlet": 11
+   "multi_outlet": 10
   },
   "world": {
-   "items": 88,
-   "clusters": 88,
-   "multi_outlet": 0
+   "items": 91,
+   "clusters": 90,
+   "multi_outlet": 1
   },
   "tech": {
-   "items": 84,
-   "clusters": 80,
-   "multi_outlet": 4
+   "items": 86,
+   "clusters": 79,
+   "multi_outlet": 7
   },
   "business": {
-   "items": 101,
-   "clusters": 88,
-   "multi_outlet": 7
+   "items": 104,
+   "clusters": 90,
+   "multi_outlet": 6
   },
   "sports": {
    "items": 100,
-   "clusters": 91,
-   "multi_outlet": 7
+   "clusters": 92,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 99,
-   "clusters": 93,
-   "multi_outlet": 6
+   "items": 98,
+   "clusters": 90,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -61,22 +59,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 11,
+   "US": 10,
    "Business": 5,
-   "Middle East": 4
+   "Middle East": 4,
+   "World": 1
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 28.9,
+ "stories_folded": 29,
+ "links_direct_pct": 29.6,
  "promo_filtered": {
-  "promo publisher": 1,
-  "promo code": 4,
-  "not an article": 19,
-  "stock tips": 1,
-  "no headline": 15,
-  "fantasy advice": 4,
-  "how to watch": 7,
   "shopping": 6,
-  "betting picks": 4
+  "no headline": 15,
+  "not an article": 13,
+  "fantasy advice": 6,
+  "promo publisher": 1,
+  "betting picks": 3,
+  "promo code": 4,
+  "how to watch": 5,
+  "sponsored": 1,
+  "stock tips": 1
  }
 }
