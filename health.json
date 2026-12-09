@@ -1,52 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-09T18:50:52Z",
- "build_seconds": 33.2,
+ "built_utc": "2026-12-09T19:05:50Z",
+ "build_seconds": 31.6,
  "feeds": {
   "total": 460,
-  "ok": 455,
-  "empty": 4,
+  "ok": 454,
+  "empty": 5,
   "failed": 0,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 138,
+  "direct_ok": 137,
   "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 99,
-   "clusters": 83,
-   "multi_outlet": 9
+   "items": 95,
+   "clusters": 80,
+   "multi_outlet": 10
   },
   "mideast": {
    "items": 101,
-   "clusters": 83,
-   "multi_outlet": 13
+   "clusters": 82,
+   "multi_outlet": 9
   },
   "world": {
-   "items": 95,
-   "clusters": 89,
-   "multi_outlet": 6
+   "items": 96,
+   "clusters": 87,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 89,
-   "clusters": 83,
-   "multi_outlet": 6
+   "items": 90,
+   "clusters": 82,
+   "multi_outlet": 7
   },
   "business": {
-   "items": 101,
-   "clusters": 82,
-   "multi_outlet": 11
+   "items": 100,
+   "clusters": 80,
+   "multi_outlet": 9
   },
   "sports": {
    "items": 98,
-   "clusters": 89,
-   "multi_outlet": 9
+   "clusters": 87,
+   "multi_outlet": 10
   },
   "culture": {
-   "items": 98,
-   "clusters": 90,
-   "multi_outlet": 6
+   "items": 99,
+   "clusters": 89,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -59,24 +59,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 6,
-   "Middle East": 5,
-   "US": 5,
-   "World": 4
+   "Business": 5,
+   "Middle East": 6,
+   "World": 4,
+   "US": 5
   }
  },
- "stories_folded": 30,
- "links_direct_pct": 31.1,
+ "stories_folded": 28,
+ "links_direct_pct": 30.6,
  "promo_filtered": {
-  "shopping": 9,
+  "shopping": 10,
   "no headline": 21,
-  "betting picks": 9,
-  "not an article": 34,
-  "stock tips": 1,
-  "sponsored": 2,
-  "how to watch": 2,
-  "promo publisher": 2,
   "promo code": 1,
-  "fantasy advice": 1
+  "not an article": 34,
+  "betting picks": 7,
+  "fantasy advice": 1,
+  "how to watch": 4,
+  "promo publisher": 2,
+  "sponsored": 2,
+  "stock tips": 1
  }
 }
