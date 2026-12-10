@@ -1,6 +1,246 @@
 {
-  "today_date": "2026-12-09",
+  "today_date": "2026-12-10",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "US FBI Director Patel traveled to Russia and met Russian officials, Blanche confirms - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaERWQ0tJUXRLck1nUWtxekNwcGl0TF9LTHB5RzlaYlFZQlZmemNJbGNNRFFnYUU3UThQVW1nQkdkMEtSTjRWQVpNX2dlcHVlNjUzZjRDTHFyV0NTMUVLLXM2YktYRGowTGdPZWNQTEpaNHhEUWZVRVZ3bDRHSEhtVU9PeXh0LXhacTE4WGYwTERSeE1OUGhxYjc2TGpPbC1NV3JncnBjdnNNbzUySGYzRG8xSnpGZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 7,
+        "lead_ts": 1796859694
+      },
+      {
+        "title": "House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices - NBC News",
+        "link": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 4,
+        "lead_ts": 1796859515
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez Senate run opens presidential lane for other progressives - NewsNation",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdGFhY2FTVndwVGUxTFB0XzVmNi1NNHFOVzBjcHQ5UVYtUTNBcl9sWUFYN2JGMnFEWVBHanV6OF9xQjFnNmQwaE54UGRkTVBjdU9YSGY3UTZJN2x1aXhjNm9yTWN1cUtENGw5WHlkZlc4aDZBQkh2OF9aYjhsTUJHOC1DRFZjbjJQY0RZb2FDd9IBlAFBVV95cUxOUEllei1RcFJqUktKV0syZXB6ZU5UZDlKX2F5RmZseVljNmdHb3Y3UlF0VHpWU1JzOWFGeXYxdHVsSmUyWG1xMzhGZVhHbEt6Nk5kOHAyNy1WSjIzelQ1ZXlDQlBRalFoem9jS2d0bHhPOTl1TnBKNGJ0TWFTaW5XeTVvQWZ2T2ltT1ZiZ3Rnc0dfalQ1?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NewsNation",
+        "n_sources": 3,
+        "lead_ts": 1796815573
+      },
+      {
+        "title": "Wilmington library pushes back on Biden Presidential Center plan - CBS News",
+        "link": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 2,
+        "lead_ts": 1796860930
+      },
+      {
+        "title": "Supreme Court grills Trump administration on \u2018third country\u2019 deportations - The Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1796859499
+      }
+    ],
+    "mideast": [
+      {
+        "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 5,
+        "lead_ts": 1796859088
+      },
+      {
+        "title": "Iraq\u2019s push to disarm Iran-backed militias meets resistance - Iran International",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Qd1A2MTBMRGY4dkRlcm1MVHNFQjc5Ml9jWHE4MkFoci03WFhCWFNDLVdYaUxuWS0yWkpNaHFENWxlM21qNWZCYVZGaEtwUnNVSHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Iran Intl",
+        "n_sources": 4,
+        "lead_ts": 1796859500
+      },
+      {
+        "title": "Iran declares public holiday to save gas and thwart flu outbreak - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 4,
+        "lead_ts": 1796859094
+      },
+      {
+        "title": "The Houthis Are Destabilizing the Middle East. Who Are They? - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0g2NFhRQWZhQmJ1R3hiUl9tbk5XUnBIMHVKQXp3SkRVcDhhMzJiZnFEVjlWNEZkVEM1cUNsaHdCYnRCSk0tV2RzUWw2cjdCOUFBc01XTHZRZWlKXzRWZ2NXU3RwbFRtWU5hYkRwM21pLXU3R0g4VkFVekZPSExPbkRUaDZ1Yl9ibFZ5NUhfMENreDgxbncxdDdQSHhXVWh3aUNHZkZHSXg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WSJ",
+        "n_sources": 4,
+        "lead_ts": 1796858640
+      },
+      {
+        "title": "On eve of coalition vote, hundreds protest Eisenkot\u2019s emerging \u2018government with terrorists\u2019 - The Times of Israel",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FwbU92SGxXWXRIUk50QWxGcHcybGhfZHhtMzloamk1TVE1M3NPNlRIc2lBMWUwMWQwcXd3QUtweVdmSGxud09icWpjdm9VekIyUWVRZXBTc2FNWHlZcnRMTndwdWQwcWFiaWRyZ0RWdEtXaWFQNG10N2NZLWcza24zeVVfdzA2aC03TTVzRFRHV1Y2SnNFMjhHOVBPcDZreE1WX0tvWUkwQTNvRkNsZUprekJwQnVUV3fSAb8BQVVfeXFMTkRidGM5QlFMbmZSTWlVcnd4eUJBZndVQVNuTjBIOENYZ2l3SFlqUU0ydFA1QzM4QWFvWFZkV21hQmhoRk9saC1rZVAwSGZzVW1fNDVybXhWX0NQaDlFb1ZjNFhfUjN3ZEd5Q21iUTl5Ri1VMGlQeTlCUjdvck5mMXJXSXZlUWdXOFFmU2dTQ0FXTzYxbEhLdk5aNGNOUmxfQjI3N0FmOHloZTl5YUxNV2gtRmR0RFJnbWhUNWVpRDQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Times",
+        "n_sources": 3,
+        "lead_ts": 1796856037
+      }
+    ],
+    "world": [
+      {
+        "title": "Colombia president says his helicopter targeted in drone attack - The Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 3,
+        "lead_ts": 1796859060
+      },
+      {
+        "title": "Has Australia's under-16s social media ban worked, one year on? - BBC",
+        "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1796857753
+      },
+      {
+        "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio - The Hindu",
+        "link": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hindu",
+        "n_sources": 2,
+        "lead_ts": 1796857623
+      },
+      {
+        "title": "Haiti gang violence drives families from their homes in Carrefour - Al Jazeera",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 2,
+        "lead_ts": 1796854212
+      },
+      {
+        "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFVHTUFFTktNNXYxTjVGZEdNdnlrSW92ZzV0NUUxNDI2aFJCUUV4RDNtX2NydlZTdnlXX2NSd0FkUzlOZUZ6Ukc4eGNEZHBOMlBMUW5MS0pkSE1zWmt6b05OTHBwdUxsQjZxS3NhSFhJRkljSUM0S1FPVFBYVjJpcHBaLV9NcEJtZ3VQMDhVVGJjNExia29yYjUxTEhveWdMVE5RaF9veEpxZE1LaW16UDJB0gG3AUFVX3lxTFBpaTJpZHpnSmhCcG41c2liX3FHb3hoRHpBZU9UU0pFVGJ4MjFncXYtSDNlUWNWNVpWdlg5eERqVXhEeEowLXNZVlZwWUFpbUJEWFVIWk5BTlVsektLN0ZIemlOTFJXbDhhQmdMR0hVRENJZ28zclFNa2JRNEEzOWJNLTlKbDBIZW1oWnZFVU1NUGpmX3NjaENJOG80c25hWUFmN2JULVhWUDJBLTF4YWRPd0RUX0hRZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 2,
+        "lead_ts": 1796817407
+      }
+    ],
+    "tech": [
+      {
+        "title": "As Measles Spreads, AAP Advises Vaccinating More Babies Early - MedPage Today",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kSlZMVmJmYlp1aWt6VmJIMjBzY1F0YTVUaHVqQjlKZ1N1YWFYTGE0dWlUUm1NUHVWYy14LWh6MEQxUUxHVC1HUnhUSFdWbXBVdk1MMGFMZ2M2WUZhSWhsVklXMEVzSWJFSkQzYWpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "MedPage Today",
+        "n_sources": 2,
+        "lead_ts": 1796858775
+      },
+      {
+        "title": "Anthropic to stop users from developing new or improved code-breaking methods - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 2,
+        "lead_ts": 1796817629
+      }
+    ],
+    "business": [
+      {
+        "title": "Fed signals more interest rate increases coming after hiking rates by 0.25% over Trump's objections - CBS News",
+        "link": "https://www.cbsnews.com/video/fed-signals-more-interest-rate-increases-coming-after-hiking-rates-by-025-over-trumps-objections/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 9,
+        "lead_ts": 1796860524
+      },
+      {
+        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NPR",
+        "n_sources": 6,
+        "lead_ts": 1796860059
+      },
+      {
+        "title": "Hong Kong follows US Federal Reserve with second base rate increase this year - South China Morning Post",
+        "link": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SCMP",
+        "n_sources": 6,
+        "lead_ts": 1796859082
+      },
+      {
+        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others - CNBC",
+        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 4,
+        "lead_ts": 1796860393
+      },
+      {
+        "title": "Megaspeed denies it directed man to smuggle Nvidia chips to China - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnZ5M1k4TzZYYUo5bndobUxoelFEWXF6YnBrS0RNQU9BcFVDeVhxVHRYSGpTZUhXc0loSm0xamRPUUNBQ3FWam9kRmcyOXNhTUFmWGx5SUVLdEFYRk1OY2tNS2NXZDRRMXlOckFJelRfNXZIYjF0aHBORFNoYlJoZ21hUTMtbFdqSjZ5a2NCOWl1TjVIeGVXVmhQOFhtVnZvNlBVQ2lJeklDdkFlZVdST0ppOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1796859603
+      }
+    ],
+    "sports": [
+      {
+        "title": "The NFL suspends Tyreek Hill for the remainder of the 2026 regular season and playoffs - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/nfl-suspends-tyreek-hill-remainder-2026-regular-season-138802298?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 5,
+        "lead_ts": 1796859234
+      },
+      {
+        "title": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League - CBS Sports",
+        "link": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 4,
+        "lead_ts": 1796860832
+      },
+      {
+        "title": "Ranking the 12-team College Football Playoff field using ESPN SP+ ratings - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/articles/ranking-12-team-college-football-235313903.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1796860393
+      },
+      {
+        "title": "Liverpool 1-2 Porto: Borja Sainz completes late comeback as Reds suffer shock Champions League defeat - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObTJYVldlQXNaaE9YRDhNeVpIeE90Umt3WW8xYWcxTElwemdWMFlzaGg4MTFrdGtjZXdJazJmVUVBTUpPX3FMZkswNEVrR0MtcHlJMmtIcnB0MmpMRDZIWEdXVGpfTEttTEZCMTJseU1IYnEtMTEzTU1PaUM1cmlUZUI4QzE5NS1ETFRDcERHRC1YUUlhRTJzZ2NIbVZYWGg3azhWQW16RlYwREhoalhsWFRORHdRSzl1bktHYjdKNkRDcHd1X1ZZeGhnZUROSTlyN2dFelRMc05TU3BzRms4bUNKNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 2,
+        "lead_ts": 1796859572
+      },
+      {
+        "title": "Man Utd 1-1 RB Leipzig: Mason Mount scores in battling Champions League draw as Mauricio Pochettino's side show fight in wake of protests - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNG15UXpfWC1yRHY1OUFNclZNS2k2M25wLUt1aHJHM2JsT0JrZ2w2STkxMlVNLVBucHQ5aF9fUFdBUUlOSkQtUjAxZ19aazJqSGFGRjdBN2Q3WUtJdzlYdW4tNl9KMlV2bjlrN1FnOXdGS0JpMnZzRUdPcUpodTJxcDdvU20td2hsc0xzM2JhaUhOSTBERWFabTFIY3l3V0JFYnVVazRtNzRjR0VyTUYxaW5XczlMcFNDazVKNHlXOHkxeFV1N3ZualBrT0VQQ2Zva0stSEFlOERENWVHTllxOEQyZU9oamxoQmZBQlFabE5NVUY4bkFNWlgyYWVrdmZHaXVuRm1HR1lRRFZUSkI1ck5R?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 2,
+        "lead_ts": 1796859328
+      }
+    ],
+    "culture": [
+      {
+        "title": "Photos Of Zendaya\u2019s Method Dressing For \u2018Dune: Part Three\u2019 - Deadline",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YMTl4bE1PeXFwTWdzbEV3OTUyS2NYQjVvM0tlcV93MU9aS3YzODBsZEVIU1hpRC1kV2pRYjNNYnR6aHh4X2RRRjdqYWowNUtlOTZjRjJnWDJES3Ryc0MwUV9LN2VsMGpTTElXTGdJWjlHUVd6Mk0tUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 4,
+        "lead_ts": 1796855400
+      },
+      {
+        "title": "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit - The Hollywood Reporter",
+        "link": "https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 3,
+        "lead_ts": 1796860098
+      },
+      {
+        "title": "Vampire Vintage: How Princess Diana\u2019s \u201cRevenge Dress\u201d and Michael Jackson\u2019s \u201cThriller\u201d Jacket Sold for Millions - Vanity Fair",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzFpQWd4Uk1CZTlRaVFGLVJQbV9nRlpodC15NDN2d1Q2aTRTSGVIbDh2NE13bHZVZXVzMXp4M2w0RjY3MldOemhjcDNuZ2FZaUhIUUNCYzdHWTlFajhfOUthNFl0eGE3bjFhU0N6XzdOaUJKaThpdFJ4UnBqTWU2ajBoVnQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Vanity Fair",
+        "n_sources": 3,
+        "lead_ts": 1796854251
+      },
+      {
+        "title": "Which of This Year\u2019s Additions to the National Film Registry Is Your Favorite?\u00a0Vote! - Billboard",
+        "link": "https://www.billboard.com/music/awards/national-film-registry-2026-additions-reader-poll-vote-1236401098/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Billboard",
+        "n_sources": 2,
+        "lead_ts": 1796860837
+      },
+      {
+        "title": "Jesse Eisenberg Jokes He\u2019s Ready for Taylor Swift Showdown at Golden Globes: \u201cI Think She\u2019s Worried\u201d - The Hollywood Reporter",
+        "link": "https://www.hollywoodreporter.com/music/music-news/jesse-eisenberg-jokes-taylor-swift-worried-showdown-golden-globes-1236773259/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 2,
+        "lead_ts": 1796859334
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure - AP News",
@@ -258,267 +498,6 @@
         "source": "SheKnows",
         "n_sources": 4,
         "lead_ts": 1796843520
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Nvidia\u2019s top lawyer appeared to contradict Jensen Huang in congressional interview - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 13,
-        "lead_ts": 1796698528
-      },
-      {
-        "title": "The World in Brief: Musk\u2019s mega-merger plans fall apart; transcripts from Nvidia hearings released - The Economist",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFkweUxKQlVwWU82dGNBbFR4N2FPanFZVVlNVVFkQU5HM0d6Z0lyWlowVmVNVy1RUlFPeUlKUzBJVTdkRi02MWRjcll2bFFyZ3pUVHB1c2c1N2dBRV84ZXk4Z0VsendTakhncmhyVUIyaVBDd29hNnBVaWE5ZXUwd2pScHdnZldOLXMwS0Q0Sk9aemQ2X19F?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Economist",
-        "n_sources": 12,
-        "lead_ts": 1796706681
-      },
-      {
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China - CNBC",
-        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 10,
-        "lead_ts": 1796754221
-      },
-      {
-        "title": "Ocasio-Cortez\u2019s Senate bid threatens to fracture the left\u2019s path to 2028 - The Washington Post",
-        "link": "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 8,
-        "lead_ts": 1796760979
-      },
-      {
-        "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats \u2013 US politics live - The Guardian",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 8,
-        "lead_ts": 1796758462
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Israel after Netanyahu: What would Eisenkot mean for Iran, Gaza and the Middle East? - Gulf News",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVE1V2xDcm5VaktvaWs1NEdjQ1hVWXY0RnJHd0hxVzhZMmRZY3BybmNZNlEzSVhQM3JSamg5REprOTZSX0FYX3diNjFFaVgxeXZ6eDlMSGJCWXNpSzVVN0JwYjB5YVZKSnlxWmRjWEliQmdLaVVxdGhDNWkxNTk1UENsaE1lQmhya1d6TjZHWGloTGNXcV81RXFLaWl3MnpNLXZrSV9LMkhiZlJrSFN3NXowUHN2WWVKMU9oZFJGUmxFWjDSAdYBQVVfeXFMUGdqV0V4anYxYWhaY0NqYkFpNlVvVXZRaXNRVmtVLVFKdnlXMXhwa09nZF9FXzhPaXM3UVgyaDBlYTVaV0VzUERGSTQxdUd5NW5ld2FMYzBpRlE4bWVtaEQxMExBb1BMaFRXaUs0Z0k5anhBUUpnbllzQ2VvMURRb1Rha01yZmRFT0xQTDRMc1NGNDk0ekdqOHdoOWw4SFdtcXZGVmdmQUdUdW9zaTVqd3ZCVktRUUhjazhDUUd5M0E5aDZWdHlKSnBpbFk1MUVoelk2Q0ZiZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gulf News",
-        "n_sources": 9,
-        "lead_ts": 1796692740
-      },
-      {
-        "title": "Israel\u2019s backlash against Arab support for Gadi Eisenkot\u2019s government is pure racism - Ynetnews",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyeVE3UVFWeGJxUlZZZHF2ZkFMQXVpWjNPdElndE9jYjRBV3lfTG5CY2p6blRpakVXUEs1YkJkdzBCZksxdGhwS3dnY1ZpVWhUNVAyVktORXR6SzZrWDZrSFo1Qi1ITXZkYjRrNGVn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Ynetnews",
-        "n_sources": 6,
-        "lead_ts": 1796710029
-      },
-      {
-        "title": "Gadi Eisenkot, whose son died in Gaza, is poised to lead Israel after a dogged rise - The Washington Post",
-        "link": "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 6,
-        "lead_ts": 1796688547
-      },
-      {
-        "title": "Netanyahu calls for protests against Eisenkot ahead of vote on new govt in Israel - TRT World",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XU0prNWctRWp5VWJWV25BQnp0QjdBY0dIbF9WSm1IXzZzQWM4T3lKNUZJOFlZZ3dfaWx6NGd6LVVXT2YzMmp6eE9RcXNlQ0xzSDQ0V1BHV1M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TRT World",
-        "n_sources": 5,
-        "lead_ts": 1796764766
-      },
-      {
-        "title": "Israel\u2019s Eisenkot Is Close to Forming a Coalition Government - Foreign Policy",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVktsX0ZuT0pFcUh1aHZrbU9KdE1CaVcwNW5oUldjcjZiemFXOVNndVRWaVh4Y1dSTUw2QUlKQjU2ZDdGVzU2MXRYSVQ2V2FTem1BVndpWUlZdWl6cVo4Q2YyaFQtdUE2eVZZQmdtZGhjQzRKeEk0Y1NnNEdoYjlpT0RhX3F0RGo0d2Y1cjhzNnpKbkJsQVZSemF2RGgzbmtZR1NsT0tPRzVFMFo0SXBUUDN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Foreign Policy",
-        "n_sources": 5,
-        "lead_ts": 1796681970
-      }
-    ],
-    "world": [
-      {
-        "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China\u2019s Spy Agency - New York Times",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 15,
-        "lead_ts": 1796760094
-      },
-      {
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China - CNBC",
-        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 15,
-        "lead_ts": 1796758948
-      },
-      {
-        "title": "Justice Department Charges Chinese Businessman With Smuggling Nvidia AI Chips to Megaspeed - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1RhcE1MOGJMVGpURDl5QjZJbFpaUWhwSzQzdmtFeENKSDQyd05PNnk3aEVGQUZZU0U4VUtZNG4xNC1PNzF2VzZ4YVNUSHEtdjFsOEo0d2dtS05RbFJhRTdyekJ0aWxfTllqdTM0TXBFUkxBWHJKNUF6ZGpzMHRYU0lDcENKWi1UVTRtajFRcGlSLVRZQVpxd1R3QTc5WGlEN1BZcXFDR3VuNXNBemR1OHZqcF9iTUdyb2Zpb3RR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gizmodo",
-        "n_sources": 14,
-        "lead_ts": 1796764518
-      },
-      {
-        "title": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges - The Washington Post",
-        "link": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 12,
-        "lead_ts": 1796772869
-      },
-      {
-        "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China - New York Times",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 12,
-        "lead_ts": 1796758362
-      }
-    ],
-    "tech": [
-      {
-        "title": "Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 12,
-        "lead_ts": 1796697449
-      },
-      {
-        "title": "Elon Musk\u2019s Tesla-SpaceX merger is dead. A resurrection isn\u2019t off the table. - MarketWatch",
-        "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "MarketWatch",
-        "n_sources": 9,
-        "lead_ts": 1796734800
-      },
-      {
-        "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 9,
-        "lead_ts": 1796692672
-      },
-      {
-        "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 7,
-        "lead_ts": 1796728787
-      },
-      {
-        "title": "Watch: NASA unveils first images from its new Roman Space Telescope - Euronews",
-        "link": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 7,
-        "lead_ts": 1796720133
-      }
-    ],
-    "business": [
-      {
-        "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China - New York Times",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 19,
-        "lead_ts": 1796762170
-      },
-      {
-        "title": "Justice Department Charges Chinese Businessman With Smuggling Nvidia AI Chips to Megaspeed - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1RhcE1MOGJMVGpURDl5QjZJbFpaUWhwSzQzdmtFeENKSDQyd05PNnk3aEVGQUZZU0U4VUtZNG4xNC1PNzF2VzZ4YVNUSHEtdjFsOEo0d2dtS05RbFJhRTdyekJ0aWxfTllqdTM0TXBFUkxBWHJKNUF6ZGpzMHRYU0lDcENKWi1UVTRtajFRcGlSLVRZQVpxd1R3QTc5WGlEN1BZcXFDR3VuNXNBemR1OHZqcF9iTUdyb2Zpb3RR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gizmodo",
-        "n_sources": 17,
-        "lead_ts": 1796764518
-      },
-      {
-        "title": "US indicts Megaspeed intermediary in Chinese Nvidia chip scam - CNA",
-        "link": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 13,
-        "lead_ts": 1796770680
-      },
-      {
-        "title": "Nvidia\u2019s top lawyer appeared to contradict Jensen Huang in congressional interview - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEZYb2ZobzUwRDUtb2pwSGhuOGNocXNJUWVkZVBSZF9tNFhWajZaUzNfUXJsbUJ2amgzWlFBaXRQd1ZXcEpORVpvQkpYZ2FWbEJZWnE1d1hMeDBBRi1wbEwzNHJkcEpZNXZRaVF2Z0FBYWZsb3JGeHBEYnZvcUZsZm55M21pTDY5cjBGM3RkR3VBNnNVRzl6VDVEdUNUYTlIbWNhbE5wcUQ0LTUzcWs0QnBlMG9fWEQtMFFZUG5UWi0xX1E0ZlFaOQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 13,
-        "lead_ts": 1796697227
-      },
-      {
-        "title": "Nvidia lawyer: Huang \u2018ultimate policymaker\u2019 for company - CNN",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEt0TjJWbTlVS3BoTlY0SHFHWjJid0Vtd0M2X2Q5X2xEWEhYSUo5b0pFSlR4T3I2bnhRbENfVHRfSHRKdWhhOWxhTjgtTnFtMXoyS0lnb1oyR1o1NEtDaXJodWZQdUUtSGJta2MzMGZfOUVjd0s3ZDRiMmRFVldwaWhfb0xhRDZRa1BoNjRlSWxDWnlOdlowMjFNR0FPbElWY1pBUA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNN",
-        "n_sources": 11,
-        "lead_ts": 1796703837
-      }
-    ],
-    "sports": [
-      {
-        "title": "Michigan reporters stunned by Kalen DeBoer news - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWJPTElNRG9yQTB5RF8wNVAwNlg0S01XUFpfMkt3ZUJQdHhnZjlEQVRnNlFHd1NhOWdTSDN6RTVTTGFkcU9KcllyMXRwNXRqaUNoUXBCTEgtVzlMVU9Vb29EWEZtMkVidmhLaThyeFNnRm5HZFQ2WmxteG55Zy1oRHYtVEd6em9hRmRoYmI4X0JScVF4NDBMMWlNeWFuWWstUXpxNU9jcGE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 6,
-        "lead_ts": 1796745618
-      },
-      {
-        "title": "How Alabama, Greg Byrne handled Kalen DeBoer\u2019s Michigan candidacy before his Monday denial - Yahoo Sports",
-        "link": "https://sports.yahoo.com/college-football/articles/alabama-greg-byrne-handled-kalen-124431695.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 6,
-        "lead_ts": 1796733871
-      },
-      {
-        "title": "Barcelona 2-1 Man City: Barca underline Champions League credentials with statement win - Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGtROUlzVDhVdjhwa1FaYTNZMnQzak1xRTc0V2Fpa3UwenJfcFc3bmJYUm1wV1ZpTnlpVXhha2dfQWNzQWZLVWVPSVQwMnAtSjFadk0wN0ZhYS00ZWhJZWlsMHYzcDNIWm1NYUs4Nm5UOXE4eGtpY1QxTnpHQXMyRHA1cGZXRk9BRzVFNkNCODVFaVB6dnozS1gydzlfaDlXRFZaV2NMVm4xV1F0VHh5bW83UW9ST3Yyc1VSSzJ6MjNDOExLY3ViZ1ZQa0ZvWU1N?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Sky Sports",
-        "n_sources": 5,
-        "lead_ts": 1796772736
-      },
-      {
-        "title": "Manchester City reminded of Rodri's excellence in Champions League loss to Barcelona - CBS Sports",
-        "link": "https://www.cbssports.com/soccer/news/manchester-city-reminded-of-rodris-excellence-in-champions-league-loss-to-barcelona/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS Sports",
-        "n_sources": 5,
-        "lead_ts": 1796769518
-      },
-      {
-        "title": "Kalen DeBoer Dealt Troubling News on Alabama Future Amid Michigan Decision - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVNGWEdKUEk0RWZYVmtLSU8zcHItY3pkZ1BXTlVCdkhOR1FTbmY2QmtSdFlIZ2lCNVQyNk5vQXNwUnhLWWNEbFlpWGczek9KUkdzbTBuN3Z2OVBXcE5URS04VWpVMk1sZTEtR1RMVWFJLUdSTUZ2MF9rNU9qOGh2aEoyX0UtZElKaUdwY21PNVMwcmtPdXpYZTZobFRrRkZo?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1796748531
-      }
-    ],
-    "culture": [
-      {
-        "title": "Watch the Golden Globes Nominations Livestream - The Hollywood Reporter",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelRkRnpGbWtkRlAyVTJjMFNQSUNrVGRwWmx5bFlMYXVFaDZjcEx6ak9fb0ZyZFBPdlFDVVB2cVBkNE53WGxPT0RTQ1hfMlFEWXVEdlBEOHk2S1MtUW94OWVMNTJ2UElmRXhMSG9mcnBOZjVBaTlIVDdvbzEyVkM3T2xERHNVVDVVNFhFSVh4aFFNWGROMVNFSC1GZElKQ1o2X2lYcGViZUNKc2hHVWRUN0lSMG1fbWtvdmc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "THR",
-        "n_sources": 6,
-        "lead_ts": 1796702533
-      },
-      {
-        "title": "How \u2018Coyote Vs. Acme\u2019 Prevailed Against Warner Bros Axing & Merger With Golden Globe Nomination & $124M Global Box Office - Deadline",
-        "link": "https://deadline.com/2026/12/coyote-vs-acme-golden-globe-nomination-1237243018/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 6,
-        "lead_ts": 1796689419
-      },
-      {
-        "title": "At Kennedy Center Honors, Trump Celebrates the Arts and His Court Win - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 5,
-        "lead_ts": 1796756880
-      },
-      {
-        "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair - The Guardian",
-        "link": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1796697060
-      },
-      {
-        "title": "Kate O\u2019Flynn Explains How Christmas Came Early With Golden Globe Nominations For Her Roles In \u2018Widow\u2019s Bay\u2019 And \u2018Tender Loving Care\u2019 - Deadline",
-        "link": "https://deadline.com/2026/12/kate-o-flynn-golden-globes-widows-bay-tender-loving-care-1237243697/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 5,
-        "lead_ts": 1796688382
       }
     ]
   }
