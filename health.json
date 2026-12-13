@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-13T14:53:48Z",
- "build_seconds": 22.8,
+ "built_utc": "2026-12-13T15:08:49Z",
+ "build_seconds": 22.9,
  "feeds": {
   "total": 460,
   "ok": 448,
   "empty": 11,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 98,
-   "clusters": 77,
+   "items": 102,
+   "clusters": 78,
    "multi_outlet": 12
   },
   "mideast": {
-   "items": 102,
-   "clusters": 83,
-   "multi_outlet": 12
+   "items": 103,
+   "clusters": 82,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 94,
-   "clusters": 80,
+   "items": 90,
+   "clusters": 77,
    "multi_outlet": 7
   },
   "tech": {
-   "items": 88,
-   "clusters": 83,
+   "items": 91,
+   "clusters": 85,
    "multi_outlet": 4
   },
   "business": {
-   "items": 96,
-   "clusters": 92,
+   "items": 95,
+   "clusters": 91,
    "multi_outlet": 3
   },
   "sports": {
    "items": 100,
-   "clusters": 89,
+   "clusters": 87,
    "multi_outlet": 10
   },
   "culture": {
-   "items": 100,
-   "clusters": 87,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 85,
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -62,21 +60,22 @@
   "count": 20,
   "by_section": {
    "World": 5,
-   "Middle East": 6,
-   "US": 8,
+   "US": 6,
+   "Middle East": 8,
    "Business": 1
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 27.1,
+ "stories_folded": 30,
+ "links_direct_pct": 27.2,
  "promo_filtered": {
-  "not an article": 21,
   "shopping": 1,
+  "no headline": 19,
+  "not an article": 18,
+  "promo publisher": 3,
   "how to watch": 21,
-  "betting picks": 17,
-  "promo publisher": 4,
-  "no headline": 18,
-  "promo code": 4,
-  "puzzle answers": 2
+  "promo code": 6,
+  "puzzle answers": 2,
+  "betting picks": 15,
+  "fantasy advice": 1
  }
 }
