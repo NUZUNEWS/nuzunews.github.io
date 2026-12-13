@@ -1,80 +1,82 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-13T05:49:56Z",
- "build_seconds": 16.2,
+ "built_utc": "2026-12-13T13:40:23Z",
+ "build_seconds": 117.7,
  "feeds": {
-  "total": 458,
-  "ok": 451,
-  "empty": 6,
-  "failed": 0,
-  "skipped": 1,
+  "total": 459,
+  "ok": 442,
+  "empty": 16,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 139,
-  "failed_names": []
+  "direct_ok": 138,
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 110,
-   "clusters": 80,
-   "multi_outlet": 15
+   "items": 101,
+   "clusters": 83,
+   "multi_outlet": 9
   },
   "mideast": {
-   "items": 99,
-   "clusters": 82,
-   "multi_outlet": 11
+   "items": 100,
+   "clusters": 86,
+   "multi_outlet": 14
   },
   "world": {
-   "items": 95,
-   "clusters": 82,
-   "multi_outlet": 8
+   "items": 96,
+   "clusters": 83,
+   "multi_outlet": 6
   },
   "tech": {
    "items": 90,
-   "clusters": 85,
-   "multi_outlet": 4
+   "clusters": 87,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 91,
-   "clusters": 87,
-   "multi_outlet": 4
+   "items": 95,
+   "clusters": 92,
+   "multi_outlet": 2
   },
   "sports": {
    "items": 100,
-   "clusters": 94,
-   "multi_outlet": 4
+   "clusters": 92,
+   "multi_outlet": 7
   },
   "culture": {
    "items": 100,
-   "clusters": 89,
-   "multi_outlet": 6
+   "clusters": 86,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 16,
+  "left_out": [
+   "uk"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
    "US": 5,
-   "World": 9,
-   "Middle East": 4,
-   "Business": 2
+   "World": 7,
+   "Business": 3,
+   "Middle East": 5
   }
  },
- "stories_folded": 27,
- "links_direct_pct": 24.2,
+ "stories_folded": 22,
+ "links_direct_pct": 25.2,
  "promo_filtered": {
-  "no headline": 22,
-  "not an article": 14,
-  "shopping": 3,
-  "how to watch": 7,
-  "stock tips": 1,
+  "no headline": 19,
+  "not an article": 19,
+  "how to watch": 13,
+  "puzzle answers": 1,
+  "shopping": 4,
   "promo publisher": 2,
   "betting picks": 17,
-  "promo code": 3,
-  "puzzle answers": 1,
-  "sponsored": 1
+  "promo code": 2
  }
 }
