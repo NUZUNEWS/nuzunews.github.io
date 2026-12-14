@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-14T08:21:42Z",
- "build_seconds": 23.4,
+ "built_utc": "2026-12-14T08:36:44Z",
+ "build_seconds": 25.9,
  "feeds": {
   "total": 460,
   "ok": 446,
   "empty": 13,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 100,
-   "clusters": 90,
-   "multi_outlet": 8
+   "items": 103,
+   "clusters": 91,
+   "multi_outlet": 9
   },
   "mideast": {
-   "items": 103,
-   "clusters": 79,
-   "multi_outlet": 15
+   "items": 106,
+   "clusters": 82,
+   "multi_outlet": 17
   },
   "world": {
-   "items": 95,
-   "clusters": 81,
-   "multi_outlet": 10
+   "items": 93,
+   "clusters": 74,
+   "multi_outlet": 11
   },
   "tech": {
-   "items": 88,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 89,
+   "clusters": 86,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 90,
-   "clusters": 86,
+   "items": 89,
+   "clusters": 85,
    "multi_outlet": 4
   },
   "sports": {
-   "items": 100,
-   "clusters": 93,
-   "multi_outlet": 6
+   "items": 99,
+   "clusters": 92,
+   "multi_outlet": 7
   },
   "culture": {
    "items": 99,
-   "clusters": 91,
-   "multi_outlet": 6
+   "clusters": 92,
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
@@ -61,23 +59,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 5,
    "World": 7,
-   "US": 6,
+   "Middle East": 6,
+   "US": 5,
    "Business": 2
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 25.5,
+ "stories_folded": 36,
+ "links_direct_pct": 25.7,
  "promo_filtered": {
-  "no headline": 14,
-  "not an article": 20,
-  "how to watch": 5,
-  "betting picks": 5,
-  "puzzle answers": 1,
-  "fantasy advice": 2,
-  "sponsored": 3,
   "shopping": 7,
-  "stock tips": 2
+  "no headline": 13,
+  "not an article": 18,
+  "puzzle answers": 1,
+  "betting picks": 4,
+  "stock tips": 1,
+  "how to watch": 5,
+  "sponsored": 3,
+  "fantasy advice": 2
  }
 }
