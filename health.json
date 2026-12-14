@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-13T19:10:17Z",
- "build_seconds": 111.3,
+ "built_utc": "2026-12-14T04:38:21Z",
+ "build_seconds": 122.7,
  "feeds": {
   "total": 459,
-  "ok": 448,
-  "empty": 10,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 446,
+  "empty": 12,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 103,
-   "clusters": 80,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 90,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 105,
-   "clusters": 82,
-   "multi_outlet": 16
+   "items": 99,
+   "clusters": 86,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 86,
-   "clusters": 78,
-   "multi_outlet": 4
+   "items": 93,
+   "clusters": 82,
+   "multi_outlet": 5
   },
   "tech": {
-   "items": 91,
-   "clusters": 89,
+   "items": 88,
+   "clusters": 86,
    "multi_outlet": 2
   },
   "business": {
-   "items": 95,
-   "clusters": 84,
-   "multi_outlet": 4
+   "items": 90,
+   "clusters": 83,
+   "multi_outlet": 6
   },
   "sports": {
-   "items": 100,
-   "clusters": 92,
-   "multi_outlet": 5
+   "items": 99,
+   "clusters": 90,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 102,
-   "clusters": 81,
-   "multi_outlet": 13
+   "items": 100,
+   "clusters": 89,
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
@@ -59,24 +61,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 1,
-   "World": 4,
-   "Middle East": 7,
-   "US": 8
+   "World": 5,
+   "US": 6,
+   "Middle East": 4,
+   "Business": 5
   }
  },
- "stories_folded": 37,
- "links_direct_pct": 27.6,
+ "stories_folded": 36,
+ "links_direct_pct": 24.6,
  "promo_filtered": {
-  "puzzle answers": 4,
-  "no headline": 12,
-  "not an article": 10,
-  "shopping": 6,
-  "how to watch": 10,
-  "promo publisher": 2,
-  "betting picks": 18,
-  "promo code": 5,
-  "fantasy advice": 2,
+  "no headline": 13,
+  "shopping": 10,
+  "not an article": 12,
+  "betting picks": 4,
+  "fantasy advice": 3,
+  "how to watch": 7,
+  "promo publisher": 1,
+  "stock tips": 1,
   "sponsored": 1
  }
 }
