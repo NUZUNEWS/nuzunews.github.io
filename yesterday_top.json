@@ -1,6 +1,260 @@
 {
-  "today_date": "2026-12-14",
+  "today_date": "2026-12-15",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Disagreements on Ukraine on display as world leaders meet at Trump resort - Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/14/g-20-opening-marked-by-disagreements-over-ukraine-russia/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1797291806
+      },
+      {
+        "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook - NPR",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NPR",
+        "n_sources": 2,
+        "lead_ts": 1797292029
+      },
+      {
+        "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA - The Hill",
+        "link": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hill",
+        "n_sources": 2,
+        "lead_ts": 1797291839
+      },
+      {
+        "title": "17-year-old accused of killing Jacky Liang pleads not guilty - CBS News",
+        "link": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 2,
+        "lead_ts": 1797291813
+      },
+      {
+        "title": "\u2018We are devastated\u2019: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision \u2013 live - The Guardian",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 2,
+        "lead_ts": 1797290893
+      }
+    ],
+    "mideast": [
+      {
+        "title": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTBkdFdXYkw2WmlxX2Z6V1ZuVkVnSzZRcU9iSE0xSmxNd2ViRUJyU3hUM0sySkJSUExPRU12UU1DLW9MR190ZDFlMVljLXNfN0xqSzN5bzdiQjBnM3F5OWVPa25uWkZURUtmR3VFX3dEbGU4bEhrZU42MG5FdXlpQzEtVWtrc19rQ00zaEZOYVdQMUxOYWp5dk0xUTJwcENLWUVoSThYOEhRdWI1YXo5emgtbDM5SlpwV0Y4RGdDU3hkcTRLQXFsWXR0Y0ZvSVlVQ0hkQzhvbnlpZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1797292471
+      },
+      {
+        "title": "How do the Houthis keep attacking Saudi Arabia? - Al Jazeera",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 3,
+        "lead_ts": 1797283864
+      },
+      {
+        "title": "Kuwait condemns an Iranian drone attack as a 'dangerous escalation' | BBC News - Modern Ghana",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mS1c3WklLX0d4S2o0cnA2Y0hPckoxX2taeTIzWEJsWlBFY1B3RGFRazBBMkpQMTl3V3NkYnpJZzdhZ2dUcU1GQnZkZDZRazY1R05mb3JJWVM5NE1zNkJZ0gFcQVVfeXFMTkE3NGs2TURGOUoyMEZudWIyM1Y4YjMyQnBuZkRlc2ZzaTllWFgwVkxTdDFEOU5qQ2JyZGs1MWYwd2ZUa2ktTnJycU9CN0Fvc0dpTDNVN0NIMGRPd2Q?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Modern Ghana",
+        "n_sources": 2,
+        "lead_ts": 1797292200
+      },
+      {
+        "title": "Saudi Arabia expected to host G20 summit in 2030, sources say - Al-Monitor",
+        "link": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-expected-host-g20-summit-2030-sources-say?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al-Monitor",
+        "n_sources": 2,
+        "lead_ts": 1797291988
+      },
+      {
+        "title": "Judge Tarek Bitar Summons 30, Including Former Prime Minister Hassan Diab, Over Beirut Port Explosion - NewsCord",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbjRSaUFqQjl6Nk1VZnZ5TDF0RjE1Q3gydE5mOXhBZUIxRnpXeGE4WU1OYk1YdG9pd2h2TkgwamFwOU1ZbkxXdDR2dTlxWTZKYkw4MEh3MUZRa2tsbmpndUdoakJKWnNsYkRBeHZMNGo1Z2VnbExpLVVfaWtpZ1oxZG9UOXRzd1BaQS1HSVFqalNwZ3JJeGdBdHJ1bFpXbmN1SWNsUWVaY0lLcW03bzFseGpKenhLZzc3SXRMWkZXUm5vckMzLUN3Rk05V191NjBrQzJNNEhUTU5RQ21uMU95aW8zcFo4Q1NuMHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NewsCord",
+        "n_sources": 2,
+        "lead_ts": 1797291859
+      }
+    ],
+    "world": [
+      {
+        "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit - New York Times",
+        "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 5,
+        "lead_ts": 1797292652
+      },
+      {
+        "title": "India-US interim trade deal explained: Tariffs, safeguards and $500-billion purchases - BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZ3XzRrdDZqbUtidVg2dXBJdDhSb2lnSVpfQlNvMEwtU3puZW9OSWxlNV90b1B2anlad3FPOHRNemRJdzNuT1ExT3ZBNTZrVWxjS1EwRHlCMExPUGxDNEY3Um9fTnhqUUVMSlNOZzJmTWZBMGxaMzVMRGV4QTZGQTdiVU9sajBZQ0tSMjZyRDhaUVBBbEliTzMwYnNLZ3NTaWpwRFQya3HSAa8BQVVfeXFMTU81NXRLLU9XWGNWRXhabVZqbzUzbk5aaFBKdTlrUmZTV1FEdkJDbEVPSTh2dFhXSXRqZklScnhndHlwY2V6TEpKUFp2ZjRjWFl6U0ZabXVxZ2J0dXBoSy1LTjdOMGhQV3p6ZmNSOHBiNW1ZbnBhaHlGaEV5eW1lSl8wdklMZG9Nb3pPeGVHUUhWaUJvSUJFZDRMTnVBYUs1SE1kTlBwQWk4NHpzaFFFOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BusinessLine",
+        "n_sources": 5,
+        "lead_ts": 1797291893
+      },
+      {
+        "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3pGQkxkZVpzUVVhbEkzeUE4Y1poTXNYSFhNWEcyZ0EzVkQtMmI0YWQyN0ZIOUZUank1SXptUmM4Nlc0a2E1YUU1SHBiYXM3UldsRU90M0tOdUs2UmgwM0tEZkdJcnFValpnSm1MTEx3VlRibFVRTlZaTlVMSEVRWDJKOW9paV9YVmVMZ0s3aFFaN3E2b3NTX0ZnekYwdTByd1dtSWRSUnpKcGxMcHltQzhodjBmQkxVa1hINDRzbDVQUnpBcTJJOGN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 3,
+        "lead_ts": 1797242175
+      },
+      {
+        "title": "Blast at Serbian TNT plant feeds Europe\u2019s fears of Russian attacks - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1797290964
+      },
+      {
+        "title": "(LEAD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup - Yonhap News Agency",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQzd4QXR0bUN1ODFBbU9BSVUtRmpSRWhKMmQxMWdXWG02NWlRTWxPcWduLW4wSWtCbVJHS0JzeTNUREFDY2lPVncwbi1IUVUyeGM1MFUxeUYwZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yonhap News Agency",
+        "n_sources": 2,
+        "lead_ts": 1797288988
+      }
+    ],
+    "tech": [
+      {
+        "title": "Trump\u2019s Truth Social venture is merging with a nuclear fusion company - NPR",
+        "link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NPR",
+        "n_sources": 3,
+        "lead_ts": 1797290324
+      },
+      {
+        "title": "The World\u2019s Hardest Math Class Has a Brutal New Problem\u2014and AI Can\u2019t Solve It - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeTR1ME95LUppSEF3ZUNKcFBoR2lmdW9kNmUyNnAyRzBVYkt6WVhpdkd4YTBTTVJucjVVNWFfR2NhVUZNNVpTYWI5ZHVVdk0zYjI2TWt4VkJTQ0dmNkhqREF1U19jdUlEa21QbnFoOGlPUU0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WSJ",
+        "n_sources": 2,
+        "lead_ts": 1797291161
+      },
+      {
+        "title": "Apple delays AI listening features for Apple Watch to 'address feedback' - CNBC",
+        "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 2,
+        "lead_ts": 1797287261
+      },
+      {
+        "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos) - Space",
+        "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Space",
+        "n_sources": 2,
+        "lead_ts": 1797246212
+      }
+    ],
+    "business": [
+      {
+        "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80% - CNBC",
+        "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 3,
+        "lead_ts": 1797292265
+      },
+      {
+        "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0phSVo1QjhfaS1qTWF6c1JyU3Rldzc2OVg5T0dmbTJfUXBpVmNDei1wRmlkbFBBYXdaQm1EYVhCMUd5bE1GVjJLOFotNkEtUjV0VXNJQlZkcTVOZUp5Z3kxdW1EOFpoX0NHRGF4djM4bGc5TVltcVRXdEt4SHhHQkZzYldVVlh0My12dXN6T3Y2U3NxZ05FeUZ2QWVlMEMwZ3BmYkJIN3MyUmF2UnVqOWdnQURkaVRvOFJLVUp5WQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 2,
+        "lead_ts": 1797291583
+      },
+      {
+        "title": "Chipotle Says It\u2019ll Drop Nonstick Surface From Grills After Social Media Outrage - Gizmodo",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDZQSm4wSU5RdGdDUjhLbVFGcUdhamUtV19kV1NYSFdPNGJaNzhZT2FvQzR1S2M3VTNYNy1WOVU1Tk1OZWxSSDdzRVpHXzU2Q3l3b3pFbmZ6T3J1T3ZGbW1jM1FNZlFrUkxRNXRQbm8wX3dFaVJ6cURidzhGRGFXQzZNbE1McjJFOXpwY0pnMVZ0Ni14Q0lzVjBuLUJLT3VnbUNZYjdROHkwS1daYUF3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Gizmodo",
+        "n_sources": 2,
+        "lead_ts": 1797287703
+      },
+      {
+        "title": "News of the day: Mining-heavy stock market, cooling inflation, falling loonie, economists reacting, Power raising and more - Financial Post",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOF9KRW5TTExuOWlWandNblF5OVJTMXlEUlVGZjNIQ0F4UGh2QURCdDE2cmJQeTlZNC1sWHpCUXMwMm9VWHpxUUZNR0U1c0x5TjdOU3dWOWl6TFl6SnlMMks2NFduUjV5WS1wZEpmTWZaOTBybks4eTV2LWhsdDQ1dE5lTGdPenh4ejlETVpiTG1QRFRuYkZJNnZKUGdwc094X1p2UFI0bXV5NG9MM3o0SUs3a2ZydHBFXzZQQmZZUDVWSUo1MXN3LUxULW9SazVmeWF1RHlyWGNJWmJKTVhfd21Ldw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Financial Post",
+        "n_sources": 2,
+        "lead_ts": 1797287531
+      },
+      {
+        "title": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1797286793
+      }
+    ],
+    "sports": [
+      {
+        "title": "Hull City 2-0 Tottenham: Spurs errors gift Tigers win to move up to sixth in the Premier League - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd2NfWHQ5d3BveGR6Q2hXUFctYWxMY3VTY3NtRjB3dDRRbWlMNzMtcGRtdjlpczVVdGZjZTdaVElnaEl0RXV2d3kwdFRIUURRTmc2MEc3bUFiakx6QlRmZXhaaHpBQ05uNVhxWXN5dWtzZDFId3NRX0xQNkFOdVJFLUZoTlpZN0NkQlBSY0EzRzZ1b0FEYlZQY0psWkk2dkowRXd1UmpqczZJT2ptalVGbXEtS0dENlREMW5YS3VxRnRRczFEUmdpN21TeW9WVnZJd2xSOUI3X2NweTg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 3,
+        "lead_ts": 1797292104
+      },
+      {
+        "title": "TONIGHT AT 8:15: Jaguars\u2019 Monday Night Football matchup against the Steelers on CBS47 - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nfl/articles/tonight-8-15-jaguars-monday-235708764.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1797292628
+      },
+      {
+        "title": "College Football Playoff National Championship Game to return to Miami's Hard Rock Stadium in 2030 - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbzBfa3ZaVW1ESUdHaXZ2eWNXLXJqQ2RzMWV0UHV3RzhIN2xwX3ZXVXNPMFJjZ2N1YlQwQ1oyclRLdE5zRmpxZGNJR3J5MVFPTWtvM2plbE0zUXFQUl9nUkhxZkdCaE1XYXdDakpRUmRYZkdYVm1fc2xCVGJ0eE5YMkhfVWFUcjNfaGVHd0x3SUhJLWxDREdTbTI5SUtyOWdaVnFWXzZxMHpXbkZFOGl0ZnQ4NWpoVVR6eUhGbDVhOWtoVmFZT2lRZ2tvMkRveV9XOExuamxPQ0FnTng3X2s2WDVKbVBnVTFXeXVtTmpSd3JfdjM0SmNuSGlja245NENWeGozNS1pRQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1797291720
+      },
+      {
+        "title": "Where Vasseur's resignation leaves Ferrari \u2013 and what needs to happen next - Autosport",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT08ydkRTQ05kd0pqbERrWGFoYnpCYzJ0SjJmLVZ4TVcyR2ZMcVozT0h3eWZtcm13REoyUmtrRkFVOFhvbmFhVk1oZGJJVmFtdWJBV3lScXplTHpSTVNicUZkeFF3cEl0SWFhM19xbjJLTVhEWGdNTU9uQ3JEWWtQeWNYaVBTRUlkVFZNYW1YeTJWaHZkelR1SzdxekQwQmFhcWpJV3h5Ul9ySlFWbzM5ZC15bnFDZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Autosport",
+        "n_sources": 2,
+        "lead_ts": 1797249809
+      },
+      {
+        "title": "Packers' Matt LaFleur regrets 59-yard FG attempt in collapse vs. Bills - NFL.com",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG44Yk1CNUltTmlwQzNKNW84VmFZSWN2ZkRnSFFNcE1wdnhKSGhDQWx3YmZJRUhraFM4d29tR3h6MVMtZmQ1TjVFaGxmcFNSQlpBLWMzaTFpQWwzcTF2cTVIYmM4ZUpXY0JtaXNtaXpEOGVOZWg4eGU3YU1UQTRub09Tc3NCZUg2S1R1bDQtZ0c0bHBrSDVmUHlB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NFL.com",
+        "n_sources": 2,
+        "lead_ts": 1797248515
+      }
+    ],
+    "culture": [
+      {
+        "title": "Susan Boyle, 65, Embraces Unrecognizable Glam for Rare Red Carpet Outing - People.com",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHpNRmVRclZjcHh1em1reE0yZ1NEUkxlSEZNUHV1cFhPakJaNTROYmN3TVpQdFVvMjc2SWZlTGJ0RDB3RG9zWUZtbl9abkI2SUlqcnZVTmNDS2J5aEFSeTloUWNWMmNDSkFScHNkR3VMdzZvdmFFNlltMzVpZVpOaWZtd3RjMUtvSEQ0T045ZDY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "People.com",
+        "n_sources": 2,
+        "lead_ts": 1797289430
+      },
+      {
+        "title": "IndieWire Critics Survey Names \u2018You Can See Everything\u2019 Best Film of 2026, \u2018Possible Love\u2019 Leads Directing and Performance Categories - SSBCrack",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdkdnZnktbFJtY1NqT2JRMDhwTDlNWTczQlAzSWxkNHBON0dIM3ZpVmsyV2Rvc0RKNGpPeVl0Ym1UUVJTNjFFOWVCTldsZEdmOHpienNMc3BmaEg0QzA3M2hrV0QyY3lYRlNKUVkwczIwQVFkNmdEZzFCRjh1YWxPcWo0OTU4R3hQQlVnZ1I2N3ZlYWN6RlZhR1VXMXBlVTE5QnlUVmwzajA2cTZaYnBsS0gwM1RFOVByYV84UF91T2E4b3hQYWtjZnNtWjJDUk9BZ3NJMnVuYWk1R2VWTU1ra184a19Fc1h1NjVF?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SSBCrack",
+        "n_sources": 2,
+        "lead_ts": 1797288320
+      },
+      {
+        "title": "Paul Feig ignores demand for Spy sequel to play Pretend with Inde Navarette - A.V. Club",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiWnZRbEk3ZHFya3hocWx5ODJzWnY1Q0ItM0hqVlByNFl5UERPY1QxeGRSaG9OaVdWYU1kMmlyN1luQ1F6S0ptRFNYVHZ0NmhGeXJmMVlKTVhhMmRnc0xfSjg0bndTQUlfTm5tcHNyeGYxd054SlE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AV Club",
+        "n_sources": 2,
+        "lead_ts": 1797280440
+      },
+      {
+        "title": "3 Best Movies on Netflix This Week (Dec 14-18) - Collider",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qUE4zaEZzUVd0ZGdzSFBETS1ubDhTX1hMQzZvemlaMmR3NHJET3JXNkpDSnVzRkxUNjRKYjhHczZqYll2RmJwMWN3dDd6VklZZUYxYV9fWE9jQUZUMDdrbnoyYWo1ZVNSLXhmNmUyazlUYlRjU0pVOQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Collider",
+        "n_sources": 2,
+        "lead_ts": 1797279552
+      },
+      {
+        "title": "\u2018The Hunt for Gollum\u2019s\u2019 First Trailer Is Celebrity Whiplash - Vulture",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUQzc1I1UlN1ZjZiTnh3YjdPSm1nQnRvRDh3SW5HbEVsWDJRVWpWaDVOclRfYlZyendlZXI3R3VqUkZrZ0VNT2h4MmFXUW5pVW5hcWlKOS1aLURqU2ozSGJTT1NOWl84bzJOUUt1M2VfSVRkWXBxcE1PMndTcnQyTndjWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Vulture",
+        "n_sources": 2,
+        "lead_ts": 1797277989
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "TV actor Lee Majors dies aged 87 as William Shatner pays tribute - BBC News",
@@ -258,267 +512,6 @@
         "source": "NYT",
         "n_sources": 3,
         "lead_ts": 1797210905
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit - PBS",
-        "link": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "PBS",
-        "n_sources": 10,
-        "lead_ts": 1797177480
-      },
-      {
-        "title": "India and Canada strike landmark trade deal after years of tensions - Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 9,
-        "lead_ts": 1797180958
-      },
-      {
-        "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 9,
-        "lead_ts": 1797161312
-      },
-      {
-        "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, \u2018not an accelerant\u2019 - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc2xwbzVoV0tOSUhVa1ctc0xOMGRlMTBHdFJBNTRlR1RnUHl4azdTSTROQ25pREVqWUw0aEptOU5lMlhET1RSOXBhbURsMUhUeVJZaHQ5WERoRURZUGk2dU9UUHlhYmM2R3BCemlCYVREOHFuWHFDZDVTRWZkNERWY1JPMzdOTjZOb3h2VHlNd09kcFdoMlNjSXIyeEZrU2pnZTNfYmttVnJWYi1wdzVGb3NMb1RHRVRZT296Y1J4WW1MZEJHYXhwN1RTaGdnYjFGcVNvd21EU2RhaWc5bm5BQg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 9,
-        "lead_ts": 1797133560
-      },
-      {
-        "title": "Vance declares 'era of globalism is over' ahead of G20 summit - RNZ",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHZFZlhmOExDcEdUUDMxU1EwNkluRWhsZnhpTkRGSEtDUWJwdTF4RmJHcXB2NUUyZlg4Z19mM0pUZGtENG5uXzNnSGY3NjVDa0VxbUVPdzhISGcxVXVRWU55S2Nxa0IzeVZDNHdxcTlkZDU2d3NYNmxaQnVNcmc0cGpRVHBWQTFrNzNmeENySVhuQXVpc3dpZFhTVnNHa0N5Y1E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "RNZ",
-        "n_sources": 8,
-        "lead_ts": 1797136362
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Israel\u2019s Eisenkot to establish inquiry into October 7 attack failures - Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 6,
-        "lead_ts": 1797171217
-      },
-      {
-        "title": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz - The National",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The National",
-        "n_sources": 5,
-        "lead_ts": 1797186370
-      },
-      {
-        "title": "Von der Leyen: Europe \u2018ready to reset\u2019 with Israel\u2019s new government - POLITICO.eu",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlBfYmNvRzJnQjdBVnNGODUtVHAyWmlOR0MwNTVaQzhBaVAxcjBhOExadk8zc3N5X0FTT29vVEtfR05VQWFvQVZOSkppczRVNERSSTVJbnFmVWJUZ1ZLTHB2Z2FsRVRsMWdrWFZQOXZhbktaT0pMU3Y4ZHRyR05MVS1wMUIzc0d3SUFFYjVSWkhtUVVvbi05RERGeTU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Politico",
-        "n_sources": 5,
-        "lead_ts": 1797183960
-      },
-      {
-        "title": "Iran says five tankers hit naval mines in Strait of Hormuz - The Hindu",
-        "link": "https://www.thehindu.com/news/international/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/article71811522.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 5,
-        "lead_ts": 1797182764
-      },
-      {
-        "title": "Five Oil Tankers Explode in Strait of Hormuz, Iran\u2019s IRGC Claims - Kurdistan24",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXRRb0FOU2JwMmtMTmpmb1VOdzN2T2tuSDZOMEgyT2V6Q1AtQWFYUUxyMktOQ1NnWDdsMFBFXzJfb19jeUhJdzNNaXZtU0h2eW1yVEpfVkZkVTZJa01LV25IXzV0OVQwN01rNllEYWY5U1E5emwyazR0a0xGdHVyMDg4N3N3T0szeXlkbnNHcDVnWlQwSlVFelQxRldrTzBZNGVMX1R3WXpXUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Kurdistan24",
-        "n_sources": 5,
-        "lead_ts": 1797179400
-      }
-    ],
-    "world": [
-      {
-        "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact - The Hindu",
-        "link": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 8,
-        "lead_ts": 1797122007
-      },
-      {
-        "title": "India and Canada strike landmark trade deal after years of tensions - Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 7,
-        "lead_ts": 1797180958
-      },
-      {
-        "title": "Canada clinches India trade deal with tariff concessions, investment pledges - The Jakarta Post",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTU5BV0JnNy1tM1FuM1EtVkNOYzMzWGNlZnJMNEwtdnF1ckFCWTRGbm1KajRPbkZ3dmVWT1FVX3E4ZWE5Z3FNVXN1NGpxRHlxWEdwaWd6RXB4bHBqZGQ4V21hcFZBc2dFNFZiOUhQVXppSVlnTHZOREVXeHJXZ0JyVGtPd0k0dWgxOVp4TXU0NGRuclFWNlI2Ui1VRFNrbVdPQWptSUhtVUZ5eTNJZkllclV4c3hYaHBMUzdtMkRXYzlKVVU3dEwyMkhPU1R4MWJBSTRIbTdfYjNsZnUwTlJPR2R0X09FTzZaeWprWDJLS2dwMnJSWWJ4S1NfazhKZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Jakarta Post",
-        "n_sources": 7,
-        "lead_ts": 1797127903
-      },
-      {
-        "title": "Modi, Carney announce India-Canada trade deal and a new era in ties - The Hindu",
-        "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 7,
-        "lead_ts": 1797127539
-      },
-      {
-        "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 7,
-        "lead_ts": 1797124645
-      }
-    ],
-    "tech": [
-      {
-        "title": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter? - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSndWdUdfMWRIM1JGZUlkcGxKSERfN2UxRjBJYVh5c1NpRF9fWnVHajdvaHhLTER0WHVGcHZjUWNyd2ptLWdxdXFqYXhRdVBVVm8wU0VmeVJMbE84TE96ZWdXSzVtdDlJNzF0dTBMWXNzUDVGbHlzSXdhZGRYRFlYR2xjLWlEaUE5YzM4Y1E1Rk9mWFV4dm1hWk1qektzbE1IcTBrenV3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Nasdaq",
-        "n_sources": 4,
-        "lead_ts": 1797124800
-      },
-      {
-        "title": "Elon Musk debunks Tesla-SpaceX merger rumors: \u2018Fake news\u2019 - Teslarati",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUW1kVXc4Y21UUTVEVGVaSDNhSjgtTGExdng0Ym5ONXE2aVJoNEprSE5WSWxRa0tCM0dmY0ZmQkFiNGtnSEJTVGoxWElmMVc0Rm9QbDRlTktqOTc2VEl1WDFvQXhjWUdlQ1FpZzdSZFYtS3BFd2phYVd3OUNFMlVnQnM4UVB6M0JY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Teslarati",
-        "n_sources": 4,
-        "lead_ts": 1797111318
-      },
-      {
-        "title": "Drone Noise Complaints to FAA Reach 449 in Three Quarters of 2026, Up From 165 in 2025 - Wisevoter",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXBUMHlvdTNNMWJZV05BVU0xVzF0amFuMTNZSGJWbWItSThob0lmci1UTHdRdVVXblBnUmVnY1dXNmJKSDVGV1FNVnVYd2pYUVhGN3ljYjNxVXhtcERyQkw4YjZuRjJSc1NsX0pQVjBBYjlIMng3Yk9wZ0N5T2JUczZxa0c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Wisevoter",
-        "n_sources": 3,
-        "lead_ts": 1797173940
-      },
-      {
-        "title": "OpenAI claims an AI proof of the abc conjecture: What is verified - Notebookcheck",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU1McHB3Q0JER3dIMnVPMGw3ZWhrUWg4VTdieVFPLXd0UE8wZHh1VFhFYVM3cnc0UGVQOFV3UVA2cW9Oc0N6V1F4bFFWNWVnb2JmcUVXclFqTEZwU2dHT0U2cVlkcmpMb2RuTnY5WDhaMXRjZjNYOXp3WTZYLUhVYmNrLTBqdndWbGR2LXhPSEU5LXpTMVpyeV93bnhfUEx5b1lVOFFxekg4MWdDeFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Notebookcheck",
-        "n_sources": 3,
-        "lead_ts": 1797170400
-      },
-      {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 3,
-        "lead_ts": 1797074095
-      }
-    ],
-    "business": [
-      {
-        "title": "Rubio doesn't expect India or Canada trade-deal announcements at G20 - Digg",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sc3VLQk9LYXMwaEdab1l3dlhBYmhZN2JYNTliejJZcU5Ta3VhdHlqakd1MTM3UnFJMFM1TFN2SXd3VkpWcTVyWWJHYXI0dDRVZkE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Digg",
-        "n_sources": 9,
-        "lead_ts": 1797183469
-      },
-      {
-        "title": "Diplomatic expulsions, a reset and now a trade pact: A timeline of India-Canada ties since 2023 | India News - Hindustan Times",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNmc1Tm1CM3pOXzdNY2pjUS1ILXVvTVIzMVc2RjRsSkplSUxtMXJsdENuR2VfcDJDWlRqekp2Z1pLMHlKUGNpNjRJSTRiVUxkblJTNGFhcGxELWFrZVNkUkc0eEFNWGxlME5EOG41QzdjRkdpYXdTNzFpVXp4eHBKaU1lTFBqcUItN0JzS0RPMzh0Y2pvbEpCNlZFMTFDcjhnUVU3MnFsZ1oxYTlBVk1tWWJPeTBNTTkyU1ZNSzBFYjFuTlplSEx2VEF2MHpZRThrdk1OYVBOWGRHMlVpN0dScm1iWVRTbDFqekQ2RTh4a20yUdIB8gFBVV95cUxNNmc1Tm1CM3pOXzdNY2pjUS1ILXVvTVIzMVc2RjRsSkplSUxtMXJsdENuR2VfcDJDWlRqekp2Z1pLMHlKUGNpNjRJSTRiVUxkblJTNGFhcGxELWFrZVNkUkc0eEFNWGxlME5EOG41QzdjRkdpYXdTNzFpVXp4eHBKaU1lTFBqcUItN0JzS0RPMzh0Y2pvbEpCNlZFMTFDcjhnUVU3MnFsZ1oxYTlBVk1tWWJPeTBNTTkyU1ZNSzBFYjFuTlplSEx2VEF2MHpZRThrdk1OYVBOWGRHMlVpN0dScm1iWVRTbDFqekQ2RTh4a20yUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Hindustan Times",
-        "n_sources": 7,
-        "lead_ts": 1797135498
-      },
-      {
-        "title": "Modi, Carney announce India-Canada trade deal and a new era in ties - The Hindu",
-        "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 7,
-        "lead_ts": 1797127539
-      },
-      {
-        "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 4,
-        "lead_ts": 1797124645
-      },
-      {
-        "title": "Wall Street Fears Deeper \u2018Washout\u2019 Is Needed for Stocks Rebound - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 3,
-        "lead_ts": 1797177600
-      }
-    ],
-    "sports": [
-      {
-        "title": "Ohio State\u2019s Jeremiah Smith wins 2026 Heisman Trophy - The Athletic - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpQX2duLVp4SERSYWlRVGUtaHRXdTlmVUsxT1lsUmswZFRFbzFXTTZ6QV9tVF9IZTl3blYtUGRIZnFYblBocU9HdTM5TXBqV2ZvdnRndXlRcTVJR0h1SEF4WDA1MzlmQngtOTBzN1VyTjROMDVDeVFuRHRxUXEzNHcwN0Z2UERqMkowY1dfLTBEbEE0b3dYWVJvc2lZYVRTQXN2eVczTUo?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 6,
-        "lead_ts": 1797135953
-      },
-      {
-        "title": "MLS Cup final set: Vancouver Whitecaps to take on New England Revolution in championship - Yahoo Sports",
-        "link": "https://sports.yahoo.com/soccer/articles/mls-cup-final-set-vancouver-043139291.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1797136299
-      },
-      {
-        "title": "WSL: Man City and Man Utd frustrated by draws with Crystal Palace and Brighton - Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQzhhOV95Mkg4VlJrM1BhQVhrQ1plUENWLUpmSzB3eDZRLVoxWjlOTkVHZ2RfZDhKTEU4UHluZGNCOUdOYkd6d1hIek16SmRsY0E5bXk4aGpCY1EzTDJrSUxLcEFPOW9JVkFHQXNkMmhaOV92T2Y1SXBNanc4ZTREVE83QUZ0QjZsNUNDajhPT19UTlB5Q1gyemRZMFpxY05tMG1ReDZHM3pUNk9abTNqZ3NmQzBkVFJHZU5wYm03ZmNROTBRNXQ0RGJEZDNvY1pJVW43X1Vjb0VFLVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Sky Sports",
-        "n_sources": 4,
-        "lead_ts": 1797186046
-      },
-      {
-        "title": "Titans vs Detroit Lions score, live updates, stats, highlights from Week 14 NFL game - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nfl/articles/titans-vs-detroit-lions-score-150101128.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 4,
-        "lead_ts": 1797174061
-      },
-      {
-        "title": "White scores 2 goals, Takaoka has 3 saves; Whitecaps beat St. Louis, advance to MLS Cup - ABC News",
-        "link": "https://abcnews.com/Sports/wireStory/white-scores-2-goals-takaoka-3-saves-whitecaps-138881557?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 4,
-        "lead_ts": 1797138303
-      }
-    ],
-    "culture": [
-      {
-        "title": "Global rallies honour Chinese chef Jacky Liang killed in New York subway attack - South China Morning Post",
-        "link": "https://www.scmp.com/news/us/article/3377856/global-rallies-honour-chinese-chef-jacky-liang-killed-new-york-subway-attack?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "SCMP",
-        "n_sources": 10,
-        "lead_ts": 1797123276
-      },
-      {
-        "title": "Al Leong, Die Hard and Lethal Weapon Star Known as Hollywood's 'Most Killed Man,' Dies at 74 - Comic Book Resources",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GY0hvUE1lTmZFYXdOWE9EMExDeDZtUzdOY25sNUxfTHgzWTlNQ0Ztem45V0RYWDlGSUdMTGtnd0xXa2ZCT2xrQ29B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Comic Book Resources",
-        "n_sources": 8,
-        "lead_ts": 1797122460
-      },
-      {
-        "title": "Columbia rally honors Jacky Liang, a call for safer communities - WIS News 10",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT09mNnc3a2FfX2NJVVdmT1lrVnNscllGREZKclEyaHVYMFVvemNHNWZrcnhGZ3VaNXRWYlktNlVsdUc1d2UwdERFWVFwenZMTkF3VnEzdmtwaFdQZjM5T3BDa080NXY1OXJJaE4tZWhFc1B1VEloZHZPRDhFVXZ4WEk5RzRvVjBrRFctV0pxUnNTeHU30gGoAUFVX3lxTE9tVnJHeXBzTG04UTNWNkFnZG9yQS1WYnBvSV82VFFpdzdndWh1RE9uMFdlR0JuU3NRNXVrN05NOW50MnlWc1lhZmYzUGNCX3Y4Z3V5N0FRTTZDcnIyZ3JDY2ZiVjBXQ3BfdmlSdkEtTGdmaGIxZG5pSUd4YzB1cmFLU2p0N0VWZ29PM2o5X3dpbmJhVDR4el91cFRsaWU1N3lxdE5mZ1JFcQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WIS News 10",
-        "n_sources": 8,
-        "lead_ts": 1797119820
-      },
-      {
-        "title": "Lee Majors, Star of \u2018The Six Million Dollar Man,\u2019 Dies at 87 - Breitbart",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1JYdTh0NUhJN2RyT3FwNU9IMXNndXVYSXRoUENUXzJjVTlvVW1NLWxQci0zOTltVXdBUXZ6QjZ6N1lLbnQxZThodm5aaFEwSzV3QlpyZVJ3ZnJqQzdRc2NzbjZYUkRNYXpzOXdDX1p2NEU5NENkZXR0SGs1cnlxR1Q0ZGJNazdyRzB4cVFQamJLYU1xTi04R1FsTFM1b2VHVzhkWU9lMEFqbG9F?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Breitbart",
-        "n_sources": 6,
-        "lead_ts": 1797184439
-      },
-      {
-        "title": "TV actor Lee Majors dies aged 87 - AOL.com",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUW5WaTVGX3QxYmZWSFBYLXo2d2dsdUpXTnZEYk1xbDVpNVBEMUgzU2F0T2ozVEsyWThoMVVubDJmeVJfOEJPcE9PU3h6c1NHWHUtSG0yczRnblJsNVoxVGYwdTFMNkJoQWc2b1V6R09yRUxYSVJuWlNlVVFCNUh3MTBB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AOL.com",
-        "n_sources": 6,
-        "lead_ts": 1797180195
       }
     ]
   }
