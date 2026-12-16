@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-16T11:29:42Z",
- "build_seconds": 15.6,
+ "built_utc": "2026-12-16T11:44:42Z",
+ "build_seconds": 15.4,
  "feeds": {
   "total": 459,
   "ok": 456,
@@ -14,67 +14,85 @@
  },
  "sections": {
   "us": {
-   "items": 97,
+   "items": 98,
    "clusters": 89,
-   "multi_outlet": 7
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 98,
-   "clusters": 88,
+   "items": 100,
+   "clusters": 87,
    "multi_outlet": 8
   },
   "world": {
-   "items": 102,
-   "clusters": 91,
-   "multi_outlet": 7
+   "items": 100,
+   "clusters": 88,
+   "multi_outlet": 6
   },
   "tech": {
-   "items": 88,
-   "clusters": 81,
-   "multi_outlet": 4
+   "items": 89,
+   "clusters": 82,
+   "multi_outlet": 5
   },
   "business": {
-   "items": 93,
-   "clusters": 83,
+   "items": 94,
+   "clusters": 85,
    "multi_outlet": 7
   },
   "sports": {
    "items": 100,
-   "clusters": 92,
-   "multi_outlet": 8
+   "clusters": 90,
+   "multi_outlet": 10
   },
   "culture": {
    "items": 99,
-   "clusters": 89,
-   "multi_outlet": 5
+   "clusters": 90,
+   "multi_outlet": 4
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 0,
+  "left_out": [
+   "asia",
+   "australia",
+   "bloomberg",
+   "canada",
+   "china",
+   "culture",
+   "earth",
+   "europe",
+   "finance",
+   "france",
+   "germany",
+   "india",
+   "japan",
+   "mideast",
+   "uk",
+   "us1",
+   "us2"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
+   "Middle East": 5,
    "World": 5,
    "Business": 6,
-   "Middle East": 6,
-   "US": 3
+   "US": 4
   }
  },
- "stories_folded": 33,
- "links_direct_pct": 26.1,
+ "stories_folded": 30,
+ "links_direct_pct": 27.5,
  "promo_filtered": {
+  "shopping": 11,
+  "no headline": 25,
   "how to watch": 5,
-  "no headline": 28,
-  "not an article": 10,
-  "shopping": 13,
-  "promo code": 5,
-  "fantasy advice": 1,
+  "promo publisher": 1,
   "puzzle answers": 1,
+  "not an article": 11,
+  "promo code": 5,
   "stock tips": 1,
   "betting picks": 2,
-  "promo publisher": 1
+  "fantasy advice": 2
  }
 }
