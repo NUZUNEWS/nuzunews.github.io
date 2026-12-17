@@ -12,8 +12,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=iran+international+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483695
   },
   "https://news.google.com/rss/search?q=nhk+world+japan+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -664,8 +664,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=nbc+sports+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483693
   },
   "https://news.google.com/rss/search?q=when:1d+site:foreignaffairs.com&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -680,8 +680,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:economist.com+business+OR+finance+OR+economy+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483694
   },
   "https://news.google.com/rss/search?q=site:entrepreneur.com+business+OR+startup+OR+small+business+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -712,8 +712,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=bloomberg+europe+OR+bloomberg+asia+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483693
   },
   "https://news.google.com/rss/search?q=the+hindu+india+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1600,8 +1600,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:theglobeandmail.com+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483694
   },
   "https://news.google.com/rss/search?q=site:mlb.com+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1632,8 +1632,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:nba.com+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797483696
   },
   "https://news.google.com/rss/search?q=%22middle%20east%22%20OR%20%22third%20us%22%20OR%20%22uss%20theodore%22%20OR%20%222026%22%20OR%20%22theodore%20roosevelt%22%20OR%20%22uss%20theodore%20roosevelt%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 1,
@@ -1970,5 +1970,9 @@
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 1,
     "last_fail": 1797469302
+  },
+  "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20OR%20%22on%20broadway%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
+    "fails": 1,
+    "last_fail": 1797483703
   }
 }
