@@ -936,8 +936,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=when:1d+site:govexec.com&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797485503
   },
   "https://news.google.com/rss/search?q=when:1d+site:cfr.org&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1968,8 +1968,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 1,
-    "last_fail": 1797469302
+    "fails": 0,
+    "last_fail": 0
   },
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20OR%20%22on%20broadway%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
