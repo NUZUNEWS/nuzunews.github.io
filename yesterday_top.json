@@ -3,6 +3,13 @@
   "today_top_by_section": {
     "us": [
       {
+        "title": "Nvidia\u2019s Jensen Huang \u2018admits to more affairs with foreign nationals\u2019 - The Guardian",
+        "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 6,
+        "lead_ts": 1797474600
+      },
+      {
         "title": "Ukraine, Russia conduct large POW swap - NHK\u30cb\u30e5\u30fc\u30b9",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EX0lnVzhXUV9jVGVEbTB0SV8yNS1VT0dvdHl6ZGwtSFptSEc1RTlfR2JxTmo1VElPNVBvZGJ5LV80UHREZE8tdDZwOHBOajI1cTJkSWNodFFDbG1ncmpUcTAwSQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "NHK\u30cb\u30e5\u30fc\u30b9",
@@ -29,29 +36,22 @@
         "source": "ABC News",
         "n_sources": 4,
         "lead_ts": 1797475038
-      },
-      {
-        "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media - ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEFwOTVMakVLc1RGbHZ2TGUtb3J1TV82R2ptWDM2ajI2RmhseVpvcTNHY0xEQ3dwRW5WcGVYcEVteEtMZEZWWDRlUWMwZWlSRkk2TGlfdGljdzlRejFZZDR5THJkdy03UkxRbVBtajEzN2xYX0d6azVVVFFyc28xWU5IRDZXdUNkWXBzaTU1TDRHclRSRURj0gGcAUFVX3lxTE5FTndmTUlRTzh4MG1aX1BSOHZwZnBodDljdEdqZnpMUVZUYXN6OXI4SkxLSkNWbVQ4dkJiQmt2MGFsWXZVMHkxNF84RE1SQmJPUnBxQ29PejRyekhBWVF5TEtTTGpZZXFEd2pMMm5SQ0RvNXhDdkhxd2l5bENlTlVXZDNuZHoxZy1pSkVlYUcwX3RRT0o4NWxyMk9GUw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 4,
-        "lead_ts": 1797475038
       }
     ],
     "mideast": [
+      {
+        "title": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 9,
+        "lead_ts": 1797479121
+      },
       {
         "title": "India condemns \u2018accidental\u2019 Israeli strike on UN post in Syria; three Nepalese personnel killed - The Hindu",
         "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "The Hindu",
         "n_sources": 8,
         "lead_ts": 1797474437
-      },
-      {
-        "title": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria - The Washington Post",
-        "link": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 7,
-        "lead_ts": 1797479121
       },
       {
         "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel - New York Times",
@@ -114,6 +114,13 @@
     ],
     "tech": [
       {
+        "title": "4 states sue AI companies to require safety measures before release of \u2018high-risk\u2019 models - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AP",
+        "n_sources": 5,
+        "lead_ts": 1797437889
+      },
+      {
         "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks - BBC News",
         "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "BBC",
@@ -140,13 +147,6 @@
         "source": "MedPage Today",
         "n_sources": 3,
         "lead_ts": 1797463942
-      },
-      {
-        "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal - NPR",
-        "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 3,
-        "lead_ts": 1797463157
       }
     ],
     "business": [
@@ -172,18 +172,18 @@
         "lead_ts": 1797469635
       },
       {
+        "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYXZpYjktRXpuWndFUkFXaFdHSmlyUzFCSWNrTnpjNHpuaEx3MF8xV1FicU1ScFdkY09CbU9PZjdXc1dyVjI3MndvR1VSMVJyWWxSU3Zwa0tURU5iUG5mbktjOG94ZE1OLUNDeTdOd20zaWllY0djMEZNbGl4RzZnLTNseGtoZ0NjaWoyZG1XcnQ0UENSemx5ekdqeXdYYmY5MjZiWG0yTkdKTE9nWEdXXzZzbXQzQXl1NW1nMkRaelBoNTlQRFFz?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 4,
+        "lead_ts": 1797474912
+      },
+      {
         "title": "Stocks rally ahead on cues from Wall Street, central banks loom - WTVB",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2g3dlBMVVk3eTl5WDhWYVZIeEM2Q1R6aFpYaTQwWl9UQkxjdUtGZXRQWDZBclNEOENCWkk0UFN1LXJmM1lkaEs5MVZBSFVsTWVrWDQ2U3F0U01ldkl5MzcxeFowVEI0WlZZNDJRQzllZnpPVkJDY1drT0ZuMF9EV0hrZVJUSklIR3RWeFFXUDlMTWExdUlsYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "WTVB",
         "n_sources": 4,
         "lead_ts": 1797471884
-      },
-      {
-        "title": "Stocks rally ahead on cues from Wall Street, central banks loom - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaXNSYURvTllVdEREeDlSOXpEQm5tZFhoa0pLY2R2OXR3cjNmbV9ZN2c1b0swcGZZRnVIcWlHaGgtS2kyenVEUGNSR2ZYTlQ4bkNLbHBGalFoUnBMSzFtSkVrZ0hWSEw3T3Nidkw3cUdTdkJHQ1hOYkpFOXNNTE5YSm1GMzBGSXByVGZNUU12cXNGTlpXQ3hiNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Finance",
-        "n_sources": 4,
-        "lead_ts": 1797471360
       }
     ],
     "sports": [
@@ -232,6 +232,13 @@
         "lead_ts": 1797460941
       },
       {
+        "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing - WQOW",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOWx4bFFPVkVTd2x1aE56Q2JJMDRWXzZqN0MwNlluSmZOU2FqX1FHYVd1dWttS25pR0FzQmRWUVAyNjFLYWQ5eXQycE9KMDJqTElpNzhWS2xCY2d0WFVJTmFSMHI2cXdQNTBBN0NoNUFZSTRxYllHdmRlWWhjYVR6VDZ1bVZhdjR0YjA2cHMtY2ZYb19qZF9yUGZRajJwNWNkSi1fckVjdVpBSG1JSjZidTRURVI5bzVfeTJVUWNLeEtVNFp6aHdYQVd3UmxVTk1hRmNaQTBLWWc0TUh3am96R01TV3IyVUVTMnBYQS1lVDJaWmtrc2FLNmZR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WQOW",
+        "n_sources": 6,
+        "lead_ts": 1797478200
+      },
+      {
         "title": "Kaia Gerber and Lewis Pullman Reportedly Split - Enstarz",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMUd0RGxmNmd6eVJkczIzWUcxTEJNRFA4c19RTXFKdTJGbnhnaHlWTGxEQWo4TFcxbjZrTDVDY1Q2T1RDUnUzMVNHUGxSMGxpbG5HOHYtZTZPTUd4Mnk4VFhIcEN6dzdCMllHN0I0NzAtZmhfR1pOcFhiNzJDS2xEejhJX3N3Tk9SLWkxRUhNaFNna1doVUJqNDN5TzZxeC02ZG5pM1Yxdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Enstarz",
@@ -251,13 +258,6 @@
         "source": "The News International",
         "n_sources": 4,
         "lead_ts": 1797459600
-      },
-      {
-        "title": "HBO\u2019s Harry Potter Season 1 First Reactions Are In - ScreenRant",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5keDdEZlQ5c2hqcE9TYTJTMHA1cUZjbW1DWDNkWXUzV1ktYU4yc2VHZFlkRTNYemZmS2tVOWN0TWp5STY0bmNPYjc5R2tfbUtGWk5VbWJMa1R3cEVObDhQbGhJdl9KOUw5R1hFWXUyOWwxdEU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ScreenRant",
-        "n_sources": 3,
-        "lead_ts": 1797460720
       }
     ]
   },
