@@ -420,8 +420,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=vogue+news+fashion+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797469294
   },
   "https://news.google.com/rss/search?q=wired+news+tech+OR+ai+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -528,8 +528,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=yahoo+sports+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797469294
   },
   "https://news.google.com/rss/search?q=collider+news+entertainment+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -764,8 +764,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=when:1d+site:usatoday.com&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797469294
   },
   "https://news.google.com/rss/search?q=scientific+american+tech+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1966,5 +1966,9 @@
   "https://www.cnbc.com/id/19854910/device/rss/rss.html": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
+    "fails": 1,
+    "last_fail": 1797469302
   }
 }
