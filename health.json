@@ -1,32 +1,36 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-18T03:53:26Z",
- "build_seconds": 15.3,
+ "built_utc": "2026-12-18T04:08:27Z",
+ "build_seconds": 16.4,
  "feeds": {
   "total": 459,
-  "ok": 457,
+  "ok": 454,
   "empty": 1,
-  "failed": 0,
+  "failed": 3,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Anadolu Agency",
+   "Guardian Business",
+   "Space.com"
+  ]
  },
  "sections": {
   "us": {
-   "items": 94,
-   "clusters": 79,
-   "multi_outlet": 7
+   "items": 96,
+   "clusters": 80,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 100,
-   "clusters": 84,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 83,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 96,
-   "clusters": 84,
-   "multi_outlet": 5
+   "items": 95,
+   "clusters": 85,
+   "multi_outlet": 4
   },
   "tech": {
    "items": 91,
@@ -34,19 +38,19 @@
    "multi_outlet": 3
   },
   "business": {
-   "items": 100,
-   "clusters": 83,
-   "multi_outlet": 8
+   "items": 98,
+   "clusters": 78,
+   "multi_outlet": 9
   },
   "sports": {
    "items": 99,
-   "clusters": 90,
+   "clusters": 91,
    "multi_outlet": 6
   },
   "culture": {
    "items": 100,
-   "clusters": 92,
-   "multi_outlet": 4
+   "clusters": 91,
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
@@ -61,20 +65,20 @@
   "count": 20,
   "by_section": {
    "US": 7,
-   "Business": 5,
-   "World": 5,
-   "Middle East": 3
+   "Business": 2,
+   "World": 4,
+   "Middle East": 7
   }
  },
  "stories_folded": 31,
- "links_direct_pct": 26.3,
+ "links_direct_pct": 26.5,
  "promo_filtered": {
-  "no headline": 28,
-  "not an article": 52,
-  "shopping": 8,
+  "no headline": 24,
+  "not an article": 46,
   "betting picks": 7,
+  "how to watch": 6,
+  "shopping": 8,
   "fantasy advice": 3,
-  "how to watch": 5,
-  "promo code": 5
+  "promo code": 4
  }
 }
