@@ -1,42 +1,42 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-17T23:45:58Z",
- "build_seconds": 15.4,
+ "built_utc": "2026-12-18T00:00:59Z",
+ "build_seconds": 16.4,
  "feeds": {
   "total": 459,
   "ok": 456,
-  "empty": 2,
+  "empty": 1,
   "failed": 1,
-  "skipped": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "Times of Israel"
+   "Reuters Health"
   ]
  },
  "sections": {
   "us": {
-   "items": 95,
-   "clusters": 84,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 89,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 102,
-   "clusters": 85,
-   "multi_outlet": 10
+   "items": 101,
+   "clusters": 83,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 95,
-   "clusters": 79,
-   "multi_outlet": 9
+   "items": 98,
+   "clusters": 82,
+   "multi_outlet": 10
   },
   "tech": {
-   "items": 87,
-   "clusters": 84,
-   "multi_outlet": 3
+   "items": 88,
+   "clusters": 86,
+   "multi_outlet": 2
   },
   "business": {
-   "items": 100,
+   "items": 101,
    "clusters": 83,
    "multi_outlet": 6
   },
@@ -46,9 +46,9 @@
    "multi_outlet": 8
   },
   "culture": {
-   "items": 100,
+   "items": 98,
    "clusters": 91,
-   "multi_outlet": 7
+   "multi_outlet": 6
   }
  },
  "video_tiles": {
@@ -59,22 +59,22 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 4,
-   "US": 7,
-   "World": 4,
+   "Business": 5,
+   "US": 5,
+   "World": 5,
    "Middle East": 5
   }
  },
- "stories_folded": 32,
- "links_direct_pct": 28.4,
+ "stories_folded": 23,
+ "links_direct_pct": 28.9,
  "promo_filtered": {
-  "not an article": 52,
-  "no headline": 25,
-  "shopping": 5,
   "promo publisher": 1,
+  "how to watch": 3,
+  "no headline": 24,
+  "not an article": 49,
+  "shopping": 5,
+  "promo code": 2,
   "betting picks": 8,
-  "how to watch": 2,
-  "promo code": 1,
   "fantasy advice": 1
  }
 }
