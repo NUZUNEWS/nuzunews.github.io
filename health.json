@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-19T10:29:46Z",
- "build_seconds": 22.6,
+ "built_utc": "2026-12-19T10:44:47Z",
+ "build_seconds": 24.1,
  "feeds": {
   "total": 458,
   "ok": 453,
@@ -19,33 +19,33 @@
    "multi_outlet": 5
   },
   "mideast": {
-   "items": 102,
-   "clusters": 84,
-   "multi_outlet": 14
+   "items": 103,
+   "clusters": 82,
+   "multi_outlet": 15
   },
   "world": {
-   "items": 98,
-   "clusters": 86,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 83,
+   "multi_outlet": 11
   },
   "tech": {
-   "items": 92,
-   "clusters": 86,
-   "multi_outlet": 5
+   "items": 94,
+   "clusters": 89,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 100,
+   "items": 98,
    "clusters": 89,
    "multi_outlet": 9
   },
   "sports": {
-   "items": 99,
+   "items": 100,
    "clusters": 92,
-   "multi_outlet": 5
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 97,
-   "clusters": 92,
+   "items": 98,
+   "clusters": 91,
    "multi_outlet": 5
   }
  },
@@ -60,21 +60,21 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 2,
-   "World": 11,
-   "Middle East": 5,
-   "Business": 2
+   "US": 1,
+   "Middle East": 8,
+   "World": 8,
+   "Business": 3
   }
  },
  "stories_folded": 21,
- "links_direct_pct": 25.9,
+ "links_direct_pct": 26.6,
  "promo_filtered": {
-  "promo publisher": 7,
-  "no headline": 31,
-  "not an article": 67,
-  "betting picks": 13,
-  "shopping": 12,
-  "how to watch": 6,
+  "no headline": 29,
+  "promo publisher": 3,
+  "betting picks": 12,
+  "shopping": 11,
+  "how to watch": 5,
+  "not an article": 35,
   "fantasy advice": 1
  }
 }
