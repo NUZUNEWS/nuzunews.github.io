@@ -34,7 +34,7 @@
         "title": "Melania Trump fires back at Massie over Epstein files insinuation - The Hill",
         "link": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "The Hill",
-        "n_sources": 3,
+        "n_sources": 4,
         "lead_ts": 1797726853
       }
     ],
@@ -45,6 +45,13 @@
         "source": "NYT",
         "n_sources": 6,
         "lead_ts": 1797723450
+      },
+      {
+        "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 5,
+        "lead_ts": 1797728613
       },
       {
         "title": "Twenty-nine police wounded as protests against new Israeli govt turns violent - Arab News",
@@ -66,13 +73,6 @@
         "source": "Asharq",
         "n_sources": 4,
         "lead_ts": 1797719846
-      },
-      {
-        "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel - New York Times",
-        "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 3,
-        "lead_ts": 1797728375
       }
     ],
     "world": [
@@ -105,17 +105,31 @@
         "lead_ts": 1797722467
       },
       {
-        "title": "China Pulls \u2018Dune\u2019 After Costume Designer Credits Dalai Lama - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
+        "title": "China pulls \u2018Dune\u2019 screenings in reported Dalai Lama furor - The Japan Times",
+        "link": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Japan Times",
         "n_sources": 3,
-        "lead_ts": 1797715589
+        "lead_ts": 1797721560
       }
     ],
     "tech": [
       {
+        "title": "Paint issue causes Miami to paint extra green line around sideline in CFP vs. Texas Tech - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/articles/paint-issue-causes-miami-paint-011638356.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 3,
+        "lead_ts": 1797729398
+      },
+      {
         "title": "AI bot phone calls are turning the tables on call centres - BBC",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xdzlWbWl5dHgwZnZaRVBybkEtQU5wdlhCbjEwTTl1OElURnJSQ0I4UXllVHZUU2VlZ1ExOGozX0RkbTVNVVk5S0lMU3ZXU1lXZFZTVGJIYlVKaFhxTWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1797727233
+      },
+      {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened - BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "BBC",
         "n_sources": 2,
         "lead_ts": 1797727233
@@ -133,20 +147,6 @@
         "source": "CASRAI",
         "n_sources": 2,
         "lead_ts": 1797721203
-      },
-      {
-        "title": "Google DeepMind researcher quits over the accelerated pace of AI upgrades: 'if we do not slow down, I am not confident we will notice before it's too late' - TechRadar",
-        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbV8tblhkbWRSdVc4ellIOGJRTHFVTUYzdXFLNlFFS05WUU1MNmp2dGFNQXJhVHI5bUZsbk1hZlJIckhKZE9XNjcxUFhRTkhPSVdXak1NNWZHVDlVWFBaYjJLOTY2ZjZLZHl4LWdjOHBydk5VRjVqZldwYnlsZmNMMzVPYm0xMmdkMUVPMFktMDJPb2dPUVU5eTdOMFNEd3Y4WW5kY1FWd3R2ZkVCeEZmMEMzdHZyc1RKMUNfWFUwLWYwOFk1WWVKZGtyVzJ1UExqb0N4bjhIVHZIcnN1cy1NSlVaUkV4emJoanZVWFpKcU1uVTJjQVF3RXRzMXE2b1Qzd2FsMmgzWjZVVDY0a19CM3EzbTRpa0l1VlhkM2xVZFdyQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TechRadar",
-        "n_sources": 2,
-        "lead_ts": 1797712200
-      },
-      {
-        "title": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl' - Mashable",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zV0QwNjliblpITENzNlBwSkhsQTBGUnpkTk9WY3dSZ3ZySHpnZE9SdUpHLU5VV0JFQkNCckttRkQ1UzhQM1R0TXFMbWxYX1JEejNOVFh1YjRjRzdnSTZKQU9MTWtEME16Y3JqMk51ZHNWQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Mashable",
-        "n_sources": 2,
-        "lead_ts": 1797706934
       }
     ],
     "business": [
@@ -188,6 +188,13 @@
     ],
     "sports": [
       {
+        "title": "Boise State's loss to Texas pushes Group of Six to 0-5 in CFP: Will it get any easier in 24-team era? - CBS Sports",
+        "link": "https://www.cbssports.com/college-football/news/boise-states-texas-group-six-cfp-24-team-era/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 5,
+        "lead_ts": 1797729730
+      },
+      {
         "title": "No. 5 Texas 44, Boise State 18: Longhorns take care of business to advance in the College Football Playoff - Yahoo Sports",
         "link": "https://sports.yahoo.com/college-football/articles/no-5-texas-vs-boise-190813589.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Yahoo Sports",
@@ -214,13 +221,6 @@
         "source": "Yahoo Sports",
         "n_sources": 3,
         "lead_ts": 1797726877
-      },
-      {
-        "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League - Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Sky Sports",
-        "n_sources": 3,
-        "lead_ts": 1797725275
       }
     ],
     "culture": [
