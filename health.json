@@ -1,22 +1,29 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-20T16:46:55Z",
- "build_seconds": 27.6,
+ "built_utc": "2026-12-20T17:01:53Z",
+ "build_seconds": 25.5,
  "feeds": {
   "total": 460,
-  "ok": 445,
-  "empty": 14,
-  "failed": 0,
+  "ok": 438,
+  "empty": 15,
+  "failed": 6,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Ars Technica",
+   "Axios Markets",
+   "Billboard",
+   "Broad Sports",
+   "NFL.com",
+   "Reuters Technology"
+  ]
  },
  "sections": {
   "us": {
-   "items": 104,
+   "items": 98,
    "clusters": 82,
-   "multi_outlet": 15
+   "multi_outlet": 10
   },
   "mideast": {
    "items": 102,
@@ -24,29 +31,29 @@
    "multi_outlet": 10
   },
   "world": {
-   "items": 94,
-   "clusters": 90,
+   "items": 91,
+   "clusters": 87,
    "multi_outlet": 3
   },
   "tech": {
-   "items": 93,
-   "clusters": 81,
-   "multi_outlet": 8
-  },
-  "business": {
-   "items": 103,
-   "clusters": 96,
+   "items": 91,
+   "clusters": 84,
    "multi_outlet": 5
   },
+  "business": {
+   "items": 97,
+   "clusters": 90,
+   "multi_outlet": 6
+  },
   "sports": {
-   "items": 95,
-   "clusters": 85,
-   "multi_outlet": 8
+   "items": 101,
+   "clusters": 87,
+   "multi_outlet": 9
   },
   "culture": {
-   "items": 95,
-   "clusters": 82,
-   "multi_outlet": 7
+   "items": 100,
+   "clusters": 85,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -60,24 +67,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 6,
-   "US": 9,
-   "Business": 4,
-   "World": 1
+   "Middle East": 8,
+   "US": 6,
+   "World": 3,
+   "Business": 3
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 24.8,
+ "stories_folded": 35,
+ "links_direct_pct": 26.2,
  "promo_filtered": {
-  "shopping": 7,
-  "no headline": 33,
-  "promo publisher": 3,
-  "betting picks": 14,
+  "shopping": 6,
+  "not an article": 12,
+  "no headline": 30,
   "sponsored": 2,
-  "not an article": 13,
+  "promo publisher": 2,
+  "betting picks": 16,
+  "how to watch": 20,
   "fantasy advice": 3,
-  "how to watch": 21,
-  "puzzle answers": 1,
-  "promo code": 1
+  "promo code": 2,
+  "sportsbook promo": 1,
+  "puzzle answers": 1
  }
 }
