@@ -1,51 +1,55 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-20T15:46:53Z",
- "build_seconds": 25.8,
+ "built_utc": "2026-12-20T16:01:56Z",
+ "build_seconds": 27.8,
  "feeds": {
   "total": 460,
-  "ok": 446,
-  "empty": 13,
-  "failed": 0,
+  "ok": 441,
+  "empty": 15,
+  "failed": 3,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Broad World",
+   "Middle East Institute",
+   "The Texas Tribune"
+  ]
  },
  "sections": {
   "us": {
    "items": 104,
-   "clusters": 78,
-   "multi_outlet": 15
+   "clusters": 84,
+   "multi_outlet": 13
   },
   "mideast": {
-   "items": 102,
-   "clusters": 84,
-   "multi_outlet": 9
+   "items": 101,
+   "clusters": 81,
+   "multi_outlet": 8
   },
   "world": {
-   "items": 94,
-   "clusters": 88,
-   "multi_outlet": 4
+   "items": 90,
+   "clusters": 84,
+   "multi_outlet": 3
   },
   "tech": {
-   "items": 92,
-   "clusters": 82,
-   "multi_outlet": 5
+   "items": 95,
+   "clusters": 85,
+   "multi_outlet": 6
   },
   "business": {
    "items": 97,
-   "clusters": 93,
-   "multi_outlet": 3
+   "clusters": 91,
+   "multi_outlet": 5
   },
   "sports": {
-   "items": 93,
-   "clusters": 87,
-   "multi_outlet": 4
+   "items": 94,
+   "clusters": 85,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 94,
-   "clusters": 80,
+   "items": 97,
+   "clusters": 82,
    "multi_outlet": 8
   }
  },
@@ -60,24 +64,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 7,
-   "US": 8,
-   "World": 4,
-   "Business": 1
+   "Middle East": 8,
+   "US": 7,
+   "World": 2,
+   "Business": 3
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 26.3,
+ "stories_folded": 31,
+ "links_direct_pct": 25.7,
  "promo_filtered": {
-  "no headline": 40,
-  "not an article": 18,
+  "promo publisher": 3,
   "shopping": 9,
-  "betting picks": 20,
-  "promo publisher": 4,
-  "puzzle answers": 2,
-  "how to watch": 25,
-  "sponsored": 1,
-  "fantasy advice": 4,
-  "promo code": 7
+  "not an article": 22,
+  "no headline": 37,
+  "betting picks": 22,
+  "fantasy advice": 5,
+  "how to watch": 23,
+  "promo code": 8,
+  "puzzle answers": 2
  }
 }
