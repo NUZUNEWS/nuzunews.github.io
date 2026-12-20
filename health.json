@@ -1,52 +1,55 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-20T14:16:52Z",
- "build_seconds": 24.7,
+ "built_utc": "2026-12-20T14:31:55Z",
+ "build_seconds": 27.4,
  "feeds": {
   "total": 460,
-  "ok": 446,
+  "ok": 444,
   "empty": 13,
-  "failed": 0,
+  "failed": 2,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Foreign Affairs",
+   "RAND Corporation"
+  ]
  },
  "sections": {
   "us": {
-   "items": 110,
-   "clusters": 81,
-   "multi_outlet": 14
+   "items": 109,
+   "clusters": 82,
+   "multi_outlet": 15
   },
   "mideast": {
    "items": 99,
-   "clusters": 84,
-   "multi_outlet": 10
+   "clusters": 85,
+   "multi_outlet": 9
   },
   "world": {
    "items": 89,
-   "clusters": 85,
+   "clusters": 84,
    "multi_outlet": 4
   },
   "tech": {
-   "items": 95,
-   "clusters": 87,
+   "items": 90,
+   "clusters": 84,
    "multi_outlet": 4
   },
   "business": {
    "items": 98,
-   "clusters": 94,
-   "multi_outlet": 3
+   "clusters": 93,
+   "multi_outlet": 4
   },
   "sports": {
-   "items": 92,
-   "clusters": 82,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 89,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 89,
-   "clusters": 80,
-   "multi_outlet": 6
+   "items": 95,
+   "clusters": 82,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -60,22 +63,22 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 10,
    "Middle East": 5,
-   "World": 3,
-   "Business": 2
+   "US": 12,
+   "World": 2,
+   "Business": 1
   }
  },
- "stories_folded": 38,
- "links_direct_pct": 25.0,
+ "stories_folded": 32,
+ "links_direct_pct": 25.7,
  "promo_filtered": {
-  "shopping": 9,
-  "not an article": 22,
-  "no headline": 46,
-  "promo publisher": 3,
-  "how to watch": 30,
+  "promo publisher": 2,
+  "shopping": 10,
+  "no headline": 43,
+  "not an article": 19,
   "puzzle answers": 3,
-  "betting picks": 10,
-  "promo code": 2
+  "how to watch": 30,
+  "betting picks": 8,
+  "fantasy advice": 1
  }
 }
