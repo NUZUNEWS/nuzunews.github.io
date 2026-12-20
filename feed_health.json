@@ -1974,5 +1974,9 @@
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%222027%22%20OR%20%22jimmy%20kimmel%22%20OR%20%22on%20broadway%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://www.scmp.com/rss/91/feed": {
+    "fails": 1,
+    "last_fail": 1797743534
   }
 }
