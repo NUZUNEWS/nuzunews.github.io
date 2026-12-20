@@ -1,6 +1,239 @@
 {
-  "today_date": "2026-12-19",
+  "today_date": "2026-12-20",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes\u2019 supporters - CNN",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNN",
+        "n_sources": 6,
+        "lead_ts": 1797722498
+      },
+      {
+        "title": "JD Vance Is Jeered During Speech at Conservative Conference - New York Times",
+        "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 3,
+        "lead_ts": 1797725319
+      },
+      {
+        "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive - CBS News",
+        "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 2,
+        "lead_ts": 1797724586
+      },
+      {
+        "title": "Ecuador searches for the missing after heavy rains turbocharged by El Ni\u00f1o unleash deadly flooding - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFlKYWFQUXNpbTZsSzdKQ2RBVFVQNGpObm1mZVJ3LUxPa2tDdDZxdTh5SW9wZzh3RmV5aERCVE0zX2JieWkyelM5LUoyaEtITWxpTjJiRkNjcU8wRkZGa3ZqSXhIdzktTWw2clU2VWZqSGo0QVJ1eUNsbTdSdTFzeS03OUtzTXJTLU9iMXRlYkRqZWVPcWVHVTJVQ1JGeFRDNktEZkEyRnFGQTZuU0R2U2JTNlBnNkoyYnQ1Q3NtdF8xcVVpUDRmRzdZYTFZRmZGbm1LUnhUell1TldU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1797721907
+      },
+      {
+        "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth - ABC News",
+        "link": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 2,
+        "lead_ts": 1797721491
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Video: Thousands of Netanyahu Supporters Protested Israel\u2019s New Government in Tel Aviv - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHlveXhRNEtVcHhwR0k5dzZoSXJjNUFvcUtBTmJKRThHa3ZsckdlS1VucWlkRVRZZkQ5cU4xd3lWdnFlZDVyTWFoMTN6YXB5ZXh3Zm0yQ2lzcVdKQnFmQ2U5Q1hhRGRSdzZRWXNzcm1tUWozMjBjcWtVZ2F2OTdmMWo3UlRrUjlGOGtTRXU4OUxoOXV0NXVZN1lDWkdvS1pFbE9B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 6,
+        "lead_ts": 1797723450
+      },
+      {
+        "title": "Israel's Army Reinforces Troops in West Bank - ASHARQ AL-AWSAT English",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXBmMmctTzNBNFZQUDE5czBOWG0yVFZjWGVOc1ZBYjk4YkhoZVZzNUNiVzNiWllZYl9OWkF5VGNoLVNINmJuQ2NWSzNkVElBS0ZKRWJLRjJNWGNBNTgzSlFhcm10TFJ0OUdUUmowdXpjVmtodmVZQmFCSFBoY0kzcE9xOENqVkJGMjBiRXhsNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Asharq",
+        "n_sources": 4,
+        "lead_ts": 1797719846
+      },
+      {
+        "title": "Speaking via live video, Netanyahu tells supporters to fight Eisenkot government 'everywhere' but 'desist from violence' - The Times of Israel",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVjR0cmlTZUNFak9rVURlX1d6a0t1dG1MVWVQMDdLb25VaHEzWXJiSTk0cTZHbGZvTXlPRjJkdFE5RllwQmlORG9hWDB0NS0wTHBNQ3E3ZGlJN3hsbDJJandEVi1lOEdNTV94czY1dXQ3d1AzZmNhMWpJVGFLWDNINllnQjhmYlB3ekR1NkFGV0h1NG5LUTMza2FFRmk5WGRBUnBxQjY2YVRxcVlZd2R6UFd0aEJTOTRrbVhqc0hTVFByRXo3cHRyeDBRUzZ5Y3FJbWJRbjNOWjRPY1EtU041NFQxTE90ZkVMRkthQzhaTjVrVlV3ajNvcDRHVDktalFq?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Times",
+        "n_sources": 3,
+        "lead_ts": 1797714515
+      },
+      {
+        "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY3Z0YVdaaEt5MV9FRzVKRVBGamlCVHB3eXVPUG55OFNzRDNNZldZVWxnYmJlWndMRlFLbWNJMnFzUkFLRDBjWFhZSE1CbDZHSll2Z1JxVGE5U1hOVW5xc3dDdXMyeWhXQkxLVjRzQjlnbmd6SXloMFkyOXhiMnIzZzQyak5fQmZJb1k1ZVd3Mm82Ulowengzc1VOYmR6VUxxdW1IbDNBRlpzNXIyQV81aDFVMkwxS0tSTFlVZ05nbkpHYTEyajRibmtHWUJKRTMtNC02SndLODZpWGE4Wm1z?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1797724914
+      },
+      {
+        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 2,
+        "lead_ts": 1797719288
+      }
+    ],
+    "world": [
+      {
+        "title": "French police arrest hundreds as cost-of-living protests sweep country - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 5,
+        "lead_ts": 1797720347
+      },
+      {
+        "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmxVLXo5enc1SG9oUUtkRDNfTjZaNzlXNVdxd1U0dmdwM3lBNlZ6VVJJSnRnSkFYaXY2bS1tcko3TnVCenRDVnFzY1R2QnV0cXlid2tuREpZTURDb29QS1NRRHBERjVsNnlxTEhnaDRENHVSZUhHX1pfWTRqYjZpci1veGZCelN3R2RJVUFvSGxwZ1RlREtfcVExUWFHYmVueUxDQmc2NXA1MEJodU9RbWNveDl1Z0laTGFDZG1vUFdwb0s3M0QxWjM5dFBGRkdp?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1797722467
+      },
+      {
+        "title": "Police and courts crack down on France\u2019s pre-Christmas protests - The Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 2,
+        "lead_ts": 1797717286
+      },
+      {
+        "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says - The Straits Times",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1ZUdFZmb09GdWREN2VYZ1VGQXZ4NkJtaTRXMnVUSm5FYlZObTNlS1M4WnI5bVNwdU9ZVkk4SW5iSTZHU2tUM0ZjODVEM1dYVEl3OVVlZkFMQjlieGhvSUt6V05aQ1k1cmlvd2ZRYkxEWXk5dDEzcXg3SHNCa09TeDBQQWdLUUtVYlNUVGpqQ0NGVGl1UlF4ZWJqX2hScHNETzQxVkdlR0VmcWM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Straits Times",
+        "n_sources": 2,
+        "lead_ts": 1797716040
+      }
+    ],
+    "tech": [
+      {
+        "title": "Ex-OpenAI, Anthropic staff allege safety bent - CASRAI",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1NsWU9lMUJoWUdjM20tTWxubXB5Q3FfYWs4c21iNFlLWHJqSzJpWVRyLTFpTzl0Q0c3bXJuWXhXZ1BNaUh3ZERzOEtpTzlDMFhFeFZxVkdTX1hUNG5ma29ySTh2cVFYRHB3UExEeGlQcXBpUVhDbUVTbHU3cl82ZWRlTU1YVTByeFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CASRAI",
+        "n_sources": 2,
+        "lead_ts": 1797721203
+      },
+      {
+        "title": "Google DeepMind researcher quits over the accelerated pace of AI upgrades: 'if we do not slow down, I am not confident we will notice before it's too late' - TechRadar",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbV8tblhkbWRSdVc4ellIOGJRTHFVTUYzdXFLNlFFS05WUU1MNmp2dGFNQXJhVHI5bUZsbk1hZlJIckhKZE9XNjcxUFhRTkhPSVdXak1NNWZHVDlVWFBaYjJLOTY2ZjZLZHl4LWdjOHBydk5VRjVqZldwYnlsZmNMMzVPYm0xMmdkMUVPMFktMDJPb2dPUVU5eTdOMFNEd3Y4WW5kY1FWd3R2ZkVCeEZmMEMzdHZyc1RKMUNfWFUwLWYwOFk1WWVKZGtyVzJ1UExqb0N4bjhIVHZIcnN1cy1NSlVaUkV4emJoanZVWFpKcU1uVTJjQVF3RXRzMXE2b1Qzd2FsMmgzWjZVVDY0a19CM3EzbTRpa0l1VlhkM2xVZFdyQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TechRadar",
+        "n_sources": 2,
+        "lead_ts": 1797712200
+      },
+      {
+        "title": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl' - Mashable",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zV0QwNjliblpITENzNlBwSkhsQTBGUnpkTk9WY3dSZ3ZySHpnZE9SdUpHLU5VV0JFQkNCckttRkQ1UzhQM1R0TXFMbWxYX1JEejNOVFh1YjRjRzdnSTZKQU9MTWtEME16Y3JqMk51ZHNWQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Mashable",
+        "n_sources": 2,
+        "lead_ts": 1797706934
+      }
+    ],
+    "business": [
+      {
+        "title": "Better AI Stock for 2027: Nvidia vs. Anthropic - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Nasdaq",
+        "n_sources": 2,
+        "lead_ts": 1797721500
+      },
+      {
+        "title": "Hochul vetoes New York's statewide surveillance pricing ban - MLQ.ai",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2E5d3lvNlY1cWN1N0xqQ0NsaE9uM1FVUmQyaXZFblZCeVQ2SGJfRHA5N0dpaDY3UnF1QWY5SDdKQ0ZDMmVNRngtR1pSeHBlaGd2T2Z0SGw5NjE4cHpaNjRqanFyTS0tNXlqeTROazMwU0hjdlY0MmFTbk4zRUZ2dGRMVVNaZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "MLQ.ai",
+        "n_sources": 2,
+        "lead_ts": 1797720526
+      },
+      {
+        "title": "Booker presses Nvidia board with 17 questions on Jensen Huang's return - qz.com",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nbmRvQTRDTHJEUE9UOUdBQlo4YXJxUFFtclZ3bFV1NEhqWnJHcWFaWXBRRmFIbXI2TkFBUUJJeDl4MzY0N1NPY0xpVHNodTFkWFJSTHI3MWZQQTBKcTNhLXZKcGxQUVpvRGJ5RldDYmJxdUh4RHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "qz.com",
+        "n_sources": 2,
+        "lead_ts": 1797716442
+      },
+      {
+        "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+        "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 2,
+        "lead_ts": 1797704398
+      },
+      {
+        "title": "Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026 - Cryptonews.net",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZRkRIUy1DbGc5cnF3Q1M1TWdxcWlOQlVkczZfYVc3dkphbUQ3SExqRndTZzg0S0ZONy1XSFVTX25kR2V3STQ5R0lkUF83ZWkzOThUbjlQWXA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Cryptonews.net",
+        "n_sources": 2,
+        "lead_ts": 1797704294
+      }
+    ],
+    "sports": [
+      {
+        "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 3,
+        "lead_ts": 1797725275
+      },
+      {
+        "title": "NFL GMs split on Arch Manning's draft status ahead of College Football Playoff debut - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/articles/nfl-gms-split-arch-mannings-000250883.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 3,
+        "lead_ts": 1797724970
+      },
+      {
+        "title": "\u2018Last in Revenue,\u2019 First in League: Vancouver Wins First MLS Cup - Front Office Sports",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVktEUHN3RFNoQjZycFdGMVA5VU02R3FFUEQ5M21hOXNVRmdNeldCOEJRQ3FUanR2S0k3WEdpME1xUS1qbXIyVU1nUUppeUV2Y3pnd0E4SEc0UTBOTEpsZVA0d1BCMHJ4ZzkzMTRMaTdzaDg0SlBBb3VGZGpEQmxDWUJncE0tUjdoOF8tVFB0R1pLNnc2NHVzOQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Front Office",
+        "n_sources": 3,
+        "lead_ts": 1797680909
+      },
+      {
+        "title": "Sam Darnold connects with Jaxon Smith-Njigba for 15-yard TD, trimming Seahawks' deficit vs Eagles | NFL Highlights - FOX Sports",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zUGNYNXNLdmZKWUNKNGN5MHZLXzRCTlB3R0szbzRnNzhOcmN3ek9ESG5hNzV1Vkx4T04zTFlPMHpyNS1xY0JUZS1JMjBNYWZTeUctQm9nS3NndmZnQ2VvMGl3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "FOX Sports",
+        "n_sources": 2,
+        "lead_ts": 1797725096
+      },
+      {
+        "title": "Roberto De Zerbi demands answers over Spurs penalty decision: 'We will wait for the excuse' - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSVpqbEczZGpBOC12T0NPUGdKNFZOUlM4bHJWM0JNS1Rwb2tXdmJCWWxKQ00zSU42aFc5Zmh5ZE1JeGdkMjJiV01iMzlXb3hFSjd3R2RVMWtINGp6MmlfQ0V5MzZadjkwX2FTWWdPaS1oeTlZSHl0dzFGQjBXTUY3ZmZ5N1VXRDNtNXR0VVJhSmM5SlVDZXRHRWV1Y2tIWkpZYXZpb0JFeEVKRmNIUEd5VUVlVUJQMkJDdktuZXVFOXJnU0l4YV95bXNoWE52S1ZIMkRZ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 2,
+        "lead_ts": 1797723805
+      }
+    ],
+    "culture": [
+      {
+        "title": "\u2018Avengers: Doomsday\u2019 Heads for a Box Office Record Despite Poor Reviews - The New York Times",
+        "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 3,
+        "lead_ts": 1797716315
+      },
+      {
+        "title": "Justin Timberlake wanted docuseries cuts. Director Fisher Stevens says the answer was no. - Digg",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tOVI1SUpaME5PamhWS1hRS2gzXzd3TWJYXzVMMXRkaDdUaExYLVJobGhMRkpqVDJTVmxCcE1uZEt4S29xeE5KcFhTcHlFdWZo?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Digg",
+        "n_sources": 2,
+        "lead_ts": 1797710027
+      },
+      {
+        "title": "Bono's property targeted by suspected intruder in Hollywood Hills - RSVP Live",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNako2ZDYxZ2JLWU80djQ1bDFuNTJmOFQxTHp0b3paYXR1WW1PempsNHQ3UjhXbEQ2dzFILU00dl9tRThVT0RjNXNjQnVFMmxJSnlGMTQzcXllRTRLQ2xLaF9jMDlFMjBEUTdWX3czZXVORWhZUnNwSVN0VXVsUUwxUmhjTDI3b3paOTBCWHI2RWbSAZYBQVVfeXFMTmRjbVFzZnI0OHFLdWFNVmRWbklFZWFmNUp3LVhTSnNJOURoUWFvdmcxb2JrUEwzbFlKNDU5SjQ3UXdjNzdiTlNjSHJZRlQyTEpZR1RNT2wwMG5BcnJSbHBJZ1RKTWZTV0VqRFdsQk1XbzVPeG9zY1E5aVlaMGZkQjFLUDRreG5fMHZ0azI2cWF1YW00S2l3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "RSVP Live",
+        "n_sources": 2,
+        "lead_ts": 1797707250
+      },
+      {
+        "title": "Jonah Hill Is Producing A Lil Wayne Biopic For A24 - Stereogum",
+        "link": "https://stereogum.com/2572788/jonah-hill-is-producing-a-lil-wayne-biopic-for-a24/news/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Stereogum",
+        "n_sources": 2,
+        "lead_ts": 1797700627
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "US says Somali refugees without permanent residence can be deported - France 24",
@@ -258,267 +491,6 @@
         "source": "LAT",
         "n_sources": 4,
         "lead_ts": 1797639540
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Trump administration reawakens ire over Epstein files as Lutnick faces grilling on Nvidia - CBS News",
-        "link": "https://www.cbsnews.com/video/trump-administration-reawakens-ire-over-epstein-files-as-lutnick-faces-grilling-on-nvidia/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 13,
-        "lead_ts": 1797603871
-      },
-      {
-        "title": "The New York Times. . During Thursday\u2019s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains. - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGVvaWE5U3BhS1lrX1k2X1pYVFNRay03SEpBY3B0S29jQmhoVGs3R1YwSzFTMjVvSEJpSk0tWXdfNy1pcWxORlNlOWVMb0dwMVQ2MzlZUXdvajI5WnNiUzR1LWJJUEF3Ukd2MTgzWG1HQldweW9pb0VyODdzdTg2N0dIUGlwT1VkbExreXNIU0ZyUnpBWnVyMmZfMG1kcGZCaURVV1ZuMEZQSFdIVU9qMVhmZEk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 12,
-        "lead_ts": 1797621902
-      },
-      {
-        "title": "Republicans override Trump's Epstein veto: Could more breaks follow? - The Hill",
-        "link": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6290083-gop-override-donald-trump-epstein-files-veto-whats-next-live-discussion/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hill",
-        "n_sources": 11,
-        "lead_ts": 1797599798
-      },
-      {
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 11,
-        "lead_ts": 1797587256
-      },
-      {
-        "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 live - The Guardian",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 11,
-        "lead_ts": 1797559203
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike - The Hindu",
-        "link": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 7,
-        "lead_ts": 1797581724
-      },
-      {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
-        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 6,
-        "lead_ts": 1797563430
-      },
-      {
-        "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll - Al Jazeera",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 6,
-        "lead_ts": 1797552000
-      },
-      {
-        "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 5,
-        "lead_ts": 1797625420
-      },
-      {
-        "title": "Oil set for weekly gain on Middle East tanker attacks - The Lufkin Daily News",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcWVYQTRVak55NXJuX0tQcXkzYTNlX1dFVktaTDBiMUhLd2paYkxLVWpwTDQxSkg0dzFsd19kR0JmM2RlRmhmeThHOHpNQnZoSElFbF85SVVaclRhMjlYMTJfY29tQ3Z0azQ0VXl5STJtNTRfZk0ySzdWU252alFwOVgxczM5UmJnend6cEFjYnpUcmZqeDN1TEtFa04wekNmc0stbmZjY1RuWld1aDN0RkZxVDh2ZVYtQjNnRzFvTk9YSzRRZC0tNGRxdXM5WGt0eEw2a1loUFpPYzFsTC1jU3F4ME80clR4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Lufkin Daily News",
-        "n_sources": 5,
-        "lead_ts": 1797603156
-      }
-    ],
-    "world": [
-      {
-        "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high - Euronews",
-        "link": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 7,
-        "lead_ts": 1797571945
-      },
-      {
-        "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike - CNA",
-        "link": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 7,
-        "lead_ts": 1797569148
-      },
-      {
-        "title": "EU\u2019s record fine on TikTok over its \u2018addictive design\u2019 | Explained - The Hindu",
-        "link": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 6,
-        "lead_ts": 1797582312
-      },
-      {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
-        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 6,
-        "lead_ts": 1797564390
-      },
-      {
-        "title": "The EU fines TikTok $2 billion over its 'addictive' design - NPR",
-        "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 6,
-        "lead_ts": 1797545362
-      }
-    ],
-    "tech": [
-      {
-        "title": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 7,
-        "lead_ts": 1797627789
-      },
-      {
-        "title": "EU fines TikTok $2 billion for 'addictive' design - NPR",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 6,
-        "lead_ts": 1797549870
-      },
-      {
-        "title": "NCAA files emergency appeal to keep Texas Tech QB Thomas Castellanos from playing - NBC Sports",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNlhyVXlza1VBZExnMWcxRW9qdEZHaUFQbTNJOFdTNm5MUWdfOF9FRWpJTEZlVnF5R0VHR1ptTWJhbnMzOXRPeElud2hjMFhlY0tQMXp0eDVRaDVBQXE5QldxUW5mMmdKV2s2bDc0ZnBWX3p5Ny01NDl2LUJrMFZDRGk1cElOMGVQYlBwLU5WX3VQTTBTNXVGaHJobGFxUEtWaERmdVBtYW9odS1HU3FWakZHNGt6NVpob3lBbWZkMmVCMTFyMU51N1dMQl8zSHczLVpyeG9uWjlndFU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC Sports",
-        "n_sources": 4,
-        "lead_ts": 1797626892
-      },
-      {
-        "title": "New York City delivery bill puts 5,000 Amazon worker roles at risk - Fox Business",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nd2JOMURwXzkxc2NHWHN2YW96REoyYkNPRDJvRmRiRmcxcDRqbjA5eDBPbl9XTG9rTDg2aDRhUy1pd0wyU2RuQjRFTzQ2aHVZcWZzTHJXVWRTWms?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Fox Business",
-        "n_sources": 4,
-        "lead_ts": 1797619768
-      },
-      {
-        "title": "007 will return - James Bond game sequel revealed to be in the works - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 4,
-        "lead_ts": 1797617337
-      }
-    ],
-    "business": [
-      {
-        "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal - New York Times",
-        "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 10,
-        "lead_ts": 1797561287
-      },
-      {
-        "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - News4JAX",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHRsdUdtUm9wQVh5Ul9YcEFJcV9Bc2c3MmpsSXY2dmxkeks5WGR5ZUlUWGNjaS1RckxJWExubVJWaldCZjZuaHlQalBkYmdUUEdMWXYyY2laRUVkX0NoeDdSZ0JmcF92dUhxY2MyTlltdy1EZlBfa2JReFNzVXVwejl4OVJwdFhhRjZsNE1xaF9NeUt4ZVVhZ3FFYWxiSG9FaTJtQ2xvcUVqeUVDeHlkNGNMbTZ3Q0ZkSDJ3ek1xTQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "News4JAX",
-        "n_sources": 8,
-        "lead_ts": 1797568100
-      },
-      {
-        "title": "Lutnick shifts blame for chip control gaps in combative defense - The Japan Times",
-        "link": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Japan Times",
-        "n_sources": 8,
-        "lead_ts": 1797554940
-      },
-      {
-        "title": "Trump says Lutnick \"defended himself very well\" in Senate hearing on AI chip exports - CBS News",
-        "link": "https://www.cbsnews.com/video/trump-says-lutnick-defended-himself-very-well-in-senate-hearing-on-ai-chip-exports/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 8,
-        "lead_ts": 1797554254
-      },
-      {
-        "title": "NYC passes Delivery Protection Act that would limit Amazon\u2019s third-party deliveries - The Verge",
-        "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Verge",
-        "n_sources": 8,
-        "lead_ts": 1797551564
-      }
-    ],
-    "sports": [
-      {
-        "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 6,
-        "lead_ts": 1797618299
-      },
-      {
-        "title": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed - ESPN",
-        "link": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ESPN",
-        "n_sources": 6,
-        "lead_ts": 1797573987
-      },
-      {
-        "title": "Brock Purdy and 49ers overpower Chargers in seventh straight win - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3Q5YnU2VmVMUmxPVmtiRFp2VC1qaVFEOXhFSDlJTWxScjIxUHRZM25MTXVWT25GRFpKaUR0SUNiTU9PMXU2RWpRMXFyWkhid3ZRNXYwdHA2UGZHVXRReW1wNWtidklTT2J0VjlwRlI2ckRPTlphbUZZRHJTT1JmQzFMcVIyMk5tNmNuSlZydUxUZEJvZ29sSjNOaS1aWHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 6,
-        "lead_ts": 1797573060
-      },
-      {
-        "title": "Thomas Castellanos has just one word to say after gaining College Football Playoff eligibility - Yahoo Sports",
-        "link": "https://sports.yahoo.com/college-football/articles/thomas-castellanos-just-one-word-052641453.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 6,
-        "lead_ts": 1797571601
-      },
-      {
-        "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop - BBC Sport",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC Sport",
-        "n_sources": 5,
-        "lead_ts": 1797618299
-      }
-    ],
-    "culture": [
-      {
-        "title": "Justin Timberlake reveals he was sexually abused as a toddler at daycare - NME",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlZDM0d3WGF0eGF4WlZySTlhODloVkdndEVRdFg5TjRXWlhFazlyR1hHOGU0Z3VYNWRQem9UU2VXV2xWeW5mTFNqQVRoSVRPbjR0R1UtOEVTbGhSMTB4ejlUczFKN1JkS1BpWEZWVDEtUTFMSU9BWGczUy1FNHRIdXBvUVo5ZDVELXEzWkF5aFdkZklPQzFXZmliUzNJU0UtM2VNSWJBQnhvaXdNM3ItWg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NME",
-        "n_sources": 8,
-        "lead_ts": 1797591053
-      },
-      {
-        "title": "Justin Timberlake says he was sexually abused at day care at 3 years old - Los Angeles Times",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVFwcGE5cngxaDFHWGZ6WmIwODZrZ09RNUdHeGV6QlhhaWlRX0NUdktuYVFrQjA3Ti1tSFZZZUZTb0t6MkVnQVBDUTE4NWlFR3M5eWtscHR2RVJ6WVhzYVJSS2pfZHg2RDZHcnVSZ1p5anhOZTVRd2lycUlpampGd1prbVdCTVE3ak8wOXdzVEhrSU93c0ZaQ2R4VVgtNWRWbzgxMGo2SzBqUWRBRnlmdTU0V0hxV3c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "LAT",
-        "n_sources": 7,
-        "lead_ts": 1797569640
-      },
-      {
-        "title": "Justin Timberlake Details \u2018Feeling of Heartbreak\u2019 After Suffering Childhood Sexual Trauma: \u2018I Was Abused\u2019 - Us Weekly",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjNpSnRVcWkzZXBNamVoTGJ3ZGhoakVITWNacDRhbGNfS2hkM21yT0UyeEFrNnVORG5COHo2YlRQYUpXVktWN2VveWZPaVYzdjhMaGhBYlpFVW45ZFpONDRzb013MElpRWIzTFRnMjI2M1RYeDBqNUsyY2ltY0tPU3VNX3hWWnhpTGxxYlpTWkNvNnY2ZWhqWWQtbzdVN3M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "US Weekly",
-        "n_sources": 7,
-        "lead_ts": 1797568240
-      },
-      {
-        "title": "Justin Timberlake Tells Apple TV Series He Was Sexually Abused As A Toddler - Deadline",
-        "link": "https://deadline.com/2026/12/justin-timberlake-apple-tv-sexually-abused-as-toddler-1237254199/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 6,
-        "lead_ts": 1797601010
-      },
-      {
-        "title": "Justin Timberlake tells documentary he was abused as a toddler - BBC",
-        "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 6,
-        "lead_ts": 1797598163
       }
     ]
   }
