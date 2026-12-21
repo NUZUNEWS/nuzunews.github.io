@@ -1,6 +1,239 @@
 {
-  "today_date": "2026-12-20",
+  "today_date": "2026-12-21",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Senate punts defense bill, passes college sports measure as it wraps up work - The Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 6,
+        "lead_ts": 1797809936
+      },
+      {
+        "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report - The Hill",
+        "link": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hill",
+        "n_sources": 3,
+        "lead_ts": 1797807175
+      },
+      {
+        "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1797809579
+      },
+      {
+        "title": "Trump celebrates political defeats of GOP critics: \u2018THE TRUMP GRAVEYARD\u2019 - The Hill",
+        "link": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hill",
+        "n_sources": 2,
+        "lead_ts": 1797808411
+      },
+      {
+        "title": "College sports bill clears Congress, reshaping athlete pay rules - The Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/20/college-sports-bill-clears-congress-reshaping-athlete-pay-rules/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1797807969
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Israel\u2019s Eisenkot condemns violence at anti-government protests - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 8,
+        "lead_ts": 1797809519
+      },
+      {
+        "title": "Iranian Nuclear Technology Expert Among 2 Killed in Suspected Assassination Near Tehran - The Media Line",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3JtaWdYSFlYU1BqZGFUVk1FUk9WVnF6LVJwYTdxOTZLMHZBaGh1UzBYNjhpOExtbVZBS3JlSG5WVG9QYWc3ejM4M0pUcUlubkpyaEdtT1JDc1ZldmNCQVlGcFNPdzNFQmthMXdtZ0NvMGNud2lGY3k2empoS09sanZXOFMwTFdHWndzX0tTUmlHVnNNelNyVGtiQjB1eUtlbDJtVkhLMmJyUmhGRjBQNWZsVnlPWGZtWEM5eVJzd08?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Media Line",
+        "n_sources": 3,
+        "lead_ts": 1797803274
+      },
+      {
+        "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes - The New York Times",
+        "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 2,
+        "lead_ts": 1797809964
+      },
+      {
+        "title": "Lebanon\u2019s PM reacts after shooting death at Hezbollah protest - Al Jazeera",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 2,
+        "lead_ts": 1797809568
+      },
+      {
+        "title": "Iran intensifies attacks on Middle East shipping, oil prices rise - Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGZjQ3d4U01IeDdtNS11b0hzdFRtbGktTXI2WHNkaTFNOHM2aEp0azViT1c3YUFVM2pSZi0zVnJOV0dnMzliSUVIc0thWmNOSF9JcW9YYzNXcVV1Z3JfQzZackstQTlzMkRETjdoNjZjZmNBSlA1ZWFtNjBOZVluUFZzLUZSS0tUOE5RZHJpMUV1ODA2WUFz?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Crypto Briefing",
+        "n_sources": 2,
+        "lead_ts": 1797809534
+      }
+    ],
+    "world": [
+      {
+        "title": "Pakistan and India in diplomatic spat over border killing - CNA",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmtnOW5QNkdhNVdlcGJHS0FtZFQ4X2h1TkVncHRwMXpHVlRmaHRBazB0Sm1UbnluZU04RjUzU3pvdkhjOHVKdzE5Sy1KRXplQ2pFVUZidlR3UTJISFRIY1NuS1Y3YVVTWENUNmdjTDFoOWhWU0RQWlRGM2x5OXVBSmhyY1g1b2RjY3l6RTBtQ3lOS01vOWRlTW5DRU9tZkhxUWhkXw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNA",
+        "n_sources": 2,
+        "lead_ts": 1797767220
+      },
+      {
+        "title": "Japan, China, South Korea agree to enhance climate cooperation - The Japan Times",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Japan Times",
+        "n_sources": 2,
+        "lead_ts": 1797766020
+      },
+      {
+        "title": "4 dead and dozens injured following Russian strikes on Ukrainian city - POLITICO.eu",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHdTSHRyS0VUemdRR2drdUFCMVg3SFJlcVVUcDc4bGRkNjhjNVFMdFU5NXFnVkhER2NtdjBrUW9oQmwzNWVUTzAzZC1WTGpYa0tCRUcwcE1TTG0zdm5nRmxCeUgyQjJyZWYtX3pBWXpaRk92d0tQNGtYRDZhUlpaUFhwei05OUhiVWE0cmJGdUxpN2ctdEpVQzB0VQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Politico",
+        "n_sources": 2,
+        "lead_ts": 1797762060
+      }
+    ],
+    "tech": [
+      {
+        "title": "SpaceX aborts Starship test flight due to fuel leak - CNBC",
+        "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 8,
+        "lead_ts": 1797806370
+      },
+      {
+        "title": "Chalamet SNL plea for AI guardrails; Schumer, Warren back it - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFo0b2pydmRTTjZGektxYm9mZ0pna3BWRU1aUVdoSGJVU2Q0ZEs5cWNWWnhwelFtTEtYUm42YllwNDc1NlpLeURRdUFrZnhSX3FtbmFRVDFtR3VZR1U4dng4NVdfRW9BYy10QW5CNkZ0a2Y0TldWNXVmdEhDWEduS3RUWkxYaFhzakZqR2d3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AI Weekly",
+        "n_sources": 7,
+        "lead_ts": 1797807518
+      },
+      {
+        "title": "SpaceX Scrubs Starship\u2019s Latest Launch - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Barron's",
+        "n_sources": 2,
+        "lead_ts": 1797805680
+      },
+      {
+        "title": "Google's 2026 'Year in Search' reveals top trends from historic election results to celebrity deaths - KGW",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDQ3RXF6bU12cGVvZ2wydWhiWlF6czRHbDM5cUZNbzI1eXVlTlItU2JPNlFIMEhrb2NaV01CcXJuTGs1MnF5YTgzNFo0eG5aOHQ0WEJPY3VPQzZCYW5heFR0SHdWb3FKUV9oamlXQ0NBenczR1JudHlYc2dSLTRfRHczdzVqaVNvU1hEMWpkbEpwVzVwZmw1LTRIX3IxbU1VeEMwTWxZOVJvZUE3NUJpOGJldUhqSUdUX1J2Mg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "KGW",
+        "n_sources": 2,
+        "lead_ts": 1797805440
+      },
+      {
+        "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment - The National",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The National",
+        "n_sources": 2,
+        "lead_ts": 1797767825
+      }
+    ],
+    "business": [
+      {
+        "title": "Wall Street watches for U.S. inflation figures - Ticker News",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QbWphUUhzYngydzlBUFc0VVRZcUNiVnlFMkFoWlUzMkoydEJLWWZuSl9HczgtUXdZd2tLcDJkel9OQUpwLTZhX1hyYXVXRVY3TS12WDBHT1VFYVpGUi1RQnRRUUVhaVZWYWhsYU96NU8tZVlKR1FR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Ticker News",
+        "n_sources": 3,
+        "lead_ts": 1797804113
+      },
+      {
+        "title": "Stock Futures Rise as Wall Street Extends Weekly Gains - Peradaban.id",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44NFhmakNEb0xfUURnSTMxeFNVcTVfTGozZXcwRDVOelRfTFFhMkFnWU5kZjBMV1RmWjEyc29HcXBfMHJVNjh4MFllZFp1V3JFN3l6dkdtSDE1SmVqQ3BxQVJ4bjJkV2w2N0xrUndWbw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Peradaban.id",
+        "n_sources": 2,
+        "lead_ts": 1797809700
+      },
+      {
+        "title": "OpenAI claims another million-dollar math problem - Business Insider",
+        "link": "https://www.businessinsider.com/openai-math-millennium-problem-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Business Insider",
+        "n_sources": 2,
+        "lead_ts": 1797790384
+      }
+    ],
+    "sports": [
+      {
+        "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens - CBS Sports",
+        "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 4,
+        "lead_ts": 1797810717
+      },
+      {
+        "title": "College Football Playoff bracket, schedule, scores, rankings - NCAA.com",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHE5Si1CTDY5RjNZLUt4WEVhX2oxTWhHNndwbkdNazdoZHdncUtsVFhLT0ZBb0o4Y3JOV19Yd1FmZXprT29PQ2lFUDE4b2pTMTdxb0dneHphNUNMUFF1VFhPRzRZU0dRMElfWUI5VTkyM2JXS2FlUUpUaFdLaENqTEZwZjFnYnR6aHhYUXhPTjY4cl9VQklURXFCS2diVXFwektiVnJoWHMzWHdSNmxLU9IBtgFBVV95cUxNRlpoX1psMGU3TVVQRl9PMk1FY0lLVXlhWUlodmtBYThod3FibjFlU1NwaEtQUVluX2lMV3lqbGd5Y3BwVUc5Nmt5NWN1R2NEX0drS3RQY1hldXluRzMyMXl6UVVxbEZzY2JRQXUwNGhVSHIzSDJmNlhvVlpXUkhOemdLU3Y5NkpqZHZTZWhFcllOcGotWmtRcjQ3LXJRRTFlT1RXWnBsSV9wb1Jja0liNXR6UEN6UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NCAA",
+        "n_sources": 4,
+        "lead_ts": 1797809960
+      },
+      {
+        "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows - CBS Sports",
+        "link": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 3,
+        "lead_ts": 1797808841
+      },
+      {
+        "title": "Dak Prescott scores third rushing TD to pull Cowboys within 23-20 - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nfl/articles/dak-prescott-scores-third-rushing-235323749.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1797810803
+      },
+      {
+        "title": "Coaches Coast to Coast React to the Protect College Sports Act, Which Reshapes Governance - Bleacher Report",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVlbmdmc0VOMTFxSkJOcHFZRmdYVDVkNl93VGkxTHBXRU5Kd0FBUEhjRW5LVE8tMjJFM0J1d0x1NTFRT3ZISWpNVUktaU1wbEc1ekhRUWZYRkt3Ykp1UEVYLW1mdm1GMFZWc1o5cVNxUDJpaVB1bTJJSnVoYmpBSzhkS1RwVFNOMU5nNTJNbGM3MlBuWkFaQndIQTZOWlc2VFZyVFZuM1JzamNxSnN6WEJyM0dsTDNqYjUtcVQwSno?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "B/R",
+        "n_sources": 2,
+        "lead_ts": 1797806147
+      }
+    ],
+    "culture": [
+      {
+        "title": "'Avengers: Doomsday' scores a record opening weekend at N. American box office - ABS-CBN",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU2JNVnlHSDhsQU54dnBjd1BTRmlyM3JPdVB1OXh2Rm1EQ2k2ZFotZnpwQ2hCdmZheDkwLXplNW80UzdRd2FQYWhlNldTNV9WZzg4Z2hTOGpESkl6REM1cE9rekI3OGVzR0hPUFVRdE1iVHRjbGhoZG1Ba0RXS0FRay1jWDYyLWM2bmU5a2VIcGQ3aTlVQXNYekZhVy0zSHp4dWRaS25JaVkwWmEzSEh5UHNleTc3M05zUURUOWFmeVZ5emFBYU5ZbGxxbW90NzI2N2huOVowVW5vNlNRZmFBbkxFZ0d6QQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABS-CBN",
+        "n_sources": 6,
+        "lead_ts": 1797810525
+      },
+      {
+        "title": "Tom Cruise Supports \u2018Dunesday\u2019 With Cinema Double Feature: \u201cI Am All In\u201d - Deadline",
+        "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 2,
+        "lead_ts": 1797810134
+      },
+      {
+        "title": "Taylor Swift Under Fire for Silence as Her Fans Cause \u2018Nightmare\u2019 for Writer - Heavy.com",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGlLWE1KaEI1MzdsUWc5MmdiMmlYMkFmNngwVGlFWnd1X2xaMm51RDc3UlhhU0FiWVVkN1BGdmduSWx6SjdITDdia3NyX0RLdHNfc3UteFYtTHVxUC1XeWk2c044ODFKZ1lZQ1AtQmU1RWNOS2J3U0k2NDJteUJqNWlvdHV5ZVM5a05PaXFpWjdtOG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Heavy.com",
+        "n_sources": 2,
+        "lead_ts": 1797809614
+      },
+      {
+        "title": "Colman Domingo Praises Kenan Thompson\u2019s \u2018SNL\u2019 Impression of Him - TheWrap",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckE3R3JWQ2tzSFNxRXg1VUJYWG1BM0lsYmJELXpDYjRlYTN0dXdJOGVORVpaQUN6WXg0LVdRUlhTaVVWeExUZkdzZFZ5SnpYWVlJcTcxbGVTcXg3STJtY29ZNEFyckM3ejdLYkJ2bFpVdE1xb1VnamZRSWpsbm9aYm1ydGU5a2ZPZTJCOEJMTU9nUHRFVl9lRHo2bGt6QWFBdTZVUjFxV002aHdxWmlYTjBDNUZFZTZBRWdV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TheWrap",
+        "n_sources": 2,
+        "lead_ts": 1797808632
+      },
+      {
+        "title": "Prince Harry And Meghan Markle Unveil 2026 Christmas Card - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1pta05PeHlzbUdBT3hYc2tMaFhmcjZiWWQ2Q3NuZXJ5c2x4WlZqY2lDbU5NeW5STHJyaDhJYkxpVEJ2cm1lMlBDbnVrRG9CRTBhb01VLXg4M1puazFSNnlwWDYwUmJJMVFsLUM4V2VlRXY0NHhIcUo4Zi1NYWduNUU0SFhxb01jQWd6R3VKWkRZc1phbEVNaDh2em9hd0gybUE4NXBTWEJ6YzNkbDNz?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1797807509
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Vance spars with hecklers as he addresses Turning Point USA crowd - ABC News",
@@ -258,267 +491,6 @@
         "source": "THR",
         "n_sources": 6,
         "lead_ts": 1797747535
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "US says Somali refugees without permanent residence can be deported - France 24",
-        "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "France 24",
-        "n_sources": 10,
-        "lead_ts": 1797697373
-      },
-      {
-        "title": "Trump and Marco Rubio kickstart deportations for thousands of Somali refugees: \u2018Cruel and indefensible\u2019 - The Independent",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXU1YnB0RE9sN1g4RmJHXzdvdjE5VzliY20wbUZpSHVIS052NXJwcy1FenJmMy1xUTk4N2lsNkRIaDdrSE91TE5vUndWZlgzNGUwblFjNzRTZzg5SlBUODR0b2ZWWEtQZk9qZi1TNFJHRVpXRzJ0S2J1Sk1QMVVMelZ0SS0zaU0wV1VIUjNWZmtESmRlMFpYRHVaNVIwbnBSUUJYRzNuQUxGY2pUdjQ1ZXhWWmNQMmJT?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Independent",
-        "n_sources": 8,
-        "lead_ts": 1797691980
-      },
-      {
-        "title": "Epstein Files: Congress Votes to Override Veto, Rebuking Trump - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 8,
-        "lead_ts": 1797650460
-      },
-      {
-        "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention - The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 6,
-        "lead_ts": 1797719917
-      },
-      {
-        "title": "'BYE-BYE': White House says Rubio clears path for deporting thousands of Somali refugees - WTVC",
-        "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPTEtxV2dyZzNid3ZRRTRmZ3NadGh3VFY4aTQ2SzI5UnU3MVpaNFlPUThDdzlmUzcxUXE2TVl2N2REWWx6UDZaelk1X2p6cW9qQk5rZVpZRTNWcHJkTjdIcGd2QUlyS1QwaTF4cVpZVWVfYTNHSE9QQlBDZmsyOG9DQThKcC1sTHZBOTd1MkFQWXNSM2w0N1N5SkFRdlF5V2NMb1JFVG5BNDR5QjFPX2NPZnFPV05xUFd0Z2RlR2tlYWdKRk93RHo1Q3VVOE50Z2h4TzVna1pDd0ktSTJqazZzTk8xODA5ZFJ2N0gtRlJrS2JnYmprV3dRX2t5VnFlbDBGb0VJbU1oWVpTaUpOdmhHYkdQVmJWZlJZVzViVWVPRHFYOXZYYUp6bkwtY0Jrajh6bVE2ZHh1VXUzNXRqUVI4WkROQnZLXzd5ZGw4RjFB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WTVC",
-        "n_sources": 6,
-        "lead_ts": 1797714675
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Video: Thousands of Netanyahu Supporters Protested Israel\u2019s New Government in Tel Aviv - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHlveXhRNEtVcHhwR0k5dzZoSXJjNUFvcUtBTmJKRThHa3ZsckdlS1VucWlkRVRZZkQ5cU4xd3lWdnFlZDVyTWFoMTN6YXB5ZXh3Zm0yQ2lzcVdKQnFmQ2U5Q1hhRGRSdzZRWXNzcm1tUWozMjBjcWtVZ2F2OTdmMWo3UlRrUjlGOGtTRXU4OUxoOXV0NXVZN1lDWkdvS1pFbE9B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 7,
-        "lead_ts": 1797722839
-      },
-      {
-        "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmxVLXo5enc1SG9oUUtkRDNfTjZaNzlXNVdxd1U0dmdwM3lBNlZ6VVJJSnRnSkFYaXY2bS1tcko3TnVCenRDVnFzY1R2QnV0cXlid2tuREpZTURDb29QS1NRRHBERjVsNnlxTEhnaDRENHVSZUhHX1pfWTRqYjZpci1veGZCelN3R2RJVUFvSGxwZ1RlREtfcVExUWFHYmVueUxDQmc2NXA1MEJodU9RbWNveDl1Z0laTGFDZG1vUFdwb0s3M0QxWjM5dFBGRkdp?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 7,
-        "lead_ts": 1797695466
-      },
-      {
-        "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit - Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 6,
-        "lead_ts": 1797695105
-      },
-      {
-        "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships - South China Morning Post",
-        "link": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "SCMP",
-        "n_sources": 6,
-        "lead_ts": 1797694769
-      },
-      {
-        "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers - France 24",
-        "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "France 24",
-        "n_sources": 5,
-        "lead_ts": 1797706658
-      }
-    ],
-    "world": [
-      {
-        "title": "Police fire tear gas as anti-government protests sweep France - Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 5,
-        "lead_ts": 1797717226
-      },
-      {
-        "title": "France deploys 70,000 police to staunch protests over high costs - Washington Post",
-        "link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 5,
-        "lead_ts": 1797716700
-      },
-      {
-        "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Jazeera",
-        "n_sources": 5,
-        "lead_ts": 1797711975
-      },
-      {
-        "title": "Police and courts crack down on France\u2019s pre-Christmas protests - The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 5,
-        "lead_ts": 1797707964
-      },
-      {
-        "title": "\u2018Dune: Part Three\u2019 China Release Plunged Into Deeper Doubt as Beijing Premiere Is Canceled - The Hollywood Reporter",
-        "link": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-release-deeper-doubt-beijing-premiere-canceled-1236780674/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "THR",
-        "n_sources": 5,
-        "lead_ts": 1797684489
-      }
-    ],
-    "tech": [
-      {
-        "title": "Texas Tech vs Miami in CFP live updates | Score, stats, highlights - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEVFNUdMNjJnTDVjQXprSmJDTmtmbmxqOHJaSncxRS1lbUZXRVZtWWw5dmFUQlBiQXlIWnZuZm9FVDJfSHJNX3BTU1h4ZHBpRUFiT2oxM3pjOV9TU0p0YnVDM3pleDJuMWZBNTJJdW12LWwtUXZFSkljQ0dWczN2eEN5TEsxRGdaM2hfQ1VsSF9tVG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1797681665
-      },
-      {
-        "title": "'AI Chernobyl': Why Neel Nanda Quit Google DeepMind - Open Magazine",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWZKdFRqakFGNHAza1pjYjViNGxMNk1yRnhrOG5KRFpreVFQakNpMFhOZmN4QWNUMlJPRFFCUzU2bnV3Yks2c0dGcm9jU1N2NjRfOUpubDFrcEl2aDhxeG83MHNxM01hYUpsX25MMmxzWHNQUzRZX2Qzc1NfWEFBSnFHd0phZWhvb3l6Y1RQRWk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Open Magazine",
-        "n_sources": 4,
-        "lead_ts": 1797667308
-      },
-      {
-        "title": "Indian-origin AI Scientist Neel Nanda Quits Google DeepMind, Warns of 'AI Chernobyl' - Gujarat Samachar",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQy1naTd4aktkcWM0bU1DaVhOVWllbjJGRnF5U1JCYk1zdGdNSklJWEN6TmtOYzBURlpjNHFkUXg1Q1F1Z0FXNEdHaVdYVlhtUUdmYjduRnlUdXBabW1QeWFOaENWcG5DeUIxVng3amdRdm9YdWFsa0FuNlljZm9tYnhISVZaOFFuMUdRTWN3bnBLbVo2WUdmQm1Pb09aNF82S0RITTY0MU13VG1MUlc4azNYeXlNSzlGUjYwRGgyM3RWVkVuQ0lHMXYzRHZOYWtIN201cU9PUngwQTdHUFhweXJ2WTQ0VWhB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gujarat Samachar",
-        "n_sources": 4,
-        "lead_ts": 1797661562
-      },
-      {
-        "title": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUnlXX0kxczlDN2tseFluVUhQN0tLZDVzWXFUSzN1ZnFCQlBHNTVKOTRwdERVbTg3eVBfWmRrN0M4b0xvdjZONmM2VUVpSVB4RWRheXhwSzdSN1p1akpzenhUTGZqMnlaWG9KS09nb2loczNmVTZabzhyblUtT1d5YmwzcFBkYUM0c0p1Y0p0bzhqYktrWFdRMDZvWEY0QWEzd2hoRWFnR3c4WnZoVnNOcGhNZGkwamtyb1ZXZHJXRzgydlVaNXVxVWhwTGZzQlpTR3BpZTNQYnNZTXVMdkdPMGJvYWE1TFgtMGRBWXc2MzYxZU52QUc1N2JITmRzSzd4UFNXMzBWY3R3T0cyQjM0cS1BdWJMa01aVkF0bThxVVNIY3U3OF9MQzVSc2g0TjNhZ1dDdzBZT05VSG5fS1BlUtIBxgJBVV95cUxOZnk3Rm9JZUg4ODlIX3Nmc0Z6eFROUDJtdmd0dlBIM053TzkzSzJDSmJVQWVHSHhBUTJ5bHlDOVR0eHUtUDNKUk5fNXpsNFRraWM4NEc0cW5lMlN0S1NTR3JpUy1PN2Q3Y0lUeWxIQmJ1bGhFd2dMNENFMjAwUThrdjdSb1otNmZ3N3hMMExPUVMwMG4zNDEyVzdUMG9VYjJ3bDFHdnRqYnVZUTVRRzgwb1cxemFmTTREaXZPNDFEVldLcFVXTWJJWnRjWXpYLWhvOF91VmhnVGhRZEhLVTd1T3V0bkV3U1U5aEhsUHZWbFJraGNSWHlBalpHa0trYVBCemRGMTZWb0VnQzg3M0JOZ0dubS1QcVJiOHZPQ2o3dzA1T3pqR280OFI2Y2FXUWxfXzFBa3ktR2NOR3JzTkFwZjlXV1Nsdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Times",
-        "n_sources": 4,
-        "lead_ts": 1797654660
-      },
-      {
-        "title": "Google DeepMind Safety Researcher Resigns, Warns of \u2018AI Chernobyl\u2019 - Gizmodo",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gizmodo",
-        "n_sources": 4,
-        "lead_ts": 1797652977
-      }
-    ],
-    "business": [
-      {
-        "title": "Nvidia board offers Congress new details on why Huang was rehired - CBS News",
-        "link": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 9,
-        "lead_ts": 1797644548
-      },
-      {
-        "title": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day? - Fortune",
-        "link": "https://fortune.com/2026/12/19/nvidia-jensen-huang-board-seat-reinstated-ceo-independence/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Fortune",
-        "n_sources": 8,
-        "lead_ts": 1797678000
-      },
-      {
-        "title": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day? - Fortune",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWFkeVlwcHdCdnpXbmx1VkVUYTl2WVY5anRVTDN5TjFKMUxwWEdzUkdmdGNtX2tLd2JHeWVNNUt4SXk3dzNPd0ZjZTNIWk1Va3NzVG1VUVJ2cmRHYVVpOGVZS2Q1Z24wd1g4aWlfNjgxdDFB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Fortune",
-        "n_sources": 8,
-        "lead_ts": 1797678000
-      },
-      {
-        "title": "Mangione gets 35 years for charges tied to NYC slaying of UnitedHealthcare CEO - The Washington Post",
-        "link": "https://www.washingtonpost.com/national-security/2026/12/18/mangione-face-sentencing-friday-manhattan-slaying-unitedhealthcare-ceo/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 7,
-        "lead_ts": 1797651000
-      },
-      {
-        "title": "Booker says Nvidia board letter on Jensen Huang omits key details - qz.com",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalVfR01wbDFNZEV5M0NDYVNRb3AtRXg0dVVaYlBxakVOa0k3NnpkaUtZZVhKUVVPNGg1MjB3UDNMYS1iQy1qQkJqZHhPU1c3ck5BbFFncHNrdGJmUUp3aExJSW5yOUx0ZjZuTlNGNFEyUFNUeVBmUDFEc2lYN3c5MQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "qz.com",
-        "n_sources": 7,
-        "lead_ts": 1797645925
-      }
-    ],
-    "sports": [
-      {
-        "title": "College Football Playoff bracket, schedule, scores, rankings - NCAA.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHE5Si1CTDY5RjNZLUt4WEVhX2oxTWhHNndwbkdNazdoZHdncUtsVFhLT0ZBb0o4Y3JOV19Yd1FmZXprT29PQ2lFUDE4b2pTMTdxb0dneHphNUNMUFF1VFhPRzRZU0dRMElfWUI5VTkyM2JXS2FlUUpUaFdLaENqTEZwZjFnYnR6aHhYUXhPTjY4cl9VQklURXFCS2diVXFwektiVnJoWHMzWHdSNmxLU9IBtgFBVV95cUxNRlpoX1psMGU3TVVQRl9PMk1FY0lLVXlhWUlodmtBYThod3FibjFlU1NwaEtQUVluX2lMV3lqbGd5Y3BwVUc5Nmt5NWN1R2NEX0drS3RQY1hldXluRzMyMXl6UVVxbEZzY2JRQXUwNGhVSHIzSDJmNlhvVlpXUkhOemdLU3Y5NkpqZHZTZWhFcllOcGotWmtRcjQ3LXJRRTFlT1RXWnBsSV9wb1Jja0liNXR6UEN6UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NCAA",
-        "n_sources": 9,
-        "lead_ts": 1797689879
-      },
-      {
-        "title": "Vancouver Whitecaps set club attendance record in MLS Cup 2026 - Yahoo Sports",
-        "link": "https://sports.yahoo.com/soccer/articles/vancouver-whitecaps-set-club-attendance-052500822.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 9,
-        "lead_ts": 1797657900
-      },
-      {
-        "title": "Whitecaps reach the summit: Vancouver wins first MLS Cup after dominant showing - The Athletic - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbU5QRWtWRGY5eXg1WEpSc2pvTjUwbXJ2Vm5vLVk2RE1ZajhkejBiNGtaRDFNUnpRWm5aZnZLZTlPN1U5TF9WNFVTZmhrbnpob2ZNUUdNUlRKbUJhbjI5SXo0NlBuY1RxRnhmMF9TTkVnSjJSQ3E4R3owNjJGWkpyY3hGWDBra2l4RmN2T1VWRGJkd2FZQS0zTmV3RThjdXpkMHRMSW55NHdLVnJwT1JXZmlBNTZXZnZBRkRiTjdYUW8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 9,
-        "lead_ts": 1797657120
-      },
-      {
-        "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game - WSLS",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2poTjhfWm1qSW9LOWhrODBLQWNLRTcwbWgyX25WcGR6bUxDZmZJQlo3cmhGeGcxcmROU1BGSm43Z3RXa29vaWhBdUEzd1hrSFdJdy1pZHQ5OXhZTTdXUXJ2cnZ0Q3RHeHFvNXM3UlBaX2ozY015NmRKcWEtX2EzMW5aYWU4aC0yLUowS1I5OWJwcGdCanBpU3lQcms0N0JrUFRtNEJMUlJpZGVlVzZsbmt3WkRBT2FFYU5MMTNSbjdleVZWc2Rv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WSLS",
-        "n_sources": 7,
-        "lead_ts": 1797693513
-      },
-      {
-        "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final - ESPN",
-        "link": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ESPN",
-        "n_sources": 7,
-        "lead_ts": 1797658821
-      }
-    ],
-    "culture": [
-      {
-        "title": "\u2018Avengers: Doomsday\u2019 Heads for a Box Office Record Despite Poor Reviews - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 5,
-        "lead_ts": 1797708576
-      },
-      {
-        "title": "China cancels some Dune: Part Three screenings following costume designer's comments about the Dalai Lama - CBC News",
-        "link": "https://www.cbc.ca/news/entertainment/china-dalai-lama-dune-part-three-9.7468756?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBC News",
-        "n_sources": 5,
-        "lead_ts": 1797693660
-      },
-      {
-        "title": "\u2018Avengers: Doomsday\u2019 $533M Global Cume Already Ahead Of \u2018Force Awakens\u2019 Opening; \u2018Dune 3\u2019 At $92M+ WW \u2013 Box Office Update - Deadline",
-        "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 4,
-        "lead_ts": 1797706800
-      },
-      {
-        "title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler - The Hollywood Reporter",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFN5MWhoWk9WN3p0V3hkc1YwdDlTUm5ocE13TDVPUVRoSFBxMURBVnZQRmczdVhpbnF2ZnZZSkdKaEVLbGtEM1RiTlR5QUFlb1AtZjZ6QmVzWUxaZHhNOUhVLVE2dTlLcEJiY3dXbTQtSTYxMDlEeENPVWgwWkVQUmwzYklXTmtNa3JPVnJnUWk1bEUzYzBhcUdTMll3YklpcFZyUERsbFJtTHp5aV9sNmttb2VpMlpPWGxfVl80Yw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "THR",
-        "n_sources": 4,
-        "lead_ts": 1797657254
-      },
-      {
-        "title": "Canadian actor Genevi\u00e8ve Bujold, Oscar-nominated for 'Anne of the Thousand Days,' dies at 84 - Los Angeles Times",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnpzc05UQ0F1VTlyOWplU3FLdEd2WHVONVNuTGw5NF9iNk5DWFJJOUFtR2J2NHE1VUNSREFBa3owcVZmMmpNY2NrQnB5d2l4dXN1Ui1GRl9Ud0t2bUxpVmxQd0s0Q1RYdl9PNEEzMTlBQUs3NUZnazlwRmFBQmlzZS1DWVRKWFZWNGwwUWc0MDFMRlEzN2VDbU9CWWNhWkYxREpVVGJtclRhZzV1eFpzU1ZFa29vT0I5?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "LAT",
-        "n_sources": 4,
-        "lead_ts": 1797639540
       }
     ]
   }
