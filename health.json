@@ -1,62 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T01:01:24Z",
- "build_seconds": 15.6,
+ "built_utc": "2026-12-21T01:16:23Z",
+ "build_seconds": 14.9,
  "feeds": {
   "total": 459,
-  "ok": 433,
-  "empty": 15,
-  "failed": 9,
-  "skipped": 2,
+  "ok": 441,
+  "empty": 17,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 138,
-  "failed_names": [
-   "Automotive News",
-   "Foreign Policy",
-   "Hindustan Times",
-   "People Magazine",
-   "PolitiFact",
-   "Retail Dive",
-   "Science (AAAS)",
-   "WSJ",
-   "Washington Post Business"
-  ]
+  "direct_ok": 139,
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 102,
+   "items": 104,
    "clusters": 82,
    "multi_outlet": 11
   },
   "mideast": {
-   "items": 101,
-   "clusters": 86,
-   "multi_outlet": 12
+   "items": 100,
+   "clusters": 83,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 91,
+   "items": 93,
    "clusters": 83,
    "multi_outlet": 7
   },
   "tech": {
-   "items": 93,
-   "clusters": 83,
+   "items": 91,
+   "clusters": 81,
    "multi_outlet": 6
   },
   "business": {
-   "items": 97,
-   "clusters": 94,
+   "items": 96,
+   "clusters": 91,
    "multi_outlet": 2
   },
   "sports": {
-   "items": 97,
-   "clusters": 87,
-   "multi_outlet": 8
+   "items": 98,
+   "clusters": 82,
+   "multi_outlet": 10
   },
   "culture": {
    "items": 99,
    "clusters": 82,
-   "multi_outlet": 12
+   "multi_outlet": 13
   }
  },
  "video_tiles": {
@@ -68,23 +58,23 @@
   "count": 20,
   "by_section": {
    "US": 9,
-   "Middle East": 6,
-   "World": 4,
+   "World": 5,
+   "Middle East": 5,
    "Business": 1
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 27.8,
+ "stories_folded": 28,
+ "links_direct_pct": 27.6,
  "promo_filtered": {
   "shopping": 7,
+  "no headline": 47,
   "promo publisher": 3,
-  "not an article": 24,
-  "sponsored": 1,
-  "no headline": 43,
-  "how to watch": 9,
-  "betting picks": 6,
+  "how to watch": 7,
+  "fantasy advice": 1,
+  "betting picks": 5,
+  "not an article": 27,
+  "promo code": 6,
   "stock tips": 1,
-  "fantasy advice": 2,
-  "promo code": 5
+  "sponsored": 1
  }
 }
