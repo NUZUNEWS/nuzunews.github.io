@@ -204,8 +204,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=jerusalem+post+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831075
   },
   "https://news.google.com/rss/search?q=literary+hub+books+culture+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -244,8 +244,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=gizmodo+tech+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831076
   },
   "https://news.google.com/rss/search?q=al+jazeera+middle+east+OR+iran+OR+israel+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -488,8 +488,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=japan+times+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831075
   },
   "https://news.google.com/rss/search?q=haaretz+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -512,8 +512,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=rolling+stone+news+celebrity+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831075
   },
   "https://news.google.com/rss/search?q=screen+rant+news+entertainment+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1488,8 +1488,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:publishersweekly.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831076
   },
   "https://news.google.com/rss/search?q=when:3d+site:warontherocks.com&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1508,8 +1508,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=site:abc.net.au+news+when:1d&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1797831077
   },
   "https://news.google.com/rss/search?q=site:stereogum.com+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1982,5 +1982,9 @@
   "https://news.google.com/rss/search?q=%22new%20york%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
     "last_fail": 0
+  },
+  "https://news.google.com/rss/search?q=%222026%22%20OR%20%22live%20score%22%20OR%20%22nfl%20week%22%20OR%20%22nfl%20inactives%22%20OR%20%22and%20stats%22%20OR%20%22score%20and%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
+    "fails": 1,
+    "last_fail": 1797831079
   }
 }
