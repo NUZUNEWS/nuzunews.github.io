@@ -1,25 +1,22 @@
-NUZU NEWS 2.6 - UPLOAD TO GITHUB (made with Argus, 7 December 2026)
-===================================================================
+NUZU NEWS 2.7 - UPLOAD TO GITHUB (20 December 2026)
+===================================================
 
-WHAT IS IN THIS FOLDER (upload these three over 2.5.2)
-  bot.py               NUZU's builder: 2.5.2 plus the changes below
-  version.json         2.6.0
-  CHANGELOG.md         what changed, 2.6.0 at the top
+HOW TO: github.com/NUZUNEWS/nuzunews.github.io -> Add file -> Upload files -> drag in bot.py, version.json and
+CHANGELOG.md from this folder -> Commit changes. Then Actions -> the refresh workflow -> Run workflow (the site
+rebuilds in a few minutes). This note itself is not uploaded.
+
+WHAT IS IN THIS FOLDER (upload these three over the live 2.6 - 2.6.1 never went up, so it is inside this one)
+  bot.py               NUZU's builder: the live 2.6 + 2.6.1's fix + 2.7
+  version.json         2.7.0
+  CHANGELOG.md         what changed, 2.7.0 at the top
   HOW TO INSTALL.txt   this note (do not upload it)
-  Everything else stays as it is on GitHub (made from your December 7th backup).
-
-HOW
-  1. github.com/NUZUNEWS/nuzunews.github.io -> Add file -> Upload files.
-  2. Drag in bot.py, version.json and CHANGELOG.md -> Commit changes.
-  3. Actions -> the refresh workflow -> Run workflow. The site rebuilds in a few minutes.
 
 WHAT CHANGED
-  1. UNITED STATES VIDEO = CNN 24/7 (youtube.com/watch?v=yD2DZt0lq24). Checked 7 Dec: live since 14 Oct and
-     allowed in other sites. Note: it is CNN's 24/7 stream of CNN Originals (their shows), not the live newsroom.
-     ABC News Live is live today, but ABC starts a NEW stream every day, so the fixed address NUZU kept as
-     its backup went dead - that is the month of no US video. CNN's and ABC's current live streams are the
-     backups now.
-  2. PHONES: no videos down the page any more. Only France 24, moved to the top just under the top 10 stories.
-  3. PHONES open with video OFF and in BLACK mode. Turn video on with the video switch; it is remembered.
-     Desktop is unchanged (video on, follows the computer's light/dark setting until you pick one).
-  Argus's NUZU tab keeps working the same way (nuzu_video_on and #ob-skip are untouched).
+  * "Go to story" (and every tab, search, and the return after a refresh) lands the story just under the top bar,
+    every time - it used to hide under the bar, or land lower when the page moved after the jump.
+  * On a phone every section tab shows at once: the tab row wraps onto a second line instead of running off the
+    screen after World ("Sci & Tech" there), and the page starts below the bar.
+  * 2.6.1: only a touch phone starts with video off, and that start is never saved.
+  Nothing was removed. The Play / TWA files and the app's signing files are untouched (not in this folder).
+
+AFTER UPLOADING: nuzunews.github.io/health.json should say "version": "2.7.0" after the next build.

@@ -1,5 +1,36 @@
 # NUZU NEWS - changelog
 
+## 2.7.0 - 20 December 2026
+- "Go to story" lands on the story. Measured on 20 December on the live site: every one of the ten "Go to story"
+  cards left the story's headline UNDER the top bar (48 px on a computer, 73 px on a phone), and on a phone two of
+  ten landed 180-260 px too low, because the page moved after the jump (pictures and sections drawing late). Now
+  the story stops just under the bar, and is held there until the page has stayed still for a moment - unless you
+  scroll or tap first. The same for the section tabs, the bottom tabs, search and the return after a refresh.
+  Checked on a full build of the site: 10 of 10 at a computer width and on a phone, all seven tabs.
+- Every section tab on a phone: the tab row used to run off the right edge after World, with no way to see
+  Science, Business, Sports or Culture without swiping blind. The row now wraps onto a second line (Science, Tech &
+  Health reads "Sci & Tech" there), and the page starts below the bar whatever its height.
+- Includes 2.6.1, which was never uploaded: only a touch phone starts with video off, and that start is never
+  saved, so a computer always opens with the 10-video row and the Waiting Room.
+- More good sources: 23 publishers' own news feeds, each checked live on 20 December (it answers, has stories,
+  the newest under a day old). Middle East: Middle East Eye, Asharq Al-Awsat, The National, NPR's Middle East.
+  Sports: The Washington Post, NPR, FOX Sports. United States: Los Angeles Times, Axios, The Atlantic, Fox News.
+  World: UN News, RFI, The Irish Times, Times of India. Business: Fast Company, The Economist. Science & Tech:
+  ZDNET, Tom's Hardware, The Register. Culture: NME, Vanity Fair, Polygon. They pass the same section match and
+  the same limit of 5 stories per feed as every other direct feed. Measured on a full build: feeds 460 -> 484,
+  publisher feeds 140 -> 164, stories that open straight at the publisher 26.8% -> 29.4%, and stories told by
+  more than one outlet up in six of seven sections (Middle East 9 -> 12, Sports 11 -> 14, Culture 7 -> 10).
+- health.json says 2.7.0.
+- Files: `bot.py`, `version.json`, `CHANGELOG.md`.
+
+## 2.6.1 - 8 December 2026
+- A computer always opens with the 10-video row and the Waiting Room. 2.6's phone start (video OFF) looked
+  only at the window's width, and SAVED "off": a computer window opened narrow once (easy at 200% display
+  scaling, where a full-width window is only 960 page pixels) kept video off from then on. Now only a touch
+  phone gets that start, and it is never saved - only a switch the reader flips is remembered.
+- health.json says 2.6.1 (2.6.0 still wrote 2.5.2).
+- Files: `bot.py`, `version.json`, `CHANGELOG.md`.
+
 ## 2.6.0 - 7 December 2026
 - United States video: CNN's 24/7 stream (youtube.com/watch?v=yD2DZt0lq24, live since 14 Oct 2026), with
   CNN's and ABC News's current live streams as backups. ABC News starts a new stream every day, so its fixed
