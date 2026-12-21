@@ -1,32 +1,42 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T00:46:23Z",
- "build_seconds": 14.5,
+ "built_utc": "2026-12-21T01:01:24Z",
+ "build_seconds": 15.6,
  "feeds": {
-  "total": 460,
-  "ok": 441,
-  "empty": 17,
-  "failed": 0,
+  "total": 459,
+  "ok": 433,
+  "empty": 15,
+  "failed": 9,
   "skipped": 2,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Automotive News",
+   "Foreign Policy",
+   "Hindustan Times",
+   "People Magazine",
+   "PolitiFact",
+   "Retail Dive",
+   "Science (AAAS)",
+   "WSJ",
+   "Washington Post Business"
+  ]
  },
  "sections": {
   "us": {
    "items": 102,
-   "clusters": 83,
-   "multi_outlet": 10
+   "clusters": 82,
+   "multi_outlet": 11
   },
   "mideast": {
    "items": 101,
-   "clusters": 83,
-   "multi_outlet": 13
+   "clusters": 86,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 90,
+   "items": 91,
    "clusters": 83,
-   "multi_outlet": 6
+   "multi_outlet": 7
   },
   "tech": {
    "items": 93,
@@ -34,18 +44,18 @@
    "multi_outlet": 6
   },
   "business": {
-   "items": 99,
-   "clusters": 96,
+   "items": 97,
+   "clusters": 94,
    "multi_outlet": 2
   },
   "sports": {
-   "items": 98,
-   "clusters": 85,
-   "multi_outlet": 11
+   "items": 97,
+   "clusters": 87,
+   "multi_outlet": 8
   },
   "culture": {
    "items": 99,
-   "clusters": 83,
+   "clusters": 82,
    "multi_outlet": 12
   }
  },
@@ -57,24 +67,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 11,
-   "Middle East": 3,
-   "World": 5,
+   "US": 9,
+   "Middle East": 6,
+   "World": 4,
    "Business": 1
   }
  },
- "stories_folded": 27,
- "links_direct_pct": 26.5,
+ "stories_folded": 29,
+ "links_direct_pct": 27.8,
  "promo_filtered": {
-  "how to watch": 7,
   "shopping": 7,
   "promo publisher": 3,
-  "no headline": 46,
-  "betting picks": 5,
-  "not an article": 23,
+  "not an article": 24,
   "sponsored": 1,
+  "no headline": 43,
+  "how to watch": 9,
+  "betting picks": 6,
   "stock tips": 1,
-  "fantasy advice": 1,
-  "promo code": 4
+  "fantasy advice": 2,
+  "promo code": 5
  }
 }
