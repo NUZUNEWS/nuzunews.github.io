@@ -1,54 +1,56 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T04:16:25Z",
- "build_seconds": 15.2,
+ "built_utc": "2026-12-21T04:31:24Z",
+ "build_seconds": 14.6,
  "feeds": {
   "total": 459,
-  "ok": 441,
+  "ok": 439,
   "empty": 16,
-  "failed": 1,
+  "failed": 3,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
   "failed_names": [
-   "Forbes"
+   "Broad World",
+   "Jordan Times",
+   "Literary Hub"
   ]
  },
  "sections": {
   "us": {
-   "items": 93,
-   "clusters": 82,
-   "multi_outlet": 7
+   "items": 95,
+   "clusters": 83,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 101,
-   "clusters": 76,
-   "multi_outlet": 15
+   "items": 100,
+   "clusters": 77,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 92,
-   "clusters": 83,
+   "items": 89,
+   "clusters": 82,
    "multi_outlet": 6
   },
   "tech": {
-   "items": 93,
-   "clusters": 78,
-   "multi_outlet": 6
+   "items": 96,
+   "clusters": 79,
+   "multi_outlet": 7
   },
   "business": {
-   "items": 95,
+   "items": 94,
    "clusters": 91,
-   "multi_outlet": 4
+   "multi_outlet": 3
   },
   "sports": {
    "items": 97,
-   "clusters": 88,
-   "multi_outlet": 8
+   "clusters": 87,
+   "multi_outlet": 9
   },
   "culture": {
    "items": 98,
-   "clusters": 83,
-   "multi_outlet": 13
+   "clusters": 80,
+   "multi_outlet": 12
   }
  },
  "video_tiles": {
@@ -78,24 +80,24 @@
   "count": 20,
   "by_section": {
    "US": 3,
-   "Middle East": 9,
-   "World": 7,
+   "Middle East": 8,
+   "World": 8,
    "Business": 1
   }
  },
  "stories_folded": 45,
- "links_direct_pct": 25.1,
+ "links_direct_pct": 24.7,
  "promo_filtered": {
-  "no headline": 52,
   "shopping": 8,
-  "promo publisher": 4,
-  "betting picks": 9,
-  "not an article": 25,
-  "sponsored": 1,
-  "how to watch": 5,
+  "promo publisher": 3,
+  "no headline": 42,
+  "not an article": 23,
   "fantasy advice": 2,
-  "promo code": 6,
+  "puzzle answers": 1,
   "stock tips": 1,
-  "puzzle answers": 1
+  "betting picks": 8,
+  "how to watch": 5,
+  "promo code": 6,
+  "sponsored": 1
  }
 }
