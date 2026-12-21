@@ -1,36 +1,42 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T01:46:24Z",
- "build_seconds": 15.0,
+ "built_utc": "2026-12-21T02:01:25Z",
+ "build_seconds": 15.5,
  "feeds": {
-  "total": 460,
-  "ok": 443,
+  "total": 459,
+  "ok": 437,
   "empty": 16,
-  "failed": 0,
+  "failed": 5,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "ARTnews",
+   "CNBC",
+   "CNN Health",
+   "Council on Foreign Relations",
+   "Women's Wear Daily"
+  ]
  },
  "sections": {
   "us": {
-   "items": 104,
-   "clusters": 82,
+   "items": 106,
+   "clusters": 83,
    "multi_outlet": 10
   },
   "mideast": {
-   "items": 102,
-   "clusters": 85,
-   "multi_outlet": 13
+   "items": 103,
+   "clusters": 82,
+   "multi_outlet": 12
   },
   "world": {
    "items": 94,
-   "clusters": 80,
-   "multi_outlet": 10
+   "clusters": 82,
+   "multi_outlet": 9
   },
   "tech": {
-   "items": 88,
-   "clusters": 83,
+   "items": 86,
+   "clusters": 81,
    "multi_outlet": 3
   },
   "business": {
@@ -40,12 +46,12 @@
   },
   "sports": {
    "items": 100,
-   "clusters": 86,
-   "multi_outlet": 12
+   "clusters": 88,
+   "multi_outlet": 11
   },
   "culture": {
    "items": 99,
-   "clusters": 82,
+   "clusters": 83,
    "multi_outlet": 12
   }
  },
@@ -76,24 +82,23 @@
   "count": 20,
   "by_section": {
    "US": 7,
-   "World": 7,
    "Middle East": 5,
+   "World": 7,
    "Business": 1
   }
  },
- "stories_folded": 24,
- "links_direct_pct": 25.4,
+ "stories_folded": 25,
+ "links_direct_pct": 25.8,
  "promo_filtered": {
-  "not an article": 26,
+  "shopping": 7,
+  "no headline": 44,
+  "promo publisher": 5,
+  "betting picks": 12,
+  "fantasy advice": 1,
+  "how to watch": 5,
+  "not an article": 24,
   "sponsored": 1,
-  "no headline": 46,
-  "promo publisher": 3,
-  "betting picks": 5,
-  "shopping": 8,
   "promo code": 6,
-  "how to watch": 6,
-  "puzzle answers": 1,
-  "stock tips": 1,
-  "fantasy advice": 1
+  "stock tips": 1
  }
 }
