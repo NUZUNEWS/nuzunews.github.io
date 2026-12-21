@@ -1,57 +1,66 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T04:48:10Z",
- "build_seconds": 120.2,
+ "built_utc": "2026-12-21T05:02:57Z",
+ "build_seconds": 107.4,
  "feeds": {
   "total": 459,
-  "ok": 442,
+  "ok": 434,
   "empty": 16,
-  "failed": 0,
+  "failed": 8,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Axios",
+   "Fast Company",
+   "Japan Times",
+   "LA Times Entertainment",
+   "OpenSecrets.org",
+   "Smithsonian Magazine",
+   "The Guardian Sport",
+   "Trending"
+  ]
  },
  "sections": {
   "us": {
-   "items": 98,
+   "items": 99,
    "clusters": 84,
    "multi_outlet": 9
   },
   "mideast": {
-   "items": 102,
-   "clusters": 76,
-   "multi_outlet": 15
+   "items": 101,
+   "clusters": 77,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 90,
+   "items": 91,
    "clusters": 80,
-   "multi_outlet": 7
+   "multi_outlet": 9
   },
   "tech": {
-   "items": 95,
+   "items": 97,
    "clusters": 79,
    "multi_outlet": 6
   },
   "business": {
-   "items": 92,
-   "clusters": 89,
+   "items": 93,
+   "clusters": 90,
    "multi_outlet": 3
   },
   "sports": {
    "items": 97,
-   "clusters": 84,
-   "multi_outlet": 10
+   "clusters": 89,
+   "multi_outlet": 7
   },
   "culture": {
    "items": 98,
-   "clusters": 83,
+   "clusters": 84,
    "multi_outlet": 12
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 1,
+  "live": 0,
   "left_out": [
    "asia",
    "australia",
@@ -60,6 +69,7 @@
    "china",
    "culture",
    "earth",
+   "europe",
    "finance",
    "france",
    "germany",
@@ -74,25 +84,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 4,
-   "Middle East": 8,
-   "World": 7,
+   "US": 5,
+   "Middle East": 6,
+   "World": 8,
    "Business": 1
   }
  },
- "stories_folded": 44,
- "links_direct_pct": 24.0,
+ "stories_folded": 41,
+ "links_direct_pct": 23.4,
  "promo_filtered": {
-  "no headline": 48,
-  "how to watch": 5,
-  "shopping": 8,
-  "not an article": 24,
+  "shopping": 7,
+  "betting picks": 14,
+  "promo publisher": 3,
+  "not an article": 23,
+  "no headline": 47,
   "sponsored": 1,
-  "betting picks": 10,
-  "promo publisher": 2,
-  "puzzle answers": 1,
   "fantasy advice": 2,
-  "promo code": 6,
-  "stock tips": 1
+  "stock tips": 1,
+  "puzzle answers": 1,
+  "how to watch": 4,
+  "promo code": 6
  }
 }
