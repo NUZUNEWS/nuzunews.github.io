@@ -1,51 +1,62 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T02:16:24Z",
- "build_seconds": 14.5,
+ "built_utc": "2026-12-21T02:31:27Z",
+ "build_seconds": 17.4,
  "feeds": {
   "total": 459,
-  "ok": 442,
-  "empty": 16,
-  "failed": 0,
+  "ok": 433,
+  "empty": 15,
+  "failed": 10,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "AFP Sports",
+   "BBC World",
+   "Bloomberg World",
+   "Council on Foreign Relations",
+   "FOX Sports",
+   "LA Times Entertainment",
+   "Retail Dive",
+   "Reuters Health",
+   "The Hill",
+   "Vulture"
+  ]
  },
  "sections": {
   "us": {
-   "items": 98,
-   "clusters": 82,
+   "items": 99,
+   "clusters": 83,
    "multi_outlet": 9
   },
   "mideast": {
-   "items": 103,
-   "clusters": 81,
-   "multi_outlet": 13
+   "items": 99,
+   "clusters": 80,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 92,
-   "clusters": 83,
+   "items": 97,
+   "clusters": 88,
    "multi_outlet": 7
   },
   "tech": {
-   "items": 87,
-   "clusters": 79,
+   "items": 81,
+   "clusters": 76,
    "multi_outlet": 3
   },
   "business": {
-   "items": 97,
-   "clusters": 93,
+   "items": 96,
+   "clusters": 92,
    "multi_outlet": 3
   },
   "sports": {
    "items": 100,
-   "clusters": 92,
-   "multi_outlet": 7
+   "clusters": 90,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 99,
-   "clusters": 81,
+   "items": 103,
+   "clusters": 79,
    "multi_outlet": 14
   }
  },
@@ -75,23 +86,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Middle East": 7,
-   "US": 7,
-   "World": 6
+   "Middle East": 8,
+   "US": 4,
+   "World": 7,
+   "Business": 1
   }
  },
- "stories_folded": 33,
+ "stories_folded": 32,
  "links_direct_pct": 25.0,
  "promo_filtered": {
-  "promo publisher": 4,
   "shopping": 8,
-  "betting picks": 7,
-  "no headline": 46,
+  "no headline": 47,
   "not an article": 24,
-  "sponsored": 1,
-  "stock tips": 1,
-  "fantasy advice": 1,
+  "betting picks": 7,
+  "promo publisher": 4,
   "promo code": 6,
-  "how to watch": 5
+  "stock tips": 1,
+  "puzzle answers": 1,
+  "sponsored": 1,
+  "how to watch": 3,
+  "fantasy advice": 1
  }
 }
