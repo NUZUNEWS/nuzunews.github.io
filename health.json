@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-21T20:23:04Z",
- "build_seconds": 24.5,
+ "built_utc": "2026-12-21T22:34:50Z",
+ "build_seconds": 26.6,
  "feeds": {
-  "total": 459,
-  "ok": 454,
-  "empty": 4,
-  "failed": 0,
-  "skipped": 1,
+  "total": 460,
+  "ok": 456,
+  "empty": 3,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 101,
-   "clusters": 84,
-   "multi_outlet": 9
+   "items": 107,
+   "clusters": 87,
+   "multi_outlet": 6
   },
   "mideast": {
-   "items": 101,
-   "clusters": 83,
-   "multi_outlet": 10
+   "items": 102,
+   "clusters": 79,
+   "multi_outlet": 13
   },
   "world": {
-   "items": 93,
-   "clusters": 90,
-   "multi_outlet": 3
+   "items": 91,
+   "clusters": 87,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 86,
-   "clusters": 79,
-   "multi_outlet": 3
+   "items": 90,
+   "clusters": 84,
+   "multi_outlet": 2
   },
   "business": {
-   "items": 100,
-   "clusters": 87,
-   "multi_outlet": 3
+   "items": 97,
+   "clusters": 89,
+   "multi_outlet": 2
   },
   "sports": {
    "items": 100,
-   "clusters": 94,
-   "multi_outlet": 6
+   "clusters": 85,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 101,
-   "clusters": 90,
-   "multi_outlet": 7
+   "items": 100,
+   "clusters": 87,
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
@@ -60,23 +62,22 @@
  "ticker": {
   "count": 20,
   "by_section": {
+   "US": 7,
    "Business": 2,
-   "US": 11,
-   "Middle East": 6,
-   "World": 1
+   "Middle East": 8,
+   "World": 3
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 27.0,
+ "stories_folded": 23,
+ "links_direct_pct": 26.2,
  "promo_filtered": {
-  "horoscope": 1,
-  "shopping": 5,
-  "betting picks": 6,
-  "sponsored": 2,
-  "no headline": 32,
-  "not an article": 13,
-  "fantasy advice": 3,
-  "how to watch": 3,
-  "promo publisher": 1
+  "no headline": 29,
+  "betting picks": 7,
+  "promo publisher": 1,
+  "not an article": 16,
+  "shopping": 7,
+  "sponsored": 1,
+  "promo code": 2,
+  "fantasy advice": 3
  }
 }
