@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-22T17:41:41Z",
- "build_seconds": 26.1,
+ "built_utc": "2026-12-22T17:56:39Z",
+ "build_seconds": 24.3,
  "feeds": {
   "total": 459,
   "ok": 456,
   "empty": 2,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 105,
-   "clusters": 81,
-   "multi_outlet": 9
+   "items": 108,
+   "clusters": 83,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 103,
-   "clusters": 76,
+   "items": 104,
+   "clusters": 75,
    "multi_outlet": 14
   },
   "world": {
-   "items": 89,
-   "clusters": 86,
+   "items": 86,
+   "clusters": 83,
    "multi_outlet": 3
   },
   "tech": {
-   "items": 90,
-   "clusters": 80,
-   "multi_outlet": 9
+   "items": 88,
+   "clusters": 78,
+   "multi_outlet": 8
   },
   "business": {
-   "items": 93,
-   "clusters": 82,
-   "multi_outlet": 4
+   "items": 94,
+   "clusters": 81,
+   "multi_outlet": 6
   },
   "sports": {
    "items": 100,
-   "clusters": 86,
-   "multi_outlet": 10
+   "clusters": 91,
+   "multi_outlet": 8
   },
   "culture": {
    "items": 100,
-   "clusters": 80,
-   "multi_outlet": 11
+   "clusters": 82,
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
@@ -62,23 +60,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 9,
-   "Middle East": 8,
+   "US": 7,
    "Business": 2,
-   "World": 1
+   "Middle East": 9,
+   "World": 2
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 27.2,
+ "stories_folded": 31,
+ "links_direct_pct": 28.1,
  "promo_filtered": {
-  "shopping": 11,
-  "no headline": 20,
-  "puzzle answers": 1,
-  "promo publisher": 1,
+  "no headline": 19,
+  "shopping": 10,
+  "not an article": 10,
+  "fantasy advice": 6,
   "betting picks": 3,
-  "fantasy advice": 8,
-  "not an article": 9,
-  "how to watch": 3,
+  "how to watch": 4,
+  "promo publisher": 1,
+  "puzzle answers": 1,
   "stock tips": 1,
   "sponsored": 1
  }
