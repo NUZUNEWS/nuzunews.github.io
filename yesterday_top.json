@@ -3,6 +3,13 @@
   "today_top_by_section": {
     "us": [
       {
+        "title": "Clint Eastwood\u2019s last public appearance before death was in 2024 - Entertainment Weekly",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0ZsZXpSUm1EX3NCYWJuVmNHMkdnZEJXRWI4RGxCT293aXU2N2hBSGdlYzBlVzA5QlUwdzJ0c0J0WlVzUlp2Z0JrSktRRjI5bEFBRDduU09ZUk5fZWU0WmhjMkx0XzJhZ2pudFBUNmFNWlh2VVE1Z3JlMWw5b3Rpamh5SnlkUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "EW",
+        "n_sources": 18,
+        "lead_ts": 1798043785
+      },
+      {
         "title": "U.S. Congress Passes MATCH Act Pressuring Allies to Restrict Chip Exports to China: 8 outlets compared - NewsCord",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXF4RGZ4OGlleThwYzNkZ0dKdDUwaEk0cDl3MjhGWkV4R2cwS2Q4Z1VmMWZ0c091NDVkNkNwemVjYk9SQUNVSFh5X2FnRVhiUDFtdjlXVnNuNnZrZFJWc25GdFoyN2pBUlRRU1dGU1E1V1R4MDhoTEg1VjlMSFZQZzJWaFZLNnNJR1IwSVotdGNUaFliLXhuX2xJdDhILVlWM3FIRFQ1MmstaHZsUmtMaTV0TDFrc1NyN2FEMmY1Z0FXd0k0Umd3cURFdkRpMGdSc3d1cjVKUFNkVTR1OGZMMGFIejNLNFJuY0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "NewsCord",
@@ -29,13 +36,6 @@
         "source": "NYT",
         "n_sources": 15,
         "lead_ts": 1797988277
-      },
-      {
-        "title": "'We'll see': Trump noncommittal on signing chip export control bill - ABC News",
-        "link": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 15,
-        "lead_ts": 1797983950
       }
     ],
     "mideast": [
@@ -105,11 +105,11 @@
         "lead_ts": 1797983105
       },
       {
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
+        "title": "Russia Attacks Ukraine Ahead of Christmas Truce - New York Times",
+        "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
         "n_sources": 6,
-        "lead_ts": 1798027993
+        "lead_ts": 1798044180
       }
     ],
     "tech": [
@@ -172,18 +172,18 @@
         "lead_ts": 1798005550
       },
       {
+        "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill - CNBC",
+        "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNBC",
+        "n_sources": 6,
+        "lead_ts": 1798041856
+      },
+      {
         "title": "Stock Market Today: Dow, S&P 500 Futures Rise Ahead of PCE Inflation Data \u2014 SPCX, ANT, KODK in Focus - Benzinga",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Benzinga",
         "n_sources": 6,
         "lead_ts": 1798024351
-      },
-      {
-        "title": "Asian Shares Are Mixed After Chip Stocks Sank on Wall Street - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSDlRVU1rcEUyLWtfLW1WWHB3SGQzTTg5bWJDNE15UTN2Q210UXMtWjVjS0VFTVJnS2xieEJSenpOTnB5eDZYYkhyOU5ESHZ3NmM5RWVGMk5wM3ZCSnN6UDJvTXR6dHB4YXdhWlJHellfNEc3Znd5NmZNOHNoS1VBM0V5UFFCMjBFYVFXOEZSRnlYWFVQSUdkaFBhZk9YcFVKaUFVV3JmVW4wcFh2U1BoZVZUWGVZWUgy?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "U.S. News & World Report",
-        "n_sources": 6,
-        "lead_ts": 1798013875
       }
     ],
     "sports": [
