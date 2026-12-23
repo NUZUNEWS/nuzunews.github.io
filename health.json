@@ -1,53 +1,51 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-23T21:35:29Z",
- "build_seconds": 21.5,
+ "built_utc": "2026-12-23T21:50:32Z",
+ "build_seconds": 25.9,
  "feeds": {
   "total": 460,
-  "ok": 455,
-  "empty": 4,
-  "failed": 1,
-  "skipped": 0,
+  "ok": 457,
+  "empty": 2,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 118,
-   "clusters": 81,
-   "multi_outlet": 10
+   "items": 112,
+   "clusters": 78,
+   "multi_outlet": 12
   },
   "mideast": {
-   "items": 98,
-   "clusters": 82,
-   "multi_outlet": 11
+   "items": 100,
+   "clusters": 81,
+   "multi_outlet": 14
   },
   "world": {
-   "items": 95,
-   "clusters": 88,
-   "multi_outlet": 4
-  },
-  "tech": {
-   "items": 90,
-   "clusters": 88,
-   "multi_outlet": 1
-  },
-  "business": {
-   "items": 92,
+   "items": 93,
    "clusters": 87,
    "multi_outlet": 4
   },
+  "tech": {
+   "items": 93,
+   "clusters": 86,
+   "multi_outlet": 2
+  },
+  "business": {
+   "items": 88,
+   "clusters": 85,
+   "multi_outlet": 3
+  },
   "sports": {
    "items": 99,
-   "clusters": 93,
-   "multi_outlet": 6
+   "clusters": 94,
+   "multi_outlet": 4
   },
   "culture": {
-   "items": 92,
-   "clusters": 83,
+   "items": 95,
+   "clusters": 84,
    "multi_outlet": 7
   }
  },
@@ -63,23 +61,22 @@
   "count": 20,
   "by_section": {
    "US": 9,
-   "Middle East": 4,
-   "World": 5,
-   "Business": 2
+   "Middle East": 8,
+   "World": 3
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 25.9,
+ "stories_folded": 31,
+ "links_direct_pct": 26.0,
  "promo_filtered": {
-  "no headline": 37,
-  "stock tips": 2,
-  "shopping": 12,
-  "not an article": 7,
-  "promo code": 1,
+  "not an article": 9,
+  "no headline": 39,
+  "shopping": 13,
+  "betting picks": 8,
+  "how to watch": 7,
   "fantasy advice": 3,
-  "how to watch": 6,
-  "promo publisher": 2,
-  "betting picks": 9,
-  "horoscope": 1
+  "promo code": 1,
+  "horoscope": 1,
+  "stock tips": 2,
+  "promo publisher": 1
  }
 }
