@@ -1,6 +1,246 @@
 {
-  "today_date": "2026-12-23",
+  "today_date": "2026-12-24",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules - The Hollywood Reporter",
+        "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 6,
+        "lead_ts": 1798069380
+      },
+      {
+        "title": "Trump signs farm bill, adding order aimed at food stamp fraud - Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/23/trump-signs-farm-bill-adds-his-own-policy-aimed-rooting-out-fraud/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 6,
+        "lead_ts": 1798068806
+      },
+      {
+        "title": "Academics seek Zohran Mamdani\u2019s help to rescue historic New York university - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTZGRDVpX2JHcG9qTnI1aWVucUpCajZseFkyb3htbTc5ekwySl9oalFabFFHb1R1U19oVlZNZEVQdjQ2LTBEaHZqYk1QN0cxcVFZWUwwTWZ6cUZud1NjUGwyd21RUjBOcmJFXzgxRFphYmNwc2tNRXZqa3JRem5QQnhoTlU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "FT",
+        "n_sources": 3,
+        "lead_ts": 1798027207
+      },
+      {
+        "title": "DOJ investigating Texas voter registration failures - The Texas Tribune",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3BvT18wX2QyeC1uM0JneU1TWHQ1cnl4WmFweHh2NXllQU43WGZXQlNWVWhzdEZUeFg4UnJpeXdLV2t1Q29nbnZIMENfVlk2b0VfR3lBNEl1b3NfT3ZQX1lwM1JCa3E0UGdYN1NSV1p3eWJnN25TQi1TSFM3eWx1a0dEbVZxVDh2SW1mQXdpQWF2N3RDNjRHbXZzakcyWWRwRWpDbWhudGlVOVB4aWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TX Tribune",
+        "n_sources": 2,
+        "lead_ts": 1798069424
+      },
+      {
+        "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight - NPR",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NPR",
+        "n_sources": 2,
+        "lead_ts": 1798068962
+      }
+    ],
+    "mideast": [
+      {
+        "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - ABC News",
+        "link": "https://abcnews.com/Technology/wireStory/spacex-satellite-speed-restrictions-ukraine-tied-drone-warfare-139157518?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 7,
+        "lead_ts": 1798070137
+      },
+      {
+        "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUwxemhBVkN4ZlU0NnVSVFg1R21nMzlTTmN0QzJUNXBsTXBCXzF6bDc4WUVVbUNobEFJaWxocm9zUlJDbjNaVG9UdlI1cW9QcXZtcG1FSFJzTUZaaTdSaXlyRDNLa3VEQ21YMTViRXdxU2lQYjJOV0R6UlVaM2FRMHNZUU9hOXZZc1Fsc2VGdzdlaWVtVlBSUFB6TEhZM0FlVTFWQnE5dUFQZ1hiM0FJbXJMYkJ4Zw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 5,
+        "lead_ts": 1798061555
+      },
+      {
+        "title": "Easing Middle East Tensions Hammer Crude Oil Prices - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbDFoMk1mVUYxR0duMzBVckh3cUYzNk9Cdm5pUE1aQl9MWEktaUtxOG1Id2d4cnhvcEJxNG9tOEl5ejNNOUJxZVJtMDlMejJ1Qk1jWkVlcmZCMEJZVm5pNTNNbWhOLVNjeE9peGRBcVp6d0RtcHcwOUtFdmp1YkctNkpib2trVnI3UW1F?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Nasdaq",
+        "n_sources": 3,
+        "lead_ts": 1798063080
+      },
+      {
+        "title": "Iraq orders team to Iran, implying blame for tanker attacks - Middle East Eye",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGktOUE4M2FlUkpUSHpmcmJDVUVXUGluSFRROU0yTlpxem5EQTRsZGk1TUJ0VDlVa0xxVzk1TDlYckZCcnluX2R0LVJNT0RqMU11SHRWS2lSbE5ZUUpmZ0lqMmFEcUhlV1U2YVlIV3Z5Zjc5WVU2eXMwcXF5ZFZkS0paU21MWHJrVDdUYXdjMXRFX0hBZHV2QUVuNWdmMmNQbFE1dXNDTU40ZGVv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ME Eye",
+        "n_sources": 3,
+        "lead_ts": 1798021920
+      },
+      {
+        "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1798069706
+      }
+    ],
+    "world": [
+      {
+        "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 8,
+        "lead_ts": 1798070428
+      },
+      {
+        "title": "Thais allegedly sent to fight for Russia against Ukraine - NHK\u30cb\u30e5\u30fc\u30b9",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JMTRqeFRRVUFLUEdEQ1ktSC1INmgxV0FWMjZCX3FKWlNNQThTYjBjLTh1ellERm9OWkFvRzIwcl9ncmFpMzF2X1drZjFGbm5ISC1rcFl6aHBkN183T0JfcjBGYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NHK\u30cb\u30e5\u30fc\u30b9",
+        "n_sources": 3,
+        "lead_ts": 1798070470
+      },
+      {
+        "title": "Russia Mounts Massive Attack on Kyiv a Day Before Truce - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUJ1WXZjY1NVRVdhVDJlMGJCQUZSNnY3R2hJdlpSTk9FRW9BV3RBX3o0aWh0TVJ0Q19WSzBxR2MyVVE4Nmw5dVRaMUl3Wm5sYnpsY29QY1kwS2ZLVVNQbHg5cGdNVUFDZDhlc01zVndyZURCNVptNkEzeFZ3c1ZoM093RVl3VTJwdnM2ZUQxRW5BajNyZE5KT2hWbDQzNzcxVzV3X1dWanZ3SmNNalE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1798070546
+      },
+      {
+        "title": "Editorial | Lai\u2019s triumph shows Hong Kong can dream big in China\u2019s space push - South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWtGTVcwX2Rxei1Hc0hMb1h5T0dsbV8yVGI2Y0E1SGlGeWRZZWZ0UjFRMkh5ZWtMTkdtVDQ4MEpwSndCVE5STEdoWUx2SEt4ZWJxZ0tZX0JXYWljTV9mVFdxeWczNmpQcjFSU2hIU01Eb1F4RldfdDlfajZ0QnNzN1lfMWQ0S1QyYlRFaURKTXVPdlJ3eVJRcFBpSktlTHE0bXF4eHNrODRfcktOZzdyRGF6WQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SCMP",
+        "n_sources": 2,
+        "lead_ts": 1798067708
+      },
+      {
+        "title": "Kenya declares itself free of Ebola after 42 days with no new cases - BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 2,
+        "lead_ts": 1798024141
+      }
+    ],
+    "tech": [
+      {
+        "title": "Altman Proposes Federal Agency to Cap Advanced AI Systems - AI Weekly",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMy00Z3IwbF9sOWlkekluUmpfMUFkNkljR05xeHFTVFVJYWdIa0d5OTBGdV9CX3RSNVBjT1MtVl9NanlKVWMxQUJZb2FvWXNTSUl3alhmNm1IdWdZYzYwa3IxZmRtNUlORzE1RWpBb2FvZDFJZ2YyTTNlWjNlQlRXbG5iNEQtZEJodUVzMA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AI Weekly",
+        "n_sources": 2,
+        "lead_ts": 1798066756
+      },
+      {
+        "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1798066654
+      },
+      {
+        "title": "Ex-NOAA official files complaint against Lutnick over video denying human-caused climate change - The Hill",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05R3dDTmRKQU1wY2toeFZldGtVdFVMd0dTMGo4TjBGOTlRT2I3UEExdEZkbUNsUDJSUlBwSmU1NE9EcnpFOFZham9JbXdXREUxV3R4U3hwTzItQlVqdThUMGRCc0ZTTk1uN0lqOHdSZDNIeFhyWUkwVNIBfkFVX3lxTE50YV9pNURkT1hEc3NrSWJBSnRqRmxmampKRkFVVm5UZ0RuckRZWUNKSzVUWXl4dU14TFZoSWp6WmVsZ0xVaTZPTUpvQWlUM1lZWXUyVWlOc013N1dTM2pzcExkNF9DMGpmV0ZyQ3AyWVoyaXZaTTBvNHRhM014Zw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hill",
+        "n_sources": 2,
+        "lead_ts": 1798062660
+      }
+    ],
+    "business": [
+      {
+        "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 4,
+        "lead_ts": 1798067505
+      },
+      {
+        "title": "UAE investors are pulling stake in Trump family-linked crypto firm - WRAL",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdF91ZjhnVlNTYTd2OU9KOUx1bHZZNnpzeGV5ZThQSWgzWWx0N0V3Ny0zR2YtUFZFOHI3WlZKbGY4REc5U3dFMHlXZWNfRnFlS28xb21ObVdBNmY0c3hKYzl1STEyZFF4RXhGa1NmaTBkQmR0N2lnRXZZaTF4SHpnUEJmeHFManVyQWhDUlU2bHl1YTdxbnZMTDJ1VWdOYXlfNElwMg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WRAL",
+        "n_sources": 3,
+        "lead_ts": 1798070112
+      },
+      {
+        "title": "Chip shares lift Wall Street before Christmas - Ticker News",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92MGstZGpOUjBlSDU4YXFiZ2hnazI0LVZNTEdMUVVTMllia1ExZ2R3SlU1Zl9zR0tFTzFGLWNkRHROUi04RThxN19sdjdyNHUzOW1GSDRfMy1xS0hEZkVwclFZRU0tV21qUUJvMUEyOWZhQk13YzVV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Ticker News",
+        "n_sources": 2,
+        "lead_ts": 1798067716
+      },
+      {
+        "title": "Eagles RB Saquon Barkley placed on injured reserve, ending his 2026 season - The Athletic - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHJmSzFLQ095VkYzeUNzSzB0V0NuRjNiZk8wVXRIek1iM0hDWnIwMVpnWXAwOE5CRnJoeWpKdndDSmdMT0xCTlBnNEp3SjUtMXd6Rl94RUwyUHdDNUZZSFdVNWxfSTlnY3d5VHluUGRhamJOa2tlODQ0d3R0TlU1M3pnR0R5bF9vX2t2SnVqYWE3UU1rcTZLazVmcw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 2,
+        "lead_ts": 1798065129
+      },
+      {
+        "title": "Wall Street gains, oil dips after US inflation report - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 2,
+        "lead_ts": 1798062218
+      }
+    ],
+    "sports": [
+      {
+        "title": "How the Protect College Sports Act Could Reshape Coach Contracts - Front Office Sports",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1p6X1BsaG4tRzFUeENYSlNwbGt2Z2dMYzFEcnppSmdDQmp5R3RoU0QzSkVGc1VSVlZWTUtRcUNLRkh5RlpRUUYxTzdOR0RkWklvVDFKb0lUa05iaU8wOTM5ZHlzb1hiejFhbGNHdFBxY25tempKbW0yeVFQVWtrNUpNVQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Front Office",
+        "n_sources": 3,
+        "lead_ts": 1798065009
+      },
+      {
+        "title": "Funniest College Football Player Names of 2026: 15 All-Name Team Picks, Ranked - 93.5 / 107.5 The Fan",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xbmlYeDkxblh5cnZDUFJGMzg3QnphZUtqSE12LTRuR1AxX29NWjVGVVJwWFlPSlVmNTBYdkVFbDJ0LW4yei03V1ZfbjZpVVgzanF5Unh3YmljQnZvZjhQYWdxQW5RdzhzMUFNc2RrMWQ0cEtFT1p0eE5LWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "93.5 / 107.5 The Fan",
+        "n_sources": 2,
+        "lead_ts": 1798065563
+      },
+      {
+        "title": "Six Broncos named among NFL's best at specific skills in ESPN rankings \u2013 Denver Sports - Denver Sports 104.3 The Fan",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmFQRzJGLU5yZEVINUlESENHTUUzcmdXeWpYWmZneTNCUGVwSExoVEVfVWxpT2Q5bHFwRTRqWmYyc1lpNEo0Ml9EeXVmVWx0Rzlaa0t6c1BLblB0NEtyTFJnSXBxX3hGdm1vcG91TEFTUVd5NWhmZHNPejhVYWNiemxXTmtndmFLdXl3QVpsaUxYUnpUWGdVa0lDZ3hLUTlYdklMUEFRV2ctZUkyX2hkZm5jdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Denver Sports 104.3 The Fan",
+        "n_sources": 2,
+        "lead_ts": 1798064756
+      },
+      {
+        "title": "Are there any NFL games on Christmas Eve? Holiday schedule for Week 16 - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFRtSUpoWWhDb2Q4ZktPS0xfb1ZuVkpWY3V2ME1MWFk0c0lybWN1cEpYY2owbW1VM2xZaFRiS3VpR2s5c3E3Mi11LVVRVlRQMHliOWs1YkJrdW9WOUJaRHFUYUdHSnZ4UTJMeUJMLWY5UFM1VU1zZ28yNFlyY2syWTJrbkhTYmxHOW0xRmZtX1JkMTZ3eG9veU1CTEhRYnEzUkxRMnQxS3RuQTh4MWJHMEh3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "USA Today",
+        "n_sources": 2,
+        "lead_ts": 1798023900
+      }
+    ],
+    "culture": [
+      {
+        "title": "Meryl Streep Remembers Her \u2018Bridges Of Madison County\u2019 Co-Star & Director Clint Eastwood As \u201cSingularly American Giant\u201d - Deadline",
+        "link": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 4,
+        "lead_ts": 1798062312
+      },
+      {
+        "title": "Clint Eastwood Was the Rare Hollywood Bipartisan \u2014 Until He Wasn\u2019t - The Hollywood Reporter",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTMtMmc5SGQwalNXRHlNVTNzb0V5UGUwckdhRWlKWlRhQnJ0SGVUclIxZlFPWHpHTFk5eWNEX2ZFeHI1NHJid3QxTjJmUHdBVldPOWU0RnM0cTFWS1lQZmI1ZEtUWE1ieFZNbVlFNFJtV0p1blVabC1GMEplNVI4UnJtYkpWZWxQMUk0STYyMEFwbkZjUGRobjBzZU9pZHpUMk1HbnhWVTYyYVlDOW00RHlOV0dSQlhGc0Y2Rkpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 3,
+        "lead_ts": 1798066109
+      },
+      {
+        "title": "Clint Eastwood\u2019s Cause of Death Revealed - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFBwb1JUR2JGVmFvWW5PeFVDcW9VMENldndNT0lSeXozOVhDZlhGOFRhUUlrb1hiSDFrMW1wdU52SzEwaVJhMGpNMERlTk1Sa2lKM0hFY1dwazhRdXJZaVVGVG8tRUFrX0ZvdE1sOG1yVVMxYmxsZTRxbVdwYWc2bm9jdUc5OFBqSmVzRGJOX1phR21Qdk1kMEdtazczSVJNM1FFWkxRWmhzYlBjcVhzSk5zbTlWd3pfRWlMUi1ob1Y?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 3,
+        "lead_ts": 1798057986
+      },
+      {
+        "title": "Taylor Sheridan is a Hollywood staple, creating some of Paramount's most popular shows, but you won't catch him at a premiere in that town. \n\nRead more below. - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVlyRUxmMmlnemtOLXVyUnpBQUF1d2ppa2hhZHk1YVgyXzZReVVxWkhoRTlVWnhySVVFOEFZUG5VRWpKUUVQS3hyY0FCeDVrNmRLMkRjSTJKNzc1RlBOaUVzNTlFRjJSMmhaQVlma0JMeHlRMnY1TTFyOFMwblhGRlJVdWJvQXZpOWY0TlBNTGJhM0NYUWc0emZnS0c2N2hkTGZwNkFxLXE4d1FHNHdfdDlFOGxzZzgyXzVuczV5czZtS05LUnptVU9XeVgtbFZybEhDSA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Facebook",
+        "n_sources": 2,
+        "lead_ts": 1798070463
+      },
+      {
+        "title": "Feeling Lucky: Clint Eastwood\u2019s Life in 15 Movie Quotes - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3ZONjVuUGdOcXFHYmU4R1BHTTltU29vLUdRNTViVGFrUE5PblllN3JCSUdkSVBHYmFUNlQ5UW1abWdxY25PdXYweFV5Z3FNNTNlSDFwYkpIbHRZWTYta185MkZMOWQwaGpLWTllNnVUSDJ1YlBibzdZeTVWeUx4cVhfSWJDcGFDSUVYZ3EwQWZiTC04NFBqclBnSGp2aUM0a2hiUjVwX1ZzSl9fX1NuczFMeTkxOFRUZmo5WlV3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1798061617
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Clint Eastwood: A Life in Pictures - New York Times",
@@ -258,267 +498,6 @@
         "source": "Guardian",
         "n_sources": 18,
         "lead_ts": 1798026554
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time - The Straits Times",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkU0VHptWDV3R25ucENVZ1A4ZjZBQzJUelVHQWdndUpfaEp6QUkyNEpxdDFjc3V2d0ExaDltMTd6MnkzTmc5RnhwMDdVZF92bW9sSFU4emRDcG5TQ1BDUlJ0S0JsM2ZyX3czcGZYbGl6NGhLcGNRWVBDV2RvZXctal9yaEVqM1prVjk1M3EyZ2pib1Zya3EtMVBqSUNIVGFvVHRIMG5SbTlxZnZvTGdJbUVEZ3hCUEpjNTJOTkc5dDh2ZjBF?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Straits Times",
-        "n_sources": 24,
-        "lead_ts": 1797940800
-      },
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 24,
-        "lead_ts": 1797939750
-      },
-      {
-        "title": "Trump administration \u2018places profits over national interests\u2019, says Democrat after House votes to limit AI chip exports \u2013 US politics live - The Guardian",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 21,
-        "lead_ts": 1797941400
-      },
-      {
-        "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 21,
-        "lead_ts": 1797937778
-      },
-      {
-        "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 19,
-        "lead_ts": 1797944977
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 18,
-        "lead_ts": 1797950313
-      },
-      {
-        "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 10,
-        "lead_ts": 1797950331
-      },
-      {
-        "title": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc3ZoMTZXQ1NvNFdBNGNacE45MXhOUWFZUlMweFA0X0kyTE9Ia2xLQ2Y1V0RSZUR6UWFZSTViRWx6RGhQUzB5aWw0bVdXWFktSlZyWEVRQ2NHNWVVeEJuak81bWVsNWVNYUNtSEZGaVQ2T0pOY002Qjgxb3hYb1VpeElaM0gxU0RIRDJfVWhQOG44cmdXUTA2aHBCTzlCcEkyaXhkeHVJQXB2NUVlRkUxMVc3TU5VMk4zUmZhLTNNTHRzQVRHdUIxY0tWUUVXaE05TUMxSUpR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 8,
-        "lead_ts": 1797949477
-      },
-      {
-        "title": "4 vessel attacks reported in Gulf region since killing of 3 Iranians in Iraq - Anadolu Ajans\u0131",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX2xKR1RCSXpiZzhwS0dwemRXckdOVnN3OVhYcU0zQVRVajhraGV0QUpGUmV4UjloTUJWdlZXWUtKMWdlc3Y1Y2JqUjBMblc4S1FYWEtQUDE0a25VNkdiSUZOcmRSaWJFczJFUFlhM0xQZ2hjUGFMU3VCZkVscDh6dGFTa1FWaVRQTXFuYVRteFVuTHlOcUlNUlNXVS03SHVMZWRWRXZkekJQWFZ4QlFTX2ZQZkNxRFJhTXlJZGRR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Anadolu Ajans\u0131",
-        "n_sources": 8,
-        "lead_ts": 1797948128
-      },
-      {
-        "title": "Iran condemns 'US attack' in Iraq that killed three Iranians - Al-Monitor",
-        "link": "https://www.al-monitor.com/originals/2026/12/iran-condemns-us-attack-iraq-killed-three-iranians?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al-Monitor",
-        "n_sources": 8,
-        "lead_ts": 1797936391
-      }
-    ],
-    "world": [
-      {
-        "title": "China and EU criticise US move to restrict AI chip exports - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 22,
-        "lead_ts": 1797948269
-      },
-      {
-        "title": "Congress passes sweeping measures to keep AI chips out of China - CBS News",
-        "link": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 17,
-        "lead_ts": 1797948955
-      },
-      {
-        "title": "China calls new U.S. chip export restrictions \u2018egregious\u2019 - The Hindu",
-        "link": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 17,
-        "lead_ts": 1797921988
-      },
-      {
-        "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump\u2019s support for measure uncertain \u2013 live - The Guardian",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 17,
-        "lead_ts": 1797898976
-      },
-      {
-        "title": "Chip stocks fall on US bill to tighten China exports - CNA",
-        "link": "https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 11,
-        "lead_ts": 1797966758
-      }
-    ],
-    "tech": [
-      {
-        "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 11,
-        "lead_ts": 1797974419
-      },
-      {
-        "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 6,
-        "lead_ts": 1797869193
-      },
-      {
-        "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 5,
-        "lead_ts": 1797974444
-      },
-      {
-        "title": "OpenAI Voyager Opens GPT-Ada Model to Select Firms and May Take Share of Their Revenue - Tech Times",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYzctZjJ3emc3WVNyWDF2XzhUdGRQMUlnRklnSHNnbVkySHdTNWE0M2wwM2d6SUtzcEstNkVKS0JkS0FteW1MWVRMeXU2M3l0bkViUE9lS183ZFFfSjEyRV94QXBHWmFKVDUyc2V4ZnpnY1dxTHgwYU9HYnRybFlMWUhUMGwxRlhXRzJoeTg4dGZsSlE0YlVvczJkT2FmMGJnTFNhcDlZS3ZUUmQxR2FSdU5mdDhWWkdnR255dUh0RWRXY3czeVRYcTc0RQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Tech Times",
-        "n_sources": 5,
-        "lead_ts": 1797924046
-      },
-      {
-        "title": "SpaceX Successfully Snags Starship in First \u2018Double Catch\u2019 Landing - New York Times",
-        "link": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 4,
-        "lead_ts": 1797970775
-      }
-    ],
-    "business": [
-      {
-        "title": "U.S. House approves legislation to tighten AI export controls - CBC News",
-        "link": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBC News",
-        "n_sources": 17,
-        "lead_ts": 1797907442
-      },
-      {
-        "title": "ASML shares fall around 3% after House passes bill tightening AI export controls - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 16,
-        "lead_ts": 1797927215
-      },
-      {
-        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkFlU0FKbVVobi1FY0pwOW01dnU0OURwVWNxMzlGandBYVdPRlZVWUdPRG5sR3h2R3dZU0o1TGlHOVhVN0V5NWZFOE9IU2NTTUVLeGNwdWNSTEtINnVDTVM2SnlxQnJuRkFobm9nZ2dyWXpra2NZcTR2X2lKVW1Td2dGUm96SnVXU29UMmhBZUtmMmxIaUVrekVJdVJsbFVkdnNGY0Z0dUNsa2dqQkE3N24taFBmdEZGVjhRbjlzcXR5Z1VmLTkwSkxpWlh0Zw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 14,
-        "lead_ts": 1797906696
-      },
-      {
-        "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill - CNBC",
-        "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 12,
-        "lead_ts": 1797977700
-      },
-      {
-        "title": "How AI chip curbs led to the Export Controls Modernization Act - qz.com",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05djVnSjUxLTZxN0FWVklScDN4Q3RxUlR6a05Xd2E4QjFUNUl2MlVZREwxTmNiRkNaOVpKajVGRHk4RUpCamxERGpQMVJVS3Nqd0xnU0FHdnU0NUNid3VzVGQxQ0ZpaUM2WDNaOHdEVFF3MUdySHNEUXd0ZHg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "qz.com",
-        "n_sources": 11,
-        "lead_ts": 1797976873
-      }
-    ],
-    "sports": [
-      {
-        "title": "NBA arrival seals Las Vegas as new sports capital - Yahoo Sports",
-        "link": "https://sports.yahoo.com/sports-business/articles/nba-arrival-seals-las-vegas-233821397.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 11,
-        "lead_ts": 1797982701
-      },
-      {
-        "title": "NBA approves new franchise in Las Vegas - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nba/articles/nba-approves-franchise-las-vegas-235225797.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 10,
-        "lead_ts": 1797983545
-      },
-      {
-        "title": "Las Vegas NBA Expansion Team Awarded to Nancy and Bill Laurie, Details Revealed Amid Seattle Rumors - Bleacher Report",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYlBhT3h5aVhaOU5jRWFOSW01V1ZjaVU2bnc0MmVrbG1zYkgzQjNNVkFDTVQxYUxiUnVGVXdlMXlsYmhkaUxta2p1SHlyM2hsSGpBREo3Nzl0NkVBaXotUmxvNERPdm1JMUVaX0dDdGktLW1CeERUSF93MWsyV1hLeEI3QjlCTEp4ZGxnSV9zRjgtTmxVZHZDWndRcVNHcUZYT1FQNnlSZkdwVElnbFZKVzBjeFdxcEsweTk3TDRId0wxMXRtRzdKRVRrMUk2czJlWGY4VnNWYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "B/R",
-        "n_sources": 8,
-        "lead_ts": 1797981035
-      },
-      {
-        "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season - CBC News",
-        "link": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBC News",
-        "n_sources": 7,
-        "lead_ts": 1797981587
-      },
-      {
-        "title": "Billionaire Walmart Heiress Nancy Walton Secures Las Vegas NBA Team For $13 Billion - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nba/articles/billionaire-walmart-heiress-nancy-walton-154716933.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 6,
-        "lead_ts": 1797980108
-      }
-    ],
-    "culture": [
-      {
-        "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 8,
-        "lead_ts": 1797959910
-      },
-      {
-        "title": "\u2018The Legend Of Zelda\u2019 movie gets its first trailer: \u201cEvery story starts from here\u201d - NME",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBGOVE2VU9PcnN5cVlNbmVRZ2xXb3VzZkhrVmVpR0tKQUVycUFTUHFpbEdMR0xJcWJTczlubndBMmpXODd5aW9JWjh1N1ZJaUJXUlFTOE9fMFpiXzk4SVhLUllxREN2V1lUd1E0YlA0RFBPX3RKTVNyOFVfbzA0UmQxeExOQmFNSXBVSm9yWkV3WUlGd3ZtUHNnLTI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NME",
-        "n_sources": 7,
-        "lead_ts": 1797953625
-      },
-      {
-        "title": "\u2018Avengers: Doomsday\u2019 Surpasses $1 Billion at the Global Box Office in Just Six Days - The Walt Disney Company",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDZGQnJjRGdfTWhqWkpucExGcURlVWh3QlpYTG5jTjRXVWFNbmduZ195SDVpR3VmQWk2TFRuRW4tZC05QjkzX0FlNEF5WnplZ194bVYwNjJwYmRkRDl4SEQ3aDFCNFVrSTFfRFpoY2dEcWYyVVhGQUtIc0NmYmRuNUNqdFM3YkdmWkJ6VjRiQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Walt Disney Company",
-        "n_sources": 5,
-        "lead_ts": 1797973487
-      },
-      {
-        "title": "\u2018The Legend Of Zelda\u2019: Nintendo Sets First Trailer & Reveals Additional Cast Including Sam Neill & Simon Helberg - Deadline",
-        "link": "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 5,
-        "lead_ts": 1797953102
-      },
-      {
-        "title": "The Legend of Zelda Makes Its Live-Action Debut in First Trailer: Watch - Consequence of Sound",
-        "link": "https://consequence.net/2026/12/legend-of-zelda-trailer-movie-watch/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CoS",
-        "n_sources": 5,
-        "lead_ts": 1797949691
       }
     ]
   }
