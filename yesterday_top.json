@@ -10,6 +10,13 @@
         "lead_ts": 1798072120
       },
       {
+        "title": "Clint Eastwood Was Hollywood\u2019s Most Economical Director - The Hollywood Reporter",
+        "link": "https://www.hollywoodreporter.com/movies/movie-features/clint-eastwood-was-hollywood-most-economical-director-1236783573/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 9,
+        "lead_ts": 1798073876
+      },
+      {
         "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed - New York Times",
         "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "NYT",
@@ -20,22 +27,15 @@
         "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage - CBS News",
         "link": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "CBS News",
-        "n_sources": 6,
+        "n_sources": 7,
         "lead_ts": 1798071929
       },
       {
-        "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
+        "title": "US and China extend trade truce by six months, freezing tariffs until July - France 24",
+        "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "France 24",
         "n_sources": 6,
-        "lead_ts": 1798071434
-      },
-      {
-        "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules - The Hollywood Reporter",
-        "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "THR",
-        "n_sources": 6,
-        "lead_ts": 1798069380
+        "lead_ts": 1798073649
       }
     ],
     "mideast": [
@@ -84,6 +84,13 @@
         "lead_ts": 1798070428
       },
       {
+        "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use - The Japan Times",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Japan Times",
+        "n_sources": 7,
+        "lead_ts": 1798073820
+      },
+      {
         "title": "Russian missiles slam Ukraine before Christmas ceasefire - CBS News",
         "link": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "CBS News",
@@ -103,16 +110,16 @@
         "source": "NHK\u30cb\u30e5\u30fc\u30b9",
         "n_sources": 4,
         "lead_ts": 1798070470
-      },
-      {
-        "title": "Kenya declares end of Ebola outbreak after 42-day countdown - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 3,
-        "lead_ts": 1798028635
       }
     ],
     "tech": [
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says - BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BBC",
+        "n_sources": 3,
+        "lead_ts": 1798029377
+      },
       {
         "title": "AI agents could soon operate lab gear and factory robots across brands - TechRadar",
         "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNeEEyN0RDY3lNM2c1RnJIOUJldDFjT09rV1NCV1FuSWVJVGp2M1BaM2F0OGlNS0tFNG9GcTMzdUNleFM1bzBkakpNbzROM1BCbnlHWTFiaG53NEQ5NjJ4LU8wRVpZd25ySjEzdTNhR0ViWV91SndISzdVRmNoLUNIaWlLNjFEQ1YwTTh4aTlOdGd4bngwQl9STjQ3SHB1VUM1VzJqdmwzU3E0bjN6dlVxdVp4dUJMRjN6OGNKWXpqQ3ZCbkRwMTd6V1F4WW9kY09tRlNsNzdCU3BLWnh3X0ttTTRFelZNTEFNcGVxM3dLUXVUbTNBV05kd3pjT2RfZTNpcmo3Zkd2Y2V4SXZZOTZqNlZlZmMyMU1GbmstUmZTYU1qSk1BSU9vMF9sdVVySUVzN3J1X0Q5NmlIMllPMEljX1FFRXpOZ09VY2h1WA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -140,13 +147,6 @@
         "source": "The Hill",
         "n_sources": 2,
         "lead_ts": 1798062660
-      },
-      {
-        "title": "Anthropic's internal AI agents could cheat safety controls, report says - BBC",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 2,
-        "lead_ts": 1798029377
       }
     ],
     "business": [
@@ -172,18 +172,18 @@
         "lead_ts": 1798070112
       },
       {
+        "title": "NYSE and Nasdaq close early on Dec. 24 and shut for Christmas Day - qz.com",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzcxQVRkdWIzNk5wQk5rbTJnUEZFRE54bURBbnp4ek9FVk9jMjVNM3dDUnJNUTZNZjFfVWVIRWpYV2FTV3JSbzN5c0x3RXVFang2RTh1MVVOdkp1ZGRqVkNVY2Y3M0VJellNZm90OW1rLWZpdlg3UHZyRldvVy1yRU9rdXlBbWlGNHA0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "qz.com",
+        "n_sources": 2,
+        "lead_ts": 1798072288
+      },
+      {
         "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Reuters",
         "n_sources": 2,
         "lead_ts": 1798069188
-      },
-      {
-        "title": "Chip shares lift Wall Street before Christmas - Ticker News",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92MGstZGpOUjBlSDU4YXFiZ2hnazI0LVZNTEdMUVVTMllia1ExZ2R3SlU1Zl9zR0tFTzFGLWNkRHROUi04RThxN19sdjdyNHUzOW1GSDRfMy1xS0hEZkVwclFZRU0tV21qUUJvMUEyOWZhQk13YzVV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Ticker News",
-        "n_sources": 2,
-        "lead_ts": 1798067716
       }
     ],
     "sports": [
@@ -202,6 +202,13 @@
         "lead_ts": 1798065009
       },
       {
+        "title": "49ers WR injury updates: Evans and Samuel miss practice, Stribling out vs. Chiefs - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nfl/articles/49ers-wr-injury-updates-evans-005655555.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1798073815
+      },
+      {
         "title": "Rams WR Davante Adams ruled out for Seahawks showdown. He'll miss his 9th straight game - Yahoo Sports",
         "link": "https://sports.yahoo.com/nfl/articles/rams-wr-davante-adams-ruled-000931531.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Yahoo Sports",
@@ -209,18 +216,11 @@
         "lead_ts": 1798070971
       },
       {
-        "title": "Funniest College Football Player Names of 2026: 15 All-Name Team Picks, Ranked - 93.5 / 107.5 The Fan",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xbmlYeDkxblh5cnZDUFJGMzg3QnphZUtqSE12LTRuR1AxX29NWjVGVVJwWFlPSlVmNTBYdkVFbDJ0LW4yei03V1ZfbjZpVVgzanF5Unh3YmljQnZvZjhQYWdxQW5RdzhzMUFNc2RrMWQ0cEtFT1p0eE5LWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "93.5 / 107.5 The Fan",
+        "title": "2026-27 college football bowl game schedule, scores, TV channels, times - NCAA.com",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3JTZ1c5enUyMmpFYzVRZjRROEZVTURKVDRlcW9xclFSTF84cVVMVDNuc1oycmZkeG11NEN4NXVpXzdzRE9reXhFbjVrYkJhbzdmSlc1UWlxbFprOEhpelcxNU5WdnVoSXI0aHdiMkxfcWlqX2tQeVdmZkhHdi1Lbzc2b1RxOUU5WDdvc1hkTTFNc2JQNnRTNjhxbXdlQ0JQZVV4RmZYQjlpMUFoZGRWWllVdXc3TnlBSzJLMkFUVdIBxAFBVV95cUxQUW02bEdvcW14NWdNWnhMZGNreUFaTU9qaVA4a1c5bUVDUno5RGoyUUNrdXUyTGkzd0tTRGdjamIzWlpxeUhUOEVuR3ptSUxPN05lR2ZxYzUwT2hOUVVFUEhyeWF0WnVnQi1kaWg2em91bGpKUUcwb3BnbTk3Unp2Qk1QLVc1bXU0Vm5nLWpueEgzajAtZGpSWC1INDc3Uy1NRExRY2FyMFRCbUMzbGFRWGlWMzNzdFpfeEFTZmlvVHdXdE1L?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NCAA",
         "n_sources": 2,
-        "lead_ts": 1798065563
-      },
-      {
-        "title": "Six Broncos named among NFL's best at specific skills in ESPN rankings \u2013 Denver Sports - Denver Sports 104.3 The Fan",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmFQRzJGLU5yZEVINUlESENHTUUzcmdXeWpYWmZneTNCUGVwSExoVEVfVWxpT2Q5bHFwRTRqWmYyc1lpNEo0Ml9EeXVmVWx0Rzlaa0t6c1BLblB0NEtyTFJnSXBxX3hGdm1vcG91TEFTUVd5NWhmZHNPejhVYWNiemxXTmtndmFLdXl3QVpsaUxYUnpUWGdVa0lDZ3hLUTlYdklMUEFRV2ctZUkyX2hkZm5jdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Denver Sports 104.3 The Fan",
-        "n_sources": 2,
-        "lead_ts": 1798064756
+        "lead_ts": 1798070449
       }
     ],
     "culture": [
