@@ -1768,8 +1768,8 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 426,
-    "last_fail": 1798092354
+    "fails": 427,
+    "last_fail": 1798096856
   },
   "https://www.france24.com/en/sport/rss": {
     "fails": 0,
@@ -1986,5 +1986,9 @@
   "https://news.google.com/rss/search?q=%222026%22%20OR%20%22live%20score%22%20OR%20%22nfl%20week%22%20OR%20%22nfl%20inactives%22%20OR%20%22and%20stats%22%20OR%20%22score%20and%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 1,
     "last_fail": 1797831079
+  },
+  "https://news.google.com/rss/search?q=%222026%22%20OR%20%22taylor%20sheridan%22%20OR%20%22new%20york%22%20OR%20%22clint%20eastwood%22%20OR%20%22clint%20eastwood%E2%80%99s%22%20OR%20%22russo%20brothers%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en": {
+    "fails": 1,
+    "last_fail": 1798096856
   }
 }
