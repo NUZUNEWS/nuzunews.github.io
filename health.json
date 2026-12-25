@@ -1,18 +1,16 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-25T22:20:35Z",
- "build_seconds": 14.8,
+ "built_utc": "2026-12-25T22:35:35Z",
+ "build_seconds": 14.6,
  "feeds": {
   "total": 460,
   "ok": 446,
   "empty": 13,
-  "failed": 1,
-  "skipped": 0,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
@@ -22,33 +20,33 @@
   },
   "mideast": {
    "items": 97,
-   "clusters": 82,
-   "multi_outlet": 9
-  },
-  "world": {
-   "items": 101,
-   "clusters": 79,
+   "clusters": 83,
    "multi_outlet": 8
   },
+  "world": {
+   "items": 100,
+   "clusters": 80,
+   "multi_outlet": 6
+  },
   "tech": {
-   "items": 89,
-   "clusters": 86,
-   "multi_outlet": 2
+   "items": 88,
+   "clusters": 83,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 87,
+   "items": 84,
    "clusters": 83,
-   "multi_outlet": 3
+   "multi_outlet": 1
   },
   "sports": {
    "items": 100,
-   "clusters": 79,
-   "multi_outlet": 15
+   "clusters": 76,
+   "multi_outlet": 14
   },
   "culture": {
-   "items": 94,
-   "clusters": 77,
-   "multi_outlet": 10
+   "items": 95,
+   "clusters": 79,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -59,25 +57,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 9,
-   "US": 7,
-   "Middle East": 4
+   "World": 8,
+   "US": 9,
+   "Middle East": 3
   }
  },
- "stories_folded": 37,
- "links_direct_pct": 25.1,
+ "stories_folded": 43,
+ "links_direct_pct": 26.2,
  "promo_filtered": {
-  "how to watch": 10,
-  "betting picks": 18,
-  "no headline": 23,
-  "puzzle answers": 3,
-  "promo publisher": 3,
+  "how to watch": 20,
   "shopping": 12,
-  "fantasy advice": 4,
+  "promo publisher": 2,
+  "not an article": 26,
   "horoscope": 1,
+  "no headline": 24,
+  "fantasy advice": 3,
+  "promo code": 8,
+  "betting picks": 17,
+  "stock tips": 7,
   "sponsored": 1,
-  "not an article": 77,
-  "stock tips": 5,
-  "promo code": 9
+  "puzzle answers": 3
  }
 }
