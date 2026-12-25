@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-25T06:24:45Z",
- "build_seconds": 23.1,
+ "built_utc": "2026-12-25T07:17:33Z",
+ "build_seconds": 33.1,
  "feeds": {
   "total": 459,
-  "ok": 449,
-  "empty": 9,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 448,
+  "empty": 10,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
    "items": 107,
-   "clusters": 84,
-   "multi_outlet": 11
+   "clusters": 82,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 90,
-   "clusters": 81,
-   "multi_outlet": 8
+   "items": 91,
+   "clusters": 84,
+   "multi_outlet": 7
   },
   "world": {
-   "items": 97,
+   "items": 98,
    "clusters": 84,
    "multi_outlet": 7
   },
   "tech": {
-   "items": 88,
-   "clusters": 82,
-   "multi_outlet": 5
+   "items": 102,
+   "clusters": 85,
+   "multi_outlet": 6
   },
   "business": {
-   "items": 102,
-   "clusters": 83,
-   "multi_outlet": 8
+   "items": 88,
+   "clusters": 80,
+   "multi_outlet": 7
   },
   "sports": {
-   "items": 101,
-   "clusters": 88,
-   "multi_outlet": 10
+   "items": 100,
+   "clusters": 90,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 99,
+   "items": 100,
    "clusters": 93,
-   "multi_outlet": 6
+   "multi_outlet": 7
   }
  },
  "video_tiles": {
@@ -60,24 +62,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "Business": 4,
-   "World": 8,
-   "US": 5,
-   "Middle East": 3
+   "US": 4,
+   "World": 10,
+   "Business": 1,
+   "Middle East": 5
   }
  },
- "stories_folded": 33,
- "links_direct_pct": 24.9,
+ "stories_folded": 27,
+ "links_direct_pct": 24.5,
  "promo_filtered": {
+  "no headline": 23,
   "shopping": 12,
-  "betting picks": 9,
-  "no headline": 19,
-  "how to watch": 12,
-  "not an article": 51,
+  "betting picks": 10,
+  "promo publisher": 4,
+  "how to watch": 14,
+  "not an article": 89,
   "fantasy advice": 3,
-  "puzzle answers": 2,
-  "promo publisher": 3,
-  "stock tips": 1,
-  "promo code": 3
+  "promo code": 3,
+  "puzzle answers": 2
  }
 }
