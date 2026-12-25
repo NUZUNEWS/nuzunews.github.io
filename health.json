@@ -1,52 +1,56 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-25T08:17:24Z",
- "build_seconds": 24.5,
+ "built_utc": "2026-12-25T08:32:23Z",
+ "build_seconds": 23.9,
  "feeds": {
   "total": 460,
-  "ok": 449,
-  "empty": 10,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 448,
+  "empty": 9,
+  "failed": 3,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Council on Foreign Relations",
+   "Quanta Magazine",
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 106,
-   "clusters": 84,
+   "items": 111,
+   "clusters": 87,
    "multi_outlet": 7
   },
   "mideast": {
-   "items": 94,
-   "clusters": 85,
-   "multi_outlet": 7
+   "items": 93,
+   "clusters": 87,
+   "multi_outlet": 5
   },
   "world": {
-   "items": 98,
-   "clusters": 85,
+   "items": 97,
+   "clusters": 88,
    "multi_outlet": 4
   },
   "tech": {
-   "items": 97,
-   "clusters": 80,
-   "multi_outlet": 7
+   "items": 94,
+   "clusters": 81,
+   "multi_outlet": 6
   },
   "business": {
-   "items": 85,
-   "clusters": 79,
-   "multi_outlet": 5
+   "items": 86,
+   "clusters": 81,
+   "multi_outlet": 4
   },
   "sports": {
    "items": 100,
-   "clusters": 92,
-   "multi_outlet": 6
+   "clusters": 95,
+   "multi_outlet": 3
   },
   "culture": {
    "items": 99,
-   "clusters": 90,
-   "multi_outlet": 7
+   "clusters": 89,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -60,23 +64,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 3,
+   "US": 5,
    "World": 10,
-   "Middle East": 4,
-   "Business": 3
+   "Business": 3,
+   "Middle East": 2
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 23.6,
+ "stories_folded": 32,
+ "links_direct_pct": 23.1,
  "promo_filtered": {
-  "no headline": 24,
-  "not an article": 25,
-  "shopping": 12,
+  "shopping": 13,
   "betting picks": 11,
-  "how to watch": 15,
+  "not an article": 25,
+  "no headline": 25,
   "promo code": 3,
-  "fantasy advice": 3,
+  "how to watch": 12,
   "promo publisher": 3,
+  "fantasy advice": 3,
   "puzzle answers": 2
  }
 }
