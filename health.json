@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-25T04:39:44Z",
- "build_seconds": 22.0,
+ "built_utc": "2026-12-25T04:54:46Z",
+ "build_seconds": 24.2,
  "feeds": {
   "total": 459,
-  "ok": 450,
-  "empty": 8,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 449,
+  "empty": 9,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 122,
-   "clusters": 81,
-   "multi_outlet": 14
+   "items": 127,
+   "clusters": 85,
+   "multi_outlet": 13
   },
   "mideast": {
-   "items": 94,
-   "clusters": 81,
-   "multi_outlet": 10
+   "items": 91,
+   "clusters": 83,
+   "multi_outlet": 7
   },
   "world": {
-   "items": 82,
-   "clusters": 79,
-   "multi_outlet": 3
+   "items": 84,
+   "clusters": 80,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 89,
+   "items": 90,
    "clusters": 85,
    "multi_outlet": 3
   },
   "business": {
-   "items": 90,
-   "clusters": 82,
+   "items": 87,
+   "clusters": 80,
    "multi_outlet": 6
   },
   "sports": {
-   "items": 99,
-   "clusters": 84,
-   "multi_outlet": 13
+   "items": 100,
+   "clusters": 86,
+   "multi_outlet": 12
   },
   "culture": {
-   "items": 97,
-   "clusters": 90,
-   "multi_outlet": 7
+   "items": 100,
+   "clusters": 91,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -60,23 +62,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 10,
+   "US": 7,
+   "World": 8,
    "Middle East": 4,
-   "World": 4,
-   "Business": 2
+   "Business": 1
   }
  },
- "stories_folded": 45,
- "links_direct_pct": 22.3,
+ "stories_folded": 42,
+ "links_direct_pct": 22.7,
  "promo_filtered": {
-  "shopping": 13,
+  "shopping": 12,
+  "not an article": 25,
   "betting picks": 11,
-  "how to watch": 8,
-  "no headline": 24,
-  "not an article": 54,
+  "no headline": 26,
   "promo publisher": 3,
   "puzzle answers": 3,
-  "promo code": 3,
-  "fantasy advice": 8
+  "fantasy advice": 8,
+  "how to watch": 8,
+  "promo code": 3
  }
 }
