@@ -1,11 +1,11 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-25T23:05:34Z",
- "build_seconds": 14.3,
+ "built_utc": "2026-12-25T23:20:33Z",
+ "build_seconds": 13.5,
  "feeds": {
   "total": 460,
-  "ok": 447,
-  "empty": 12,
+  "ok": 446,
+  "empty": 13,
   "failed": 0,
   "skipped": 1,
   "direct_total": 140,
@@ -14,39 +14,39 @@
  },
  "sections": {
   "us": {
-   "items": 106,
-   "clusters": 90,
-   "multi_outlet": 12
+   "items": 102,
+   "clusters": 88,
+   "multi_outlet": 10
   },
   "mideast": {
    "items": 96,
    "clusters": 84,
-   "multi_outlet": 8
+   "multi_outlet": 9
   },
   "world": {
-   "items": 96,
-   "clusters": 80,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 81,
+   "multi_outlet": 10
   },
   "tech": {
-   "items": 92,
-   "clusters": 85,
+   "items": 90,
+   "clusters": 87,
    "multi_outlet": 3
   },
   "business": {
-   "items": 87,
+   "items": 88,
    "clusters": 84,
-   "multi_outlet": 2
+   "multi_outlet": 3
   },
   "sports": {
-   "items": 100,
-   "clusters": 77,
-   "multi_outlet": 10
+   "items": 99,
+   "clusters": 79,
+   "multi_outlet": 11
   },
   "culture": {
    "items": 96,
-   "clusters": 78,
-   "multi_outlet": 10
+   "clusters": 77,
+   "multi_outlet": 11
   }
  },
  "video_tiles": {
@@ -57,26 +57,26 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 7,
-   "US": 8,
-   "Middle East": 4,
-   "Business": 1
+   "World": 9,
+   "US": 7,
+   "Business": 1,
+   "Middle East": 3
   }
  },
  "stories_folded": 41,
- "links_direct_pct": 23.6,
+ "links_direct_pct": 22.7,
  "promo_filtered": {
-  "how to watch": 19,
-  "shopping": 12,
+  "how to watch": 22,
+  "shopping": 14,
   "sponsored": 1,
   "no headline": 23,
-  "not an article": 24,
-  "stock tips": 4,
-  "betting picks": 12,
-  "horoscope": 1,
-  "fantasy advice": 4,
-  "promo code": 6,
   "puzzle answers": 3,
-  "promo publisher": 1
+  "stock tips": 4,
+  "horoscope": 1,
+  "not an article": 24,
+  "betting picks": 13,
+  "fantasy advice": 4,
+  "promo publisher": 1,
+  "promo code": 7
  }
 }
