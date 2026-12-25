@@ -1,6 +1,246 @@
 {
-  "today_date": "2026-12-24",
+  "today_date": "2026-12-25",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Trump will sign chip export bill, but may seek to limit its reach - Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 13,
+        "lead_ts": 1798156627
+      },
+      {
+        "title": "Winter storm delays thousands of flights on Christmas Eve - NBC News",
+        "link": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 8,
+        "lead_ts": 1798155434
+      },
+      {
+        "title": "Marshall Football Celebrates Christmas Eve At 68 Ventures Bowl - Marshall University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXd6QUVGS1N2VlJibVBzZmdCblppLUo1RDdMTEhfc2pVY3B5a2RGQWtBbU5rNk11azZRQkstWlR0cTZhWHhzVnZCQ0xmUGtJUDNNaDJCNm9yOVNRRk8xcnFUZFlMZldQOVREUVNZWXl6eW5VSDZfbm1DekZJNUVFRXZNVVBRaUYzWmlrSEstLURXT1dKWHZ3OHFqa2NtSE5t?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Marshall University Athletics",
+        "n_sources": 4,
+        "lead_ts": 1798156814
+      },
+      {
+        "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - RNZ",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXF1RTQ4MlBBaFJjMmxVU0c1SlZkSlBLV3JpM29PNUdnQlFIaWJvSjBEdl9YSjZpLTN6U3dWZFpYUUZxZ1U4ZzEwYkdxZ3BRUnFUcXMxVFY0UnYyQzNxU01KQjdUQlIwOWJpMVJudElqTkpQX1JpQTI5TFBYdmUtRUdiWHVrRlYwOG9OblZJZUUwNi1WTWhPWmdXUm10TVdsQUhWYUZwbGs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "RNZ",
+        "n_sources": 4,
+        "lead_ts": 1798155578
+      },
+      {
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 4,
+        "lead_ts": 1798149445
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Iraq says tanker attacks have caused more than $700 million in damage - Arab News",
+        "link": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Arab News",
+        "n_sources": 2,
+        "lead_ts": 1798155120
+      },
+      {
+        "title": "Israeli gunfire injures two Fatah officials in West Bank - Middle East Eye",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVoybXg3c3hQY296NXhTTnU2anJuSVJWRHlyWnN5X2Z1cjh2UDhibWJYREp0WjdFU254b0dHQ3FKQ3QzclJpeG1Rd3Z0T3VESndNY295MXhla19sY3g1U29hUk9jV3BZZ0NvclM3VXZMVDZMZWlScGxiQTlQQ190MEkwSkV3VlJCckpyMlNfMjFJdkM4RVVZY1QzREF2RmZ2d1hHUlo4QmUzUTRIc3h5Qm5UWnV2Q080Nnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ME Eye",
+        "n_sources": 2,
+        "lead_ts": 1798151280
+      },
+      {
+        "title": "Thirteen arrested in Jerusalem, police attempt to disperse crowd as anti-gov't protests rage - The Jerusalem Post",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Fa2NVX0tkUlVScXB1a3lZdWVySDBfdzhNXzBNdktxRjhGOERoQTcyR2liSVgzUFptc1RfWlJ5X00ycHA0cHFXVkJjXzV0bUVnV2Q1aTJ4a2NmaTdS?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Jerusalem Post",
+        "n_sources": 2,
+        "lead_ts": 1798149516
+      },
+      {
+        "title": "Eisenkot speaks to Schumer, thanks him for \u2018long-standing support of Israel\u2019 - The Times of Israel",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalNjeVJDelBMeVBQdDNWUldBNVgwbFVYTE9oX0pZT3RqbFVSTVNYeG5qY2E5VGlISzl4VHpGRmNPcWdTOTdURHRkd19UV0xGQWJQb0hOemprT3VwSC1HUDdsaXpVRzlPaHZLUWMzNjlkMjBnWnJmUEhfc3lmT0JlcEl6NkFDWlVFWUdFaU1Fdnh4Nm1oa2xOZXlaWE81d044ODZVb2pab0twRFltd3YwcTdXX3F0dmhFanE0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Times",
+        "n_sources": 2,
+        "lead_ts": 1798148332
+      },
+      {
+        "title": "Turkiye to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Arab News",
+        "link": "https://www.arabnews.com/world/turkiye-to-begin-transfer-of-russian-s-400s-to-indonesia-in-coming-hours-sources-say-3017711?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Arab News",
+        "n_sources": 2,
+        "lead_ts": 1798146991
+      }
+    ],
+    "world": [
+      {
+        "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS NewsHour",
+        "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "PBS",
+        "n_sources": 7,
+        "lead_ts": 1798156241
+      },
+      {
+        "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 3,
+        "lead_ts": 1798155697
+      },
+      {
+        "title": "China Extends US Trade Truce, Delaying Showdown Over Chip Curbs - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2tKMkhLYVhiUU1udmxvVGh5bXlYM1J5LWtaaDZXOGFfcWRUV09RQ1pZVktyMW9WRmdBYk9XaEtBcU5WZEtnVVhTa1FkakxMTEtJV1l4Q09nVkswWFNQSU4zU0ZET3JwY1ZHMlpWakt2aU03WEpoaG5rUU5acmRtZzBMaUJQVVFBLThCU1RyQ2dZYWVJRW9KSVQ3WFo3SHdnUktKMy1BeFJQWVg1UHByTWhEeEVWVFU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 2,
+        "lead_ts": 1798155533
+      },
+      {
+        "title": "Dutch Court Halts Meta Glasses Sales Over Privacy Risks - WeRSM",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nMkE5ejdRZXlQRTJSZzlyQmZPYVBhcDVzaFJfalFOSDVRTk5qRU8wdUgxZWRzRzRRVkZLekNnY0k1YjFqaGtYVl9iTGJqenlzSkxIbXlFSklXZDlZbUZDVmk0WU5jalc1N0VBSVcxYm5EWUprSk94cw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WeRSM",
+        "n_sources": 2,
+        "lead_ts": 1798155144
+      },
+      {
+        "title": "Could temporary ceasefires lead to lasting peace in Ukraine? - Al Jazeera",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 2,
+        "lead_ts": 1798143599
+      }
+    ],
+    "tech": [
+      {
+        "title": "OpenAI resuming internal use of AI model that planned wedding - The Hill",
+        "link": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hill",
+        "n_sources": 2,
+        "lead_ts": 1798153680
+      },
+      {
+        "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds - NPR",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NPR",
+        "n_sources": 2,
+        "lead_ts": 1798152110
+      },
+      {
+        "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WSJ",
+        "n_sources": 2,
+        "lead_ts": 1798148272
+      }
+    ],
+    "business": [
+      {
+        "title": "Wall Street Rallies as AI Jitters and Inflation Data Loom Over Markets - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QVA1OUdQSXhQZFJndTVQNFRGbUVFZW5oUUR1aUtteEVmaUtmODV1Unp3cEdJWjZISHBrVldFS3FrUzQ2TUlQLUtnR0FiTnNDUVhNX1JvUDd0VnBxcUpqZldydC1CNDhSTlg5NU9XTGVZbTFxb1E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "BigGo Finance",
+        "n_sources": 3,
+        "lead_ts": 1798141964
+      },
+      {
+        "title": "Santa tracker 2026: How to follow his Christmas Eve trip - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUENNMEFiMzNJd3NfOHZZckUtNmZUb1V4b1lPT1hQcGVnZGxIREFwWnljUVlXczRPYlp5NVYyNHo5UVlVMU9leVR0M0FsRklfd0N2VEF2SnhBV01XeG8ybG5LcHVtaURuMzRwYk8xOTRFNTM0TUZXM01yYXJfcktaUU5TNWprMGRMTjVLczFPNk9MMW1xNXY2WmRPZXFSc1Nub2htckFvdVpMS01PMU1WTWFNZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "USA Today",
+        "n_sources": 2,
+        "lead_ts": 1798143540
+      },
+      {
+        "title": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more - Fast Company",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazdkSDFUNXhCcV92OWhIRVVZdWxCOFFPWnRfVHFwbkZJYV9neWZrdmhpVjFsTW5wcms4aWdkR29LbzNDNzlrVWhzQ01xNDVZaFhRLXhrTUpzMWdMNmN3dnJxQm9YNW9ndGZwU3VXaTZQQ2F4Q3ZidTFUQ0hyVnh4clc3XzdFbjJSejRNVk1hR3RZOW1qeElTeERvSWtrM3NwaElwSVgyNUZPU29SaUllS0xfMm9TeEF1Wm9XQ3RTZUNXdmZDczBURDJENXhfN0Q2?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Fast Company",
+        "n_sources": 2,
+        "lead_ts": 1798111343
+      },
+      {
+        "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WSJ",
+        "n_sources": 2,
+        "lead_ts": 1798109040
+      }
+    ],
+    "sports": [
+      {
+        "title": "Mike McDaniel joins Netflix's Christmas Day NFL pregame coverage, weeks after being dismissed by Chargers - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMElMNmtQYmNqWmNlNlZBVHFaV0xGUENPUHBTcHJ5UU9pdEpuWVplUF92NEZkalVBZEJXbXJOWnl1c3pIRTVjNm5fVzA0UWZMbDJ0VW8zY19ES3lGM05nQUlabHNqREoyaV8zS1BOcUVybWJpbERiRHVNZ1dyb3dIQVdXWXkyV0VWV01TU05WdlJobVNQNmZGYnhkZHR3ZjBTaFl3bG1aX09xbTh4OWpnWUZnOTB3SlhLY2dDb2ctSEIwWktTc3hLM3Y1S1M2elVXUjh3emp2cHE3bjBZNGJxT00wNG9EWFFlWlZv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 3,
+        "lead_ts": 1798153611
+      },
+      {
+        "title": "College football analyst makes predictions for Clemson vs Oklahoma State - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/articles/college-football-analyst-makes-predictions-235922657.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1798156762
+      },
+      {
+        "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test - Cricinfo",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOC10RlVraXgzSzl0NU50UFp4NlgtLWhwMEFSdVZtZHZuSFRoVDU5MnVzNE9RckRVbi1GdDNZa2h6cDFnMFE0QUpkV3VBU2xDYURfMHFodWtialBNMTE0LWtvU3g5dl8wN3hvYTNKOFpTSHBVQmxBeDQ2d1JuYmFxNTdWZ0J5aV9zeXFnQUhVVnhJYTVsQ2o2aFlVV1J1dGRyQlA2QU5XNWhXYmt6S0lCOXhwTdIBxAFBVV95cUxNWXhqMF8zaUE1Z09MbFlhMU84OEVvSTFQWlhwZy1HRk94NG9OM3V6NFQyRUx1dGlLcVl6ODcxOE9lYXVNRWpSZnRpUG1CbHVaZy1XeVRvN3lNcS1fbE1sNHE2RjZxbzl3ZVM2b2dnVUhPVU1tRVVHeS1GWXppUjVha0R4TmY1bmdsYmRGRkQ2UHlBbGpIQlJOcmFhbXk3d3B2TUZCV2Z6WDdBbW5FWldmazV6b2thVjdDeXlSZlZZdVB6dkRG?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Cricinfo",
+        "n_sources": 2,
+        "lead_ts": 1798154242
+      },
+      {
+        "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams - CBS Sports",
+        "link": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 2,
+        "lead_ts": 1798152340
+      },
+      {
+        "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/lebron-james-returns-los-angeles-spend-christmas-son-139174221?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 2,
+        "lead_ts": 1798149903
+      }
+    ],
+    "culture": [
+      {
+        "title": "Kardashian-Jenner Family Reveals 2026 Wrapping Paper Choices - TMZ",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlFvbGxSTjFHei1MV0l1bkhMQVRKcnAxUXV2S3lxWDlPRWJCOUFQVU1lWHlySFRoUEtZclpHd3YyaUdCbmRUaEZKMVZIdjZSMGRuQlVSdDBKS0pvYkxXZlh2SGU4Q2ZBZmUzM3NOdk9laDNqY1EtLVJLcmJaVTdicDV3NlQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TMZ",
+        "n_sources": 3,
+        "lead_ts": 1798149369
+      },
+      {
+        "title": "Clint Eastwood Was the Rare Hollywood Bipartisan \u2014 Until He Wasn\u2019t - The Hollywood Reporter",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTMtMmc5SGQwalNXRHlNVTNzb0V5UGUwckdhRWlKWlRhQnJ0SGVUclIxZlFPWHpHTFk5eWNEX2ZFeHI1NHJid3QxTjJmUHdBVldPOWU0RnM0cTFWS1lQZmI1ZEtUWE1ieFZNbVlFNFJtV0p1blVabC1GMEplNVI4UnJtYkpWZWxQMUk0STYyMEFwbkZjUGRobjBzZU9pZHpUMk1HbnhWVTYyYVlDOW00RHlOV0dSQlhGc0Y2Rkpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "THR",
+        "n_sources": 3,
+        "lead_ts": 1798148052
+      },
+      {
+        "title": "Harry Potter Takes Over HBO Max With A Major App Update - ScreenRant",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiYTVqVG1rN2xRb3Rab3hMU2VOWU5vaGpXZDQ1b2t0Z0FFclpWNUJMOXR0dDJtMDV0YXlUTVN6Uzdaak9IYzJ5bGZlNGtaUkp4RGU1eTZURlhDWWFZWXBhRHJDTHRnajVxMEFYa19B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ScreenRant",
+        "n_sources": 2,
+        "lead_ts": 1798153848
+      },
+      {
+        "title": "How Zendaya and Tom Holland are celebrating their first Christmas as a married couple - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamVCbVZnVHBuVVRzSGRiUEJxMWJMWnU4blBJSW5oMTU0QXFIUVdHNHVhdjJlNV9NdTRZUFBJODZKWHVMYk1LVVhuaFZKLUxlaHc4SllVOFhHMmM5cDMxdUVCejF4cTZmN0ZSNHhGREFqMnJENlA4SXhXS21yRGxmVk5NVzR0UkNsX2xPNWc5WDI2SG1pbXBYQzBkVUtVbUFzdnZSOGlXZ0d5QTQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1798149600
+      },
+      {
+        "title": "JISOO Announces Debut Solo Album Title and Release Date: \u2018Before It All Comes Into Focus\u2019 - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWdJbFhHUmJhc0ljU05MVnVUMzNNWHhHYXRRazhsV0lFOVo1eE41bDRIWUZiczRvQ3hqSk1HeGxDc01SQ2tmd0QwajM3eXlMeU1IazczVndzdk9hS0hFZTVHYS1sMWpOWGpETGxkNzVTSl8tSmthbUpiLTlyakxTTFJyNF93VHptVjRWYmtZa0hrQnUtZG1sMFF4UGVHelhBdGNTcEFZcFRvQzU2R0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1798148638
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Trump says he will sign export controls bill into law - CBS News",
@@ -258,267 +498,6 @@
         "source": "Men's Journal",
         "n_sources": 5,
         "lead_ts": 1798078920
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Clint Eastwood: A Life in Pictures - New York Times",
-        "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 20,
-        "lead_ts": 1798046051
-      },
-      {
-        "title": "Clint Eastwood\u2019s last public appearance before death was in 2024 - Entertainment Weekly",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0ZsZXpSUm1EX3NCYWJuVmNHMkdnZEJXRWI4RGxCT293aXU2N2hBSGdlYzBlVzA5QlUwdzJ0c0J0WlVzUlp2Z0JrSktRRjI5bEFBRDduU09ZUk5fZWU0WmhjMkx0XzJhZ2pudFBUNmFNWlh2VVE1Z3JlMWw5b3Rpamh5SnlkUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "EW",
-        "n_sources": 18,
-        "lead_ts": 1798043785
-      },
-      {
-        "title": "U.S. Congress Passes MATCH Act Pressuring Allies to Restrict Chip Exports to China: 8 outlets compared - NewsCord",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXF4RGZ4OGlleThwYzNkZ0dKdDUwaEk0cDl3MjhGWkV4R2cwS2Q4Z1VmMWZ0c091NDVkNkNwemVjYk9SQUNVSFh5X2FnRVhiUDFtdjlXVnNuNnZrZFJWc25GdFoyN2pBUlRRU1dGU1E1V1R4MDhoTEg1VjlMSFZQZzJWaFZLNnNJR1IwSVotdGNUaFliLXhuX2xJdDhILVlWM3FIRFQ1MmstaHZsUmtMaTV0TDFrc1NyN2FEMmY1Z0FXd0k0Umd3cURFdkRpMGdSc3d1cjVKUFNkVTR1OGZMMGFIejNLNFJuY0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NewsCord",
-        "n_sources": 17,
-        "lead_ts": 1797992425
-      },
-      {
-        "title": "Clint Eastwood\u2019s family: What to know about the late actor\u2019s kids and past romantic partners - Entertainment Weekly",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RV2RMRkQ2QjJVeWJtajlTQkpvNno2Rkd6M1RRY003OEJ6ZVBYVWRWN1RKdVJNRDU5RjJFblM1QnhXUXY1Z2U1MThXQldZYkgyVlg2cWVRZlBKeFM5UndlZEtHTjVVd28?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "EW",
-        "n_sources": 16,
-        "lead_ts": 1797998218
-      },
-      {
-        "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 15,
-        "lead_ts": 1798009140
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people - CBC News",
-        "link": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBC News",
-        "n_sources": 8,
-        "lead_ts": 1798019621
-      },
-      {
-        "title": "Spain boycotts 2027 Eurovision contest over Israel's presence - CNA",
-        "link": "https://www.channelnewsasia.com/world/spain-boycotts-2027-eurovision-contest-over-israels-presence-6734111?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 7,
-        "lead_ts": 1798026982
-      },
-      {
-        "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire - NBC News",
-        "link": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
-        "n_sources": 7,
-        "lead_ts": 1798023591
-      },
-      {
-        "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire - ABC News",
-        "link": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 7,
-        "lead_ts": 1798021755
-      },
-      {
-        "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Al Arabiya English",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdHNjdXpNR2trWnN6YXR6QlBkc29uN1U2aVFvUHZCQXhNVnJCYVpreUtlTGQ3QTg5MTl3RTFSS3lXa1ZVWC1wc1VDRGY1VXZNd0JUYUFpUG9GeTQ1Y2FGTndPdzJuVXduUXVVbUdjcTBaa3pZa1RCTTlGd3FuYVR1Z0xiVHE0djFKRGlTODZVUG9HUllzOEVkYlZiRS1xbE9XUFM1R2J6b1hFTlpjTGlONUd4TG1tZDc1bEw5MXU0R096bzVKRXpSYm1TVlnSAdIBQVVfeXFMTVB6SW1EeExRVW5vV1FhdmNoZUFOclVIVnIycVVuSEhJVUVxU2t1T2xKX1NNWVlnbEdJY01DamxiamZxRWE2ZkhhVXlxMVpVdng1UmNBb0JfLVRiY2VxUUJkRWhJaFBIQkVsLUhIRDVCb3Q1WEN1NjcwQ1NtRTEtUGVUU3hXelRnMWRWMkU2QlRETWl4ZzlHSV9rc1VoYjJBU2FJS0hteFQtYVpqTUp2eURmN1ctS1RIWFdSUllHQTVmMVJMSlBsamQyeGI1Slh4Q25R?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Al Arabiya",
-        "n_sources": 7,
-        "lead_ts": 1798019520
-      }
-    ],
-    "world": [
-      {
-        "title": "Asian shares are mixed after chip stocks sank on Wall Street - The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlA4Tm5oNVdJZUh1T1pDMEJrS3plVF9YTjhLU0xOaGNDa0g2ZHFiMXd1R0N0MW5aYWp2VHpaVWhmY2NzaDJpdlRlcUJOMTZtZ1pRd3IyUU80bGF6RVExRFBxVGd6RUVCbFltanhENk9CTEd3N29Xd1E1ZElVMUpjVEV2dEJ4OGV0Uy1BVVVtX2pUODhXY3F3alFMQjR2YlRORXpJbmtlcjNDYmdaOXhoRmpwVzlnRXY2RkdidEtGX1ktMldBU2dVcjNsbTV5Y3VoZmFNT2VZTHZtUDJ4dTFn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Globe and Mail",
-        "n_sources": 10,
-        "lead_ts": 1798004790
-      },
-      {
-        "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - CNA",
-        "link": "https://www.channelnewsasia.com/world/russia-ukraine-missile-attack-christmas-ceasefire-6733921?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 8,
-        "lead_ts": 1798026256
-      },
-      {
-        "title": "Japan's Nikkei falls for second session as US chip stocks slump - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3JxM2h1SVJqSVI0aE56SFBiY0daRVJJNmtKWW9aM3NlQ2p3WXZrQlJoWkg4bXdJazZEWk81TVh4N1VvbkR2aDctbjk4NW1XMjFWRVF5ckRoRjdwWGgxNmdTallYcDZXT1ZqYnczR3Jrb1RKSmVaTXNnaUdEdWRGcEkzNFY4b1BzZ2FVMTJ4UXoxdm81d2h6MTBQR2NnRG9aRmw2YlJ0ZURIVTEzYXJsbmNnSUI0ejBUYm9zbm0xTWNhd0plREhkWW5jMkZOcjBfXzNKSnhR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Economic Times",
-        "n_sources": 8,
-        "lead_ts": 1797998687
-      },
-      {
-        "title": "What a new bill to restrict AI chip exports means for the U.S. and China - PBS NewsHour",
-        "link": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "PBS",
-        "n_sources": 7,
-        "lead_ts": 1797983105
-      },
-      {
-        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use - South China Morning Post",
-        "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "SCMP",
-        "n_sources": 6,
-        "lead_ts": 1798068930
-      }
-    ],
-    "tech": [
-      {
-        "title": "Majority believes Trump vetoed Epstein bill to protect himself, others: Poll - The Hill",
-        "link": "https://thehill.com/homenews/administration/6300099-trump-epstein-files-disapproval/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hill",
-        "n_sources": 14,
-        "lead_ts": 1798056752
-      },
-      {
-        "title": "U.S. Congress Passes MATCH Act Pressuring Allies to Restrict Chip Exports to China: 8 outlets compared - NewsCord",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXF4RGZ4OGlleThwYzNkZ0dKdDUwaEk0cDl3MjhGWkV4R2cwS2Q4Z1VmMWZ0c091NDVkNkNwemVjYk9SQUNVSFh5X2FnRVhiUDFtdjlXVnNuNnZrZFJWc25GdFoyN2pBUlRRU1dGU1E1V1R4MDhoTEg1VjlMSFZQZzJWaFZLNnNJR1IwSVotdGNUaFliLXhuX2xJdDhILVlWM3FIRFQ1MmstaHZsUmtMaTV0TDFrc1NyN2FEMmY1Z0FXd0k0Umd3cURFdkRpMGdSc3d1cjVKUFNkVTR1OGZMMGFIejNLNFJuY0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NewsCord",
-        "n_sources": 9,
-        "lead_ts": 1797992425
-      },
-      {
-        "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits - CNBC",
-        "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 8,
-        "lead_ts": 1798062901
-      },
-      {
-        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Arab News",
-        "link": "https://www.arabnews.com/world/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-3017595?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Arab News",
-        "n_sources": 7,
-        "lead_ts": 1798067698
-      },
-      {
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 7,
-        "lead_ts": 1798062513
-      }
-    ],
-    "business": [
-      {
-        "title": "Nasdaq Futures Fall 0.65% After Wall Street Tech Selloff; Nvidia and AMD Shares Slide on US Chip Export Bill - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOakxiYWZPQkVYMTlaSnc1YTlPTmNyaUhYWGVhWXNEWVd5U0pUSFlaVENwX1kwYmRzd3h2eXBzTm5Jd0pRRmJnVWVkeVdRaVN3NmZ3MDdQWUFqbW1lUE9yRDhzdnZYeVd6X0ZCYkNzODF6OUVHcndEbklqX1g2S2pMenZCM1FMTmV5XzlmdC0xc1l5Q2VKVmM4dldvY1RMd3BqVVBkaTAxYk42SW5uR0ZYWXlHN2g2NWF1VXZkYkFGTlNLMlIydUhEa2hRWjRxVmFxTG5DVTFCSlg0blZBVWNBYnFGaXpLajk4eHVhN0t5UzE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Kotak Neo",
-        "n_sources": 12,
-        "lead_ts": 1798006176
-      },
-      {
-        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
-        "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 11,
-        "lead_ts": 1798060548
-      },
-      {
-        "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks - MarketWatch",
-        "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "MarketWatch",
-        "n_sources": 11,
-        "lead_ts": 1798049280
-      },
-      {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 10,
-        "lead_ts": 1798048273
-      },
-      {
-        "title": "Trump Blasts Export Bill\u2019s Impact on Chip Stocks. Why His Options Are Limited. - Barron's",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTdsZUJheWJwOGIwaFpxT3RMMU0waU53UklQanFWZ2VVNHBLblRpd2U4clNRaGtWbk1fd0t4UE9mXzVtZV9OMHE1U0w2b1EySktDYTZSMGlCa3JqTVNHdHk2M2k4UnZ6bjdQNnRFWTk3YnRkNVBVeDB5VnVRWU51R0NxUExDNXR6eXBMZE5R?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Barron's",
-        "n_sources": 8,
-        "lead_ts": 1798047600
-      }
-    ],
-    "sports": [
-      {
-        "title": "NBA expansion and relocation: A chaotic start to Las Vegas and Seattle (again) - The Athletic - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUxMVVpkM1BzUmJ6ZlgxSTdxa2ZNVXlwZVQ3SmFGRFNWdVNObmlBY1g1U3BnRVVtTUljcERBR3lRZmhVMVRzNm1pZVRpbUp2Y0xTZW5NME0tMVVqaUxpXzBIbFBqZHhzWFYxanh2SDJ2Y01BSW1aWEhjNUxPSXBLX3d5eFZ3X0pRaktpT0o3NjdxWV9MRldR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 9,
-        "lead_ts": 1798021968
-      },
-      {
-        "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmIzS3JPMTRnSHoybDF6TDYyRUhYczd6eVRSMF9BY25jN0hjNnlCdXNhdzlUdlVZLV80aVZrVWhYNG1OWU1qVkktSEZfbGdyaFlqTzdVMTNLOVhacnlDa00yNU1XY0hDY3hfOUFydlZiY1JEMnRUT3FXZUVVUEl6V1I4QkpWeTYzWkIweGZMVVlQQjYxUXhVdlhWQlZ0V1VfY3YyTEVRZGpEczJ2?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 9,
-        "lead_ts": 1797988189
-      },
-      {
-        "title": "NBA: Las Vegas awarded an NBA franchise with new team joining from 2029-30 season - Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVGljZkE2RHRpd2dzVHZQSDRkXzFDazk2RHZKSEZReUlYbmRyakcxZVhVbFdTNC1WbUNoT21Dc1lBSzBrbVhwd1cxT0dZRG13aHBjLUtKN1cwdjhvbFJfV1BqYWpNT0ViSUNIM3JlV3A4V3JZQ3ZfMHR2QWQ5VDdMU3c3MFdEWHdiVjJhTl85c0otRWlrSi1GczRvOGI4OHo0M0N4N3JyNWRsOWJlNmJKLTZKcnZWVzhWbjVNaFdBS09LQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Sky Sports",
-        "n_sources": 9,
-        "lead_ts": 1797984548
-      },
-      {
-        "title": "NBA arrival seals Las Vegas as new sports capital - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fTEN5Xy1sQVBVMFo2MXJaZ0hHSlhnRWVmOG5YZldqdng1TWMzRlFtRWRNbVYwLXBSa2p4V2g0RnkzcS1HNmphUm1teEgxN1Nld0NwLUZRTWF1OEo4MjJFWmE4cHZfNUtVTDJzWU55NE5wRmJVeGNIbQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AFP",
-        "n_sources": 9,
-        "lead_ts": 1797984155
-      },
-      {
-        "title": "NBA arrival seals Las Vegas as new sports capital - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQi00RXFrc0pHX2RERndzaE1jMTJMVlRSMmtwOVE1UDNMd19JN0xYS0FrOWxxS0VFZjNpU1NHM0tvaml1Q2ZLcW53V21zaFFUSGNLR2NKNVc3VHJDYmhfbmdEcE50RjFzR3l3a2pWQVp6ekhHMm5HMkwybjljaVB2a1JXaTdrTHJ3SllWT3lDT0x3R3MzdzI4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 9,
-        "lead_ts": 1797982701
-      }
-    ],
-    "culture": [
-      {
-        "title": "Clint Eastwood: tributes and reaction after iconic Hollywood star\u2019s death aged 96 \u2013 updates - The Guardian",
-        "link": "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 21,
-        "lead_ts": 1798020510
-      },
-      {
-        "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96 - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 20,
-        "lead_ts": 1798029029
-      },
-      {
-        "title": "Clint Eastwood: From Hollywood to politics - France 24",
-        "link": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "France 24",
-        "n_sources": 20,
-        "lead_ts": 1798018610
-      },
-      {
-        "title": "How Clint Eastwood Navigated Hollywood as a Conservative - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 19,
-        "lead_ts": 1798020247
-      },
-      {
-        "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing - The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 18,
-        "lead_ts": 1798026554
       }
     ]
   }
