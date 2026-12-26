@@ -1,32 +1,34 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T18:47:20Z",
- "build_seconds": 23.4,
+ "built_utc": "2026-12-26T19:02:19Z",
+ "build_seconds": 22.7,
  "feeds": {
   "total": 460,
-  "ok": 442,
-  "empty": 17,
-  "failed": 0,
+  "ok": 440,
+  "empty": 18,
+  "failed": 1,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "The Bulwark"
+  ]
  },
  "sections": {
   "us": {
-   "items": 98,
+   "items": 96,
    "clusters": 81,
    "multi_outlet": 7
   },
   "mideast": {
-   "items": 100,
+   "items": 99,
    "clusters": 67,
-   "multi_outlet": 18
+   "multi_outlet": 17
   },
   "world": {
    "items": 95,
    "clusters": 79,
-   "multi_outlet": 5
+   "multi_outlet": 4
   },
   "tech": {
    "items": 91,
@@ -34,18 +36,18 @@
    "multi_outlet": 1
   },
   "business": {
-   "items": 97,
-   "clusters": 94,
+   "items": 95,
+   "clusters": 92,
    "multi_outlet": 1
   },
   "sports": {
    "items": 100,
-   "clusters": 90,
-   "multi_outlet": 8
+   "clusters": 87,
+   "multi_outlet": 11
   },
   "culture": {
    "items": 99,
-   "clusters": 90,
+   "clusters": 89,
    "multi_outlet": 5
   }
  },
@@ -60,23 +62,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
    "World": 5,
-   "Middle East": 8
+   "US": 6,
+   "Middle East": 9
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 24.1,
+ "stories_folded": 33,
+ "links_direct_pct": 24.3,
  "promo_filtered": {
-  "promo publisher": 3,
-  "no headline": 33,
   "shopping": 12,
+  "no headline": 33,
   "betting picks": 15,
-  "promo code": 1,
-  "not an article": 7,
-  "stock tips": 3,
   "fantasy advice": 2,
   "how to watch": 6,
+  "promo code": 1,
+  "promo publisher": 3,
+  "stock tips": 2,
+  "not an article": 9,
   "puzzle answers": 1,
   "sponsored": 1
  }
