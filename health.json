@@ -1,54 +1,55 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T03:02:57Z",
- "build_seconds": 25.9,
+ "built_utc": "2026-12-26T03:18:02Z",
+ "build_seconds": 31.4,
  "feeds": {
   "total": 460,
   "ok": 444,
   "empty": 14,
-  "failed": 1,
-  "skipped": 1,
+  "failed": 2,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 137,
   "failed_names": [
-   "NASA"
+   "NASA",
+   "Times of Israel"
   ]
  },
  "sections": {
   "us": {
-   "items": 101,
-   "clusters": 92,
-   "multi_outlet": 8
+   "items": 106,
+   "clusters": 94,
+   "multi_outlet": 6
   },
   "mideast": {
    "items": 97,
-   "clusters": 87,
-   "multi_outlet": 7
+   "clusters": 86,
+   "multi_outlet": 9
   },
   "world": {
    "items": 92,
-   "clusters": 77,
-   "multi_outlet": 6
+   "clusters": 78,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 92,
-   "clusters": 84,
+   "items": 91,
+   "clusters": 85,
    "multi_outlet": 3
   },
   "business": {
-   "items": 91,
-   "clusters": 88,
-   "multi_outlet": 2
+   "items": 94,
+   "clusters": 89,
+   "multi_outlet": 4
   },
   "sports": {
    "items": 101,
-   "clusters": 86,
-   "multi_outlet": 10
+   "clusters": 84,
+   "multi_outlet": 12
   },
   "culture": {
-   "items": 101,
+   "items": 95,
    "clusters": 78,
-   "multi_outlet": 11
+   "multi_outlet": 10
   }
  },
  "video_tiles": {
@@ -62,26 +63,26 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 10,
-   "US": 7,
+   "US": 5,
+   "World": 11,
    "Middle East": 2,
-   "Business": 1
+   "Business": 2
   }
  },
- "stories_folded": 35,
- "links_direct_pct": 22.4,
+ "stories_folded": 34,
+ "links_direct_pct": 22.2,
  "promo_filtered": {
   "no headline": 31,
-  "not an article": 23,
-  "shopping": 14,
-  "how to watch": 10,
-  "promo publisher": 2,
-  "fantasy advice": 3,
-  "betting picks": 14,
-  "puzzle answers": 3,
-  "stock tips": 3,
+  "shopping": 13,
   "sponsored": 1,
-  "promo code": 7,
-  "horoscope": 1
+  "how to watch": 9,
+  "promo publisher": 2,
+  "not an article": 32,
+  "betting picks": 14,
+  "promo code": 6,
+  "fantasy advice": 3,
+  "stock tips": 6,
+  "horoscope": 1,
+  "puzzle answers": 3
  }
 }
