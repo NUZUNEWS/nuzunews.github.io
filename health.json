@@ -1,51 +1,53 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T15:23:08Z",
- "build_seconds": 21.2,
+ "built_utc": "2026-12-26T15:38:09Z",
+ "build_seconds": 22.1,
  "feeds": {
   "total": 460,
-  "ok": 441,
-  "empty": 18,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 440,
+  "empty": 19,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 102,
-   "clusters": 92,
-   "multi_outlet": 6
+   "items": 106,
+   "clusters": 93,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 101,
+   "items": 100,
    "clusters": 81,
    "multi_outlet": 8
   },
   "world": {
-   "items": 99,
-   "clusters": 79,
-   "multi_outlet": 10
+   "items": 98,
+   "clusters": 80,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 90,
-   "clusters": 84,
-   "multi_outlet": 3
+   "items": 94,
+   "clusters": 85,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 94,
-   "clusters": 92,
-   "multi_outlet": 2
+   "items": 90,
+   "clusters": 88,
+   "multi_outlet": 1
   },
   "sports": {
-   "items": 100,
-   "clusters": 87,
-   "multi_outlet": 9
+   "items": 101,
+   "clusters": 85,
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 96,
-   "clusters": 89,
+   "items": 92,
+   "clusters": 86,
    "multi_outlet": 3
   }
  },
@@ -60,25 +62,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 7,
-   "Middle East": 7,
-   "US": 5,
-   "Business": 1
+   "World": 5,
+   "Middle East": 6,
+   "US": 7,
+   "Business": 2
   }
  },
- "stories_folded": 29,
- "links_direct_pct": 23.8,
+ "stories_folded": 34,
+ "links_direct_pct": 22.6,
  "promo_filtered": {
-  "no headline": 26,
   "promo publisher": 3,
-  "puzzle answers": 2,
-  "betting picks": 13,
-  "sponsored": 1,
-  "not an article": 15,
+  "no headline": 26,
   "shopping": 10,
-  "promo code": 4,
+  "betting picks": 18,
+  "how to watch": 10,
   "fantasy advice": 3,
-  "stock tips": 2,
-  "how to watch": 9
+  "promo code": 7,
+  "stock tips": 1,
+  "not an article": 14,
+  "puzzle answers": 2,
+  "sponsored": 1
  }
 }
