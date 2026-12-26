@@ -1,52 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T00:17:58Z",
- "build_seconds": 27.5,
+ "built_utc": "2026-12-26T00:33:03Z",
+ "build_seconds": 31.8,
  "feeds": {
   "total": 460,
-  "ok": 445,
-  "empty": 14,
-  "failed": 0,
+  "ok": 443,
+  "empty": 15,
+  "failed": 1,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 138,
-  "failed_names": []
+  "direct_ok": 137,
+  "failed_names": [
+   "NASA"
+  ]
  },
  "sections": {
   "us": {
-   "items": 107,
+   "items": 105,
    "clusters": 91,
-   "multi_outlet": 10
+   "multi_outlet": 9
   },
   "mideast": {
    "items": 96,
-   "clusters": 86,
-   "multi_outlet": 6
+   "clusters": 87,
+   "multi_outlet": 5
   },
   "world": {
-   "items": 99,
-   "clusters": 87,
-   "multi_outlet": 6
+   "items": 100,
+   "clusters": 86,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 90,
-   "clusters": 84,
-   "multi_outlet": 2
+   "items": 89,
+   "clusters": 82,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 89,
+   "items": 88,
    "clusters": 84,
    "multi_outlet": 3
   },
   "sports": {
-   "items": 97,
-   "clusters": 83,
-   "multi_outlet": 10
+   "items": 98,
+   "clusters": 86,
+   "multi_outlet": 8
   },
   "culture": {
    "items": 93,
-   "clusters": 76,
-   "multi_outlet": 10
+   "clusters": 77,
+   "multi_outlet": 9
   }
  },
  "video_tiles": {
@@ -60,25 +62,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 10,
-   "US": 6,
-   "Middle East": 3,
-   "Business": 1
+   "World": 9,
+   "US": 8,
+   "Middle East": 3
   }
  },
- "stories_folded": 40,
+ "stories_folded": 43,
  "links_direct_pct": 24.1,
  "promo_filtered": {
-  "no headline": 23,
-  "not an article": 24,
-  "sponsored": 1,
   "how to watch": 19,
-  "shopping": 13,
-  "betting picks": 12,
-  "stock tips": 7,
-  "promo code": 6,
-  "fantasy advice": 3,
+  "shopping": 14,
   "promo publisher": 1,
-  "puzzle answers": 2
+  "sponsored": 1,
+  "fantasy advice": 3,
+  "betting picks": 11,
+  "puzzle answers": 1,
+  "no headline": 22,
+  "not an article": 24,
+  "promo code": 6,
+  "stock tips": 5
  }
 }
