@@ -1,54 +1,52 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T14:23:07Z",
- "build_seconds": 20.9,
+ "built_utc": "2026-12-26T14:38:07Z",
+ "build_seconds": 20.6,
  "feeds": {
   "total": 460,
-  "ok": 440,
-  "empty": 19,
-  "failed": 1,
-  "skipped": 0,
+  "ok": 439,
+  "empty": 20,
+  "failed": 0,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Times of Israel"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 106,
+   "items": 100,
    "clusters": 93,
-   "multi_outlet": 8
+   "multi_outlet": 4
   },
   "mideast": {
-   "items": 106,
-   "clusters": 82,
-   "multi_outlet": 13
-  },
-  "world": {
-   "items": 98,
-   "clusters": 83,
+   "items": 100,
+   "clusters": 79,
    "multi_outlet": 9
   },
+  "world": {
+   "items": 106,
+   "clusters": 84,
+   "multi_outlet": 8
+  },
   "tech": {
-   "items": 85,
-   "clusters": 82,
-   "multi_outlet": 3
+   "items": 88,
+   "clusters": 83,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 90,
-   "clusters": 89,
+   "items": 91,
+   "clusters": 90,
    "multi_outlet": 1
   },
   "sports": {
-   "items": 99,
+   "items": 100,
    "clusters": 87,
    "multi_outlet": 9
   },
   "culture": {
-   "items": 96,
-   "clusters": 89,
-   "multi_outlet": 3
+   "items": 98,
+   "clusters": 90,
+   "multi_outlet": 4
   }
  },
  "video_tiles": {
@@ -62,23 +60,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 6,
    "World": 8,
-   "Middle East": 6
+   "US": 4,
+   "Middle East": 7,
+   "Business": 1
   }
  },
- "stories_folded": 33,
- "links_direct_pct": 23.2,
+ "stories_folded": 26,
+ "links_direct_pct": 23.4,
  "promo_filtered": {
-  "no headline": 26,
-  "puzzle answers": 2,
-  "how to watch": 10,
+  "shopping": 11,
+  "fantasy advice": 3,
+  "promo code": 4,
+  "betting picks": 20,
+  "how to watch": 9,
+  "no headline": 30,
+  "not an article": 16,
   "promo publisher": 2,
   "sponsored": 1,
-  "not an article": 19,
-  "shopping": 12,
-  "fantasy advice": 2,
-  "betting picks": 18,
-  "promo code": 5
+  "puzzle answers": 2
  }
 }
