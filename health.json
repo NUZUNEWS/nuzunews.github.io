@@ -1,51 +1,53 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-26T01:32:57Z",
- "build_seconds": 26.6,
+ "built_utc": "2026-12-26T01:47:54Z",
+ "build_seconds": 23.5,
  "feeds": {
   "total": 460,
   "ok": 444,
-  "empty": 15,
-  "failed": 0,
+  "empty": 14,
+  "failed": 1,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 138,
-  "failed_names": []
+  "direct_ok": 137,
+  "failed_names": [
+   "NASA"
+  ]
  },
  "sections": {
   "us": {
-   "items": 103,
-   "clusters": 92,
+   "items": 104,
+   "clusters": 93,
    "multi_outlet": 8
   },
   "mideast": {
-   "items": 98,
+   "items": 97,
    "clusters": 88,
-   "multi_outlet": 7
+   "multi_outlet": 8
   },
   "world": {
-   "items": 98,
+   "items": 102,
    "clusters": 86,
-   "multi_outlet": 7
+   "multi_outlet": 6
   },
   "tech": {
-   "items": 97,
-   "clusters": 86,
-   "multi_outlet": 4
+   "items": 92,
+   "clusters": 87,
+   "multi_outlet": 3
   },
   "business": {
-   "items": 93,
-   "clusters": 90,
-   "multi_outlet": 2
+   "items": 94,
+   "clusters": 91,
+   "multi_outlet": 3
   },
   "sports": {
    "items": 100,
-   "clusters": 87,
-   "multi_outlet": 8
+   "clusters": 84,
+   "multi_outlet": 11
   },
   "culture": {
-   "items": 94,
-   "clusters": 77,
+   "items": 96,
+   "clusters": 79,
    "multi_outlet": 11
   }
  },
@@ -60,24 +62,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 9,
-   "Middle East": 4,
-   "US": 7
+   "World": 10,
+   "US": 6,
+   "Middle East": 4
   }
  },
- "stories_folded": 26,
- "links_direct_pct": 22.4,
+ "stories_folded": 23,
+ "links_direct_pct": 21.8,
  "promo_filtered": {
-  "shopping": 16,
-  "no headline": 23,
-  "not an article": 28,
+  "shopping": 15,
+  "how to watch": 10,
   "fantasy advice": 3,
-  "promo code": 6,
-  "sponsored": 1,
-  "promo publisher": 2,
-  "how to watch": 11,
+  "promo code": 7,
+  "no headline": 23,
   "betting picks": 15,
-  "stock tips": 7,
-  "puzzle answers": 1
+  "puzzle answers": 2,
+  "promo publisher": 2,
+  "not an article": 28,
+  "sponsored": 1,
+  "stock tips": 5
  }
 }
