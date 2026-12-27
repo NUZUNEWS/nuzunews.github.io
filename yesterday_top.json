@@ -1,6 +1,253 @@
 {
-  "today_date": "2026-12-26",
+  "today_date": "2026-12-27",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "US military repositions key aircraft near Cuba - ABC News (Australia)",
+        "link": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 10,
+        "lead_ts": 1798330022
+      },
+      {
+        "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida - New York Times",
+        "link": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 2,
+        "lead_ts": 1798329594
+      },
+      {
+        "title": "DOJ asks for new judge in lawsuit over Trump\u2019s D.C. pet projects - NBC News",
+        "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NBC News",
+        "n_sources": 2,
+        "lead_ts": 1798328144
+      },
+      {
+        "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - Politico",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWVTOG1aQXpXTEFfVHB5c0NneE95ekQ4MUUyQ1d3LUFJaUg5cUp4cERWR2J0Y2N5b3BJTU1vMFl4d2NGVU5JSnowTld0aWxLak00eFprX0x0VnN0STRJZG5waVgwdGtmSFlXei1ra251c2FkZXhvM3E0YnhSYmthSmplSGlTeUFXX19WajNUbTZ4YzBUM0JXWXdvdjZQZk1KUmx0b1lfdHNqUFZhbnhsa0N1R1luYlI0WlZ6LXN4Z2psSm8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Politico",
+        "n_sources": 2,
+        "lead_ts": 1798328100
+      },
+      {
+        "title": "Pro-Netanyahu protesters clash with Israeli police, set fire - Middle East Eye",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWm1tdHVkX0hZV18zUjlQMHVzUS1oNy1kVG81ZmFySzl3Q2J6Y00xS2VKeGs4ajZ5ckRleEFsM2RpNElKd3pIZFF3czBKa3ZVMEFTTFcyeWpGNzF2UWJTU3hNc2Vwb3RzNm1xRE5NQ1Zkb2JqOHR5S0Y2LS1EY013STBRUElEdW10b0VhaUtlbEhuMXRSYjMtZm8xZzhjMXV4Wmg4dXBJRkFnQ05pcUd1OQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ME Eye",
+        "n_sources": 2,
+        "lead_ts": 1798327080
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Israel says top Hezbollah military commander killed in air strike - The Australian",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa0FScEN6blJTdU9CY1ZJOWN6aWF2S0lMRWFXV3oxa1RlNzF5SVZsMWdlZmRIMWlkSHF1VDdUUnhuNFF1Y1pfLUxQN2NGWGpXdWdZVWpuT1Z3YlNFT2o5QkhhZ0RYNjNoVWI4WWZBY3pXQUppRG5CazZKd2VJbnRya2pBWXNNRXdCMmYwM0t5UU92WWJiSjdxQWVJUUg0SzMzNHNvcHBMWXZsWXREem85anliTFFuaDJNTDhJMVZiSUlWZjFUVENKcjlEZWdKNFZ4OWlIOUZ4S2taX2NRSGtBbl9xcm44OUs3cmE1Nks4X1ZVdHZDTElYaXBB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Australian",
+        "n_sources": 7,
+        "lead_ts": 1798328376
+      },
+      {
+        "title": "Israel says it killed Hezbollah chief of staff in Lebanon - South China Morning Post",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SCMP",
+        "n_sources": 6,
+        "lead_ts": 1798324834
+      },
+      {
+        "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel\u2019s New Government - New York Times",
+        "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 5,
+        "lead_ts": 1798329766
+      },
+      {
+        "title": "Israeli Forces, Colonizers Escalate West Bank Attacks - - IMEMC News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZndsVjVnZUpjODNxb2RHTVJNem93bHY3R3hZbGI4T0JTVjZnaUpWNEpNS3ZDd1I5QnFsX2YzSzJkT2JFQnFRd3FCYUZ3Qmo4UEktSms3VzJ2OFNqaTNJWVJWNWgzWWVVV296SjFlMkwzeFJLTl9DUnVQdktuZFpiWnpkcGR0TU04?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "- IMEMC News",
+        "n_sources": 3,
+        "lead_ts": 1798328873
+      },
+      {
+        "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know - Al Jazeera",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtxdXhNSFYzTE1LMm9mQVVDZENEb2JOVXJsZWw5STQ3aGx2S2J5RDE0V0p3TnBnZGk3a2ZJNDdxYUhqbjRPZHdaSmpoZFBybGlRbUJ5UEFCalhSRUJiSXFBT05nVkprYnF5aHVCckM5aUVoN0pSNXVtRmJVZmZpTXNpcFNraWdMUDRVaUpLVVJLbTJaeWN0SWRVOVdEbS1RMm1lRnlnOEpaUE91YjQxcmV3X1ktUdIBuwFBVV95cUxOaXlXQ3RqRC1FS1FldGhpT21BQzhHM0hzOGV0dV9lWlVxUGpQd25BR3NqdWR1NzBaSTAwdnpwNFQ4YWxXS0RqcG5iWVNTNHZGVGs3VUd3VU1HN0FWd0hPTFFJZXR2azFMR1ZxNy1LZ1ZNY2cxQ1RwajFvOEFzdDIyRnRxSFhsc1NaanZ3NFktLWdLRHZYd09TSGFGa1FmXzVheU01ZnAxd3RQVzJPYTRpanl3NEdURmhuMkM0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 2,
+        "lead_ts": 1798329282
+      }
+    ],
+    "world": [
+      {
+        "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says - The Kyiv Independent",
+        "link": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Kyiv Independent",
+        "n_sources": 5,
+        "lead_ts": 1798327705
+      },
+      {
+        "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcG81MmtldkhoUk5OZktFUGJfaDQ2MFVxZUpuaks1RzMxdW8tVDA4dzZZX1c5QzgtbzNEN25ZUk5KbnlDaVJiR1EtT0RyVjdqVFd3V2lZZXZsZHB0YUFobnJqRUJGdzVWaXoxT3d2Rm1XRUFUOE1vR3NWdTZFQ1RhRnFwQVVVRGpsT3dUX2tiZUUtOWpHbEpGUjgxYWs2bjdoUXotSUZRdGxJZkI2cmQ4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 3,
+        "lead_ts": 1798286959
+      },
+      {
+        "title": "Protests erupt across Bangladesh as Hasina's return looms - Latest news from Azerbaijan",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFpNV1AyZVBxOWdoclI1V3BJbDQ1b29fUXZWbHVKWm1MdTAtYllyYzNpM2dfZ0RxN3Nscmk5WXVlcnFFX1NCS0cxREpMbEdoU3VCNzhfZlB5SU9PdG9DOVVIY1JNUjAwcTI4ZFdnb0kxc3RLNVprRW9SNzZUZTA4MVQ4YWw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Latest news from Azerbaijan",
+        "n_sources": 3,
+        "lead_ts": 1798283593
+      },
+      {
+        "title": "CTE-BKE bus incident: Family of driver who died after being shot by police asks for help to repatriate body - CNA",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFh4SHBPS29keWhaeXVUMlZoMWw1ZnB4ajF2NVZoQ0stLXdZbHdtSlRqRlQ3R2gyUjJjOEl2UlZzb0l5MEtWaXlOQ21EdEYxUmZ0U2xvdDhDT21HRnZnRDBsRWhObnQ5ZnZPQjlLa3dOdEZxM0xTa2RUamgyQXU5ekE1dmtWRXRpcERGdHNEb21jUE5oZ1NHRlJjOVl2TEhBMk9SOVJGUDdxLWFxNmdhX1dR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CNA",
+        "n_sources": 2,
+        "lead_ts": 1798281960
+      }
+    ],
+    "tech": [
+      {
+        "title": "YouGov Finds Deep Distrust of AI Companies in Six Western Countries - Startup Fortune",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmpNbTVjOG4zMkFKZXRLd28yUFE5b2ZKR2s5SlEtanhBN0RHNDRMQnVoZGllc2ZYclNVU0twTGVqTzItXzk0a2hwVE1WaV9BZDdIdkVvY1RFckJiUnNuYXptVWdRdVpGMzhwZXQ2cE5VOWRoVXlhV3dORXp3andzUjNWbGY2bnZybEhteERBakt0SzBZZnNzR3JaOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Startup Fortune",
+        "n_sources": 3,
+        "lead_ts": 1798282806
+      },
+      {
+        "title": "King Charles Warns of Ai's Potential for 'Great Harm' in Christmas Speech Watched by 3.6 Million on BBC - International Business Times UK",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHpmTU5FOEdKSFVxM3VOeHpob3RwbEU4ZnZXWi1SQU9GaDVPRHpQZTA1cTVYOFNETktKenE5b2lwR3kyOFN4V2hsVzQ0VHJDRW50TE54aUxzeC1tXzlHbXBUNmtDeVVmQmlzV2d6RUpqbXBjVXdYazVMcFdQUnYyY3c0ZGlJRHpodjRB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "International Business Times UK",
+        "n_sources": 2,
+        "lead_ts": 1798327646
+      },
+      {
+        "title": "NASA \u201cGo\u201d For US Spacewalk 103 to Replace Pump Module - NASA (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NASA (.gov)",
+        "n_sources": 2,
+        "lead_ts": 1798327571
+      },
+      {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering - TechCrunch",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYjZDSWR6Y0ZkSTdRTFZqeFhlcHg0OHJUaDVLYjhUWmljQWJ5Tm5pSXY2STd5MXV4eUFlSEQyeWtvYXdvZF9lMjhRT1BlT0ZZRHJCWVRPRkFFeHNXMl93c0pvU0h5QlcyMGpyX0hMMUdsSUhhbWsybUQxTjhnUV9rcFpCaE43U2dLeTB0d0M0aTBGTHVRYWhKemNyVWFSOUh3UzdSLUNzWmRhd0h5ZFlLaU9R?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TechCrunch",
+        "n_sources": 2,
+        "lead_ts": 1798320632
+      },
+      {
+        "title": "Eclipse Behind the Moon, Starship Catch, and 300 Million Stars: The Best Space Photos of 2026 - \u041d\u0430\u0448\u0430 \u041d\u0456\u0432\u0430",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RcTlocTh1cUdJdy1yc05tZkZ1VGZlallWUFQxakozSGZNRHRJMXE5ajg1Wjc2bXNyRmJUV2p0dmYwYzJDMFHSAUtBVV95cUxQWUMyZi1OeHhzYnpYZ2M4TFFDX3FQVEVxMG5rVVQxbnFKNnhTRWRPeUo4QXRrX0ZQVGRUY091VnBfMDdTbldqR1gwVVU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "\u041d\u0430\u0448\u0430 \u041d\u0456\u0432\u0430",
+        "n_sources": 2,
+        "lead_ts": 1798319494
+      }
+    ],
+    "business": [
+      {
+        "title": "Christmas Day fire kills at least 14 at nursing home in Brazil - upi",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXhtVjlKNUtPNGhsR2otT2h0dE8tOFRWYUI5NkkzanlRbV83cE1lT1Z2X1UwdzVOLXVPN0pKZEdNTTJtNUhFeDhrX2pxY1NmalZoUUpIdEZTY2QwdV9ZT3dKMWNPT0IzTTJ2MFl3YTdEVXFOVFAxb1V6a0hEM1JNQ0UtaHREelhlX3k4WDQ5X2ZEWEp6UFVXN3NRSmZ0N1o0aktJaTFuRlYtcHU0ZkHSAbMBQVVfeXFMTzdwN1ZxWHBHYTJqWTRzV2VGZXlBNHBJQXh1M3RmWHUzYlhTSWFHbWFtUV81TTRQaHpxcFNfaGc3VkxXM016RHp1T1ZzLV9WMU5vVzEwemIwbmg2RVJINEo4dlZNNjYxbHFXWVB3T0ItaHNVZFhWTW1aTTBpNU9qTndjQWd2MFZNc2VRUnNNTmpkNUlGc0xua2YtSjdTb0VGMjhyM1FnUkl4VXlURjU3Q1NWaHM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "upi",
+        "n_sources": 3,
+        "lead_ts": 1798327124
+      },
+      {
+        "title": "Coinbase Hit as Hackers Take \u2018Small Amount\u2019 of Corporate Cash - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Bloomberg",
+        "n_sources": 3,
+        "lead_ts": 1798321345
+      },
+      {
+        "title": "ESMA's MiCA Crypto Register Has Dead Links and Gaps, Reviews Find - Startup Fortune",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNWU0S2p6UEZCdkIyN1VJeVphOGJ4N2RENTU5blhUV2I0TTJJeUJwcWlhblVKamgxMjExX2hIY1hLMjJZQVA3M1otYTQ1NmhuNGRpZ0pibExYSVBjRXJtMzBVNmNOVzBPTGRLTE5BZ0doaG1mOVh0R1hDMFJjTkZucWtkaDIyRmdqVTR1alNWUlJ5amJSVXc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Startup Fortune",
+        "n_sources": 2,
+        "lead_ts": 1798318603
+      },
+      {
+        "title": "\u2018Avengers: Doomsday\u2019 Tops Christmas Day Box Office Despite \u2018Jumanji\u2019 Setting A Record - Forbes",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGk0ZnZlZjMtYUQ2ZldrTVRtcnduMWVhQmpHa1piWDhaTmRqclFiTmpKVHllazFTWnUxaUFaT1ZGSS1xU3U0a3BaWl9XQkpZa19NNTBFX2NNd0VDRTVvaVFIQzZvZEJUX1d3YzhoTHZ3OC1FU05YQzBTeXplOGVyNnEtZ0k5WlBxVU9QdDlPMlR1VXpQLXd1MW1KSHo0OGN2dW1QSEFZN0tycWlnYmlNV0tFSHVoUTlpbkdDbXF6MA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Forbes",
+        "n_sources": 2,
+        "lead_ts": 1798311022
+      },
+      {
+        "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027 - The Guardian",
+        "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 2,
+        "lead_ts": 1798272016
+      }
+    ],
+    "sports": [
+      {
+        "title": "Newcastle 1 Manchester City 2: Donnarumma saved by Doku but is his position becoming untenable? - The Athletic - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGFFS2pGMVA2eXRNbXFadkNoOFR3clFNbVl2QlhHa0pmYW1VdTZWTEpvUWxlWFA2bmJfXzItNmtlNlMybXBPUkF1ZFNCeWpvOUktOEpqTkNVeW1WNnY2MTZoVElwSTdOa0JCZDVOUnBmVEhiTWdDV0tpNUZjaTZld3RBRmlDTGNWUWJHZEtSMF8xczJKUWlTaUFoek5JUHdCQ0JEcg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 4,
+        "lead_ts": 1798326537
+      },
+      {
+        "title": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMnhMZ2xLVDZDOUpKQ0lodlZ5RS0weFRIbzVTYUc4cEhnUVZMSkhsM1Z3Y1otOHdMWkdPbXc4R1lyVTRMSjhjUE1hYlZBNkx3dVFPcFpHY19ST3ljZEhXdnlxWF9LSm5BVkxkZjhRYmdUUVd3NDIybUVVRW1GdTZSQldPX0h4SzFCeFVhSlZJOFh6ZnFUSEZSSFlXZzF2cUlwaUJPV21Gc0EwbEtlSHMzQklSOTR6VVEzUjNzVnlGeFR2SzJFcW1BNlIwZDNCUmZ5TTAxSUlVMU9EVmdyNEVFcmtUWnZHQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 2,
+        "lead_ts": 1798327507
+      },
+      {
+        "title": "Winners and Losers From the NBA\u2019s 2026 Christmas Day Slate - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUxhSWNGb1kxQWdsUjc2dm1xZmlfT0ZHaTBid0l3cFlIMGZNV0xVVS1nZ3VPc3Q4NzFMMG54V3JlSlNnMXhNOEFETndNQ3ZpczdQa0ZGMmRUU29QRU9rdWRJMFdLclhES2FHbjJfcXJZZGpsbHl1QzRfWm01eFhoSA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SI",
+        "n_sources": 2,
+        "lead_ts": 1798279920
+      },
+      {
+        "title": "\u2018Filthy!\u2019 \u2018Jaxon Smith-Njigba Just Ended The Rams\u2019 Season\u2019 \u2014 NFL World Running Out of Words for Seahawks WR After Christmas Night Win Over Rams - NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQY1NfMnd5dWFvRWxDSUhkQS1YRDFBeFA2d3cyN2RkSVIyY2F3STQ4eU1EYjNyZ1NicGR5SUtjNFNvNWNQZzdrNDVBSkQ2ZlZES3hPTGJva3NnTlROZWcwZnNKNjFFc2EtOTZfekZIQS1YTk1rQ3FrRTFWLWlFRktsc1lVcFlnbUkzdXhwNEotcnNlZjliM2hMZFhad0NKb0V4S255UUR1a1BsLUpoYnBTTHM0OHpRVmJwamNIbWNtNzlHT3VNNWZxODNvYjRKN21oMVBFRVNKeWtsMWJuTFdHbllEdy1QRVAxX01hQVE0aFZnMDZSRHNneTVmel9qc0dkLTRIUmNkS3o3cFBYWWRWbGUtNndKSzRZbW9IS0t5TVVBN2U1QzJ4Rkw1bVpENlpJV1ZaRkFhVHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NewsBreak: Local News & Alerts",
+        "n_sources": 2,
+        "lead_ts": 1798263016
+      }
+    ],
+    "culture": [
+      {
+        "title": "J.K. Rowling, family react to HBO\u2019s new \u2018Harry Potter\u2019 series - AL.com",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2pKbmZyQ0FuNE4tWEJORTZqNUFWYWZSOUtrUWN2eUp0X2M4SlhqNnVsWVhEOHNtb2p4ejVPdExicEF2RDRnNG9BeVNjdzFBRUlWWHJ0VTE3QlVqOVBYLTNwLXNYYzJtdEdZSC1lczhGcE5LeHQ1WFRCcXpnd01MSHM3RzZqT1Zna0hBM2piNkRxQ2RXbjhv0gGrAUFVX3lxTFBkZU1vbDJCNzRJUnMtMHhDYldVc0ZqemUtOUJKMThkSUFWVFlmQVE0aDBYZG0xNGxHdGxXSXJHMVloQjNEdkFBM08tUTE5ZlAwdXBoajI3WnNwbFlJQk1DTnpMZ0tDOGJFYmR5MVEwQ2VpM24zYi14WFhHcktULXBwd3BCWjM1MkZkRDdoa0JqaVN1VF8zSVR1Vko3Yml2MkxCQ0F6cHlHOTF2VQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AL.com",
+        "n_sources": 9,
+        "lead_ts": 1798327920
+      },
+      {
+        "title": "\u2018Harry Potter\u2019 and the Curse of the Former Fan - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzEyeTlQbHBJUnhVaEo5dWNIc1NYOGNKOHdfUjF0dm1PNUQyMGVXWUxXNXpwX204R0dDZW4zMFdKS2pCUndmbzd4MnFBX1phdS00a3ItZW91QWE2V3J2eHVpMG5mYkFFajlXZFZRekhwem9GdGZRSHR2UFVvVjFxRnd6YUxQdHB3aERuRGgyZm5RWklQSWR6ODlRV1VrcWwtMHc1U1N3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 3,
+        "lead_ts": 1798328241
+      },
+      {
+        "title": "Olivia Rodrigo's \"you seem pretty sad for a girl so in love\" spent six weeks at No. 1 on the Billboard 200 in 2026, more than any other album for the year. \n\nRead more below. - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU29UQmp0T2hpZkxLaEtLZ0swejFhOEpEbmZDZTVuckJlbkcxa0lla052U0FkNWtZakhYY1AtSkF3dlNQTjBOdWpzNU93NHViSFl0NFVXSFdCNzRsLXZkbmVtSDlNaTBZMDdfeE5NMkRaLVZ2aVV0RFRwX3B6SlJhb1FpbUluM0QzNUxkLWNkOTdrZWJIMlFuZjdGVFN4YjR5TnRuelpzQndrQ1ZiUjg1TlVqdXVHRUhUZDJucTdfT2Mxd1BKRWp6b1ZmcWx4Q2ZkZkNLVVhB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Facebook",
+        "n_sources": 2,
+        "lead_ts": 1798326008
+      },
+      {
+        "title": "A review of 'Werwulf', the latest horror film from Robert Eggers, with Aaron Taylor-Johnson as the cursed title character who morphs in the full moon. \n\nRead more below. - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXd3aFYxdnU1bkttQ3ZpZXhpc2RxNXVpcDhYSzhCb0NLNUMza2tHR2hRRE1nRW91cEtEaHZkRHU4VEhFTzhCdmpvUTBWcnNfWFJuVXFCcFRsQi00djA5SENseERjNURoMXA2MFlLel9IRFg3VWhnTldEZTJXcnlSLVp1bVJQNWNrbFNjWFJYb3ZIZzZPd2g4Y2VoMEc5cjRnRVBxWU5rbjhtdG9XQmxuNGVka21Tam92WlkySnYxdEcxOGkzdzZFVzhYV01zdkRyQXVNMA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Facebook",
+        "n_sources": 2,
+        "lead_ts": 1798318809
+      },
+      {
+        "title": "Doja Cat Surprise Releases \u2018Girljunk Mixtape,\u2019 Collection of 20 Unreleased Songs - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3BrdHpESFJ1OEh5Ny1oMV9ESWNhZGhwcEwzU203cllNQ1VuT0RCWE5qZU5QTm15NURwNmdieVJQWWItT3hKbkw5Ti12MDNHakxXamtPaUtwMm9ZaEY1RGdFVVBzc3gta3BrVFpRb05fdzZ1N3VnTDlPTjNqRDlxcHktSVQzaE92QXFpSWlXenZzYnB0RnNidXpiVkUzM09hcDVnMWVDMF9zUTVndlpBTGN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1798317626
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Trump aides ramp up Cuba rhetoric as U.S. calls military movement routine - The Washington Post",
@@ -258,267 +505,6 @@
         "source": "THR",
         "n_sources": 8,
         "lead_ts": 1798318729
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Asian markets mixed as US-China trade truce offsets chip tensions - CNA",
-        "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 16,
-        "lead_ts": 1798180020
-      },
-      {
-        "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 15,
-        "lead_ts": 1798183440
-      },
-      {
-        "title": "Pope Hopes 'Peace of Christmas' Will Spread Around the World - Cambodianess",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSzVmSHV4M1lvdXZfbXQtcVVfbU5pdm9pbVFKV2ozVmRDc1VTaVZ1WFAyZ0FiWmVOV19OWTRYRjRmcmwwcFUtZU1NcVNtQ3pIeVBXczRDWTlVQ1FHcFM0N1VtZ0JvUkFLLV8wU1Y0aVkxeTFGOS11elRHTEVfRjBKNFZ6SDZwV0I3TlcxX1FaelphdkFVSHc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Cambodianess",
-        "n_sources": 15,
-        "lead_ts": 1798174306
-      },
-      {
-        "title": "BBC viewers 'weren\u2019t expecting' AI warning in King\u2019s Speech on Christmas Day - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOckUycTRQSzVNTTdLSk9rTUFaRWY5cWtsYUpEc0lRcGUwMG8xMnFCOW9TdjZkUzJJVHJTa3VyLWlPSnZaY1lDVUZTakFrYklocnlSX2lDLTJDcEg5WjBWeWVxNWpCb29GVFAzbkEwMHFGc1h6Mm4zbmdOQkVQcTlMemdDZkNXUVFhZUdseFJaYUk5QUtud3c1eThYUEUyNWFqWkRoY1pacFJGNllQT1JVLWFfckVxYU5kMWIwZ3VDeEhUU185bkRUZUtfdHNhRjFJeXhaY3NsX1FhRWM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 14,
-        "lead_ts": 1798216313
-      },
-      {
-        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 14,
-        "lead_ts": 1798190810
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Ukraine: Christmas ceasefire largely holding despite minor violations - DW",
-        "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "DW",
-        "n_sources": 7,
-        "lead_ts": 1798192980
-      },
-      {
-        "title": "Saudi Arabia condemns drone attacks on Kuwait - Arab News",
-        "link": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-drone-attacks-on-kuwait-3017800?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Arab News",
-        "n_sources": 6,
-        "lead_ts": 1798234948
-      },
-      {
-        "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast - ABC News",
-        "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 6,
-        "lead_ts": 1798173603
-      },
-      {
-        "title": "Asian shares rise after U.S., China extend trade truce to July 10 - qz.com",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDYtMDdXRkp6RVczTXRyQzl4dEZZRllPaUVDTXA1eXlvdFhGSVhSZTNDdG1ZX0M5STNPczllQmtqTHZqbWM1WGNHWmJvZkFPUUJIWFFxdmYzUjlQOVRWVEFVTEEteEJRX0s3OG9sNHJPc2ZpY2t5SjZEbUNPQXR4ZA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "qz.com",
-        "n_sources": 6,
-        "lead_ts": 1798160067
-      },
-      {
-        "title": "Bessent: China trade truce extended - The Fence Post",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95VVBQM2FXZzhGTEVOdThNdWtGdktfV2VoNG5UZHNTd2NacVBBcVJDbWdwNW5pcnV0RGY4SnpZUzlNeWpKR1BpaTM2N3J3RDJfc1Z2eGpTYW1wMEZWUHk0UUlQUDFTeWRVMzRjRUlCNHVLRnJhR09ibg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Fence Post",
-        "n_sources": 5,
-        "lead_ts": 1798228116
-      }
-    ],
-    "world": [
-      {
-        "title": "King Charles warns technology must not eclipse humanity in Christmas speech - Startup Fortune",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVpGX0FTcnN2MkhmOWd3UXB6OUtOaGRWbjdMX1NHRVdBd1ktUGtBM1A5c0RjWGtYTURwbE9nUVhOQ3ozVDdoR2ZrYl9CMVFxUzNESnNIV3dVOVUyc1dKUHdYaDlieXF3bm0tOVE3UEVfNUJTb2R5eVhmMGRrWUlKNEo4Q0NNd0V6cHU5aEpPZzVWT2lkQk1YdmZHM2RpUk5xc1BPTkZn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Startup Fortune",
-        "n_sources": 24,
-        "lead_ts": 1798215026
-      },
-      {
-        "title": "King Charles warns AI must not eclipse humanity in Christmas message - South China Morning Post",
-        "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "SCMP",
-        "n_sources": 18,
-        "lead_ts": 1798217807
-      },
-      {
-        "title": "Russian missiles target Kyiv after Christmas ceasefire ends - The Times of Israel",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkZRSjRackxXUFNUVnRTaVFsY1p6dUZRTzhuUUpPWDJDeGNSVnpNR0hxLUlNYklodXJfRzQ4TVRzckRWYjVGbmk1QXpiSlhTUU9aOXZDMjU3YkRnYThPV0lyNE9vNkFvQlpmaHVCQkx2dmxMWGFNcGxOaGFObElmbVV1WkM3UF96TzNYWnh0ZEpFdk15OVhzcm5IVVdtY3hNelZ6R1JRemY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Times",
-        "n_sources": 11,
-        "lead_ts": 1798241103
-      },
-      {
-        "title": "Pope Leo, at Christmas, Tells Humanity to \u2018Rediscover the Meaning of Life\u2019 - New York Times",
-        "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 11,
-        "lead_ts": 1798213805
-      },
-      {
-        "title": "Pope Leo laments \u2018darkness of wars\u2019 and warns of AI risks in Christmas message - The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 11,
-        "lead_ts": 1798210740
-      }
-    ],
-    "tech": [
-      {
-        "title": "King Charles Warns Technology Must Not Eclipse Humanity at Christmas - ClashReport",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRDdidjA1c1VQRi1BaTJTQjFNQWpQcTZ2eURnOEdIcEhxd0dlRllHTEZzTGVyWHJWNkVZVGh3R0JuaGl5OGxPTkJWUVdwREhlRk1wXzlxMnZ5MFRNTGp1VFBLQXJwU0ZYWmE3UDVKc1FJTUx6WkpvSndvUkhGWXd1OWg4R0dRSC15VTRhcUZZU1R1eGwzZFdPWGFPMnMwVUwwM3EzNzVHalEwUk80ZmFPWmdncVIzNGxDc0U1Wi1B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ClashReport",
-        "n_sources": 11,
-        "lead_ts": 1798224300
-      },
-      {
-        "title": "King Charles warns AI must not eclipse humanity in Christmas message - CNA",
-        "link": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNA",
-        "n_sources": 10,
-        "lead_ts": 1798226248
-      },
-      {
-        "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances - PBS NewsHour",
-        "link": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "PBS",
-        "n_sources": 9,
-        "lead_ts": 1798223476
-      },
-      {
-        "title": "King Charles Warns of A.I. Dangers in Christmas Address - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 9,
-        "lead_ts": 1798219992
-      },
-      {
-        "title": "King Charles says tech must not eclipse humanity, compassion - CBS News",
-        "link": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 8,
-        "lead_ts": 1798216849
-      }
-    ],
-    "business": [
-      {
-        "title": "Expert discusses U.S. and China extending their trade agreement - NPR",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVQwUjBGNlZIcVk2eTdoZUJlaXBpY1V6SXhQelpkbmlHSllGTXJrVDYwMUdaOFZHVWhMNVVFUFI1eWFrekoyU2w2ZHpyUnlqcFJIZ1lPcTEtYWV6SkFfNWhhRU14WXV3Z092bVVEbnlwWE5FQ2VDQVNUbWZHb0VYZmJXSGRaekNKNDkxa1kzWGY5bFBJYzdNSkFWVF9NSE5XNkZWWjczdHVEbmM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NPR",
-        "n_sources": 12,
-        "lead_ts": 1798192010
-      },
-      {
-        "title": "Trump says he'll sign chip export control bill that Congress passed unanimously - ABC News",
-        "link": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 12,
-        "lead_ts": 1798177825
-      },
-      {
-        "title": "Trump Signs Five-Year Farm Bill, Making Year-Round E15 Sales Permanent - immigration-analytics.com",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1ZsU2VSQjB2cEx0TzZEdUE0SXVrWExOV2ZqSzhPanR5UnVFcGN5eVF2Z3ZSUkd1Q2ltQmdLLVVoNlVEenpsUm1iUFYxcUxzMVVFWVBCeGx0cXU2WlZxOGM2eXMtTDRDd2RyTkZ2M2ZTLWNhS08zNEZyMUE2Ul91VkZVZzBCVFU4UDBjUw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "immigration-analytics.com",
-        "n_sources": 11,
-        "lead_ts": 1798212286
-      },
-      {
-        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 11,
-        "lead_ts": 1798158804
-      },
-      {
-        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 10,
-        "lead_ts": 1798190810
-      }
-    ],
-    "sports": [
-      {
-        "title": "Bears hold off Packers to clinch NFL playoff berth - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iYTctTXZNOGZGN28wMEtHUXcxaGRyczFxbzVxd1h0R1M1M1AwM2NDRkZlbmRrQ3kxNWJEVjBRVUZpdlVUQ1Z1aXhxcFc2QmJDcWk0UXdMZ3R1bnI2WGZ1dkFJaUpDZWNVMUlIdlltMXl5c1Ny?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AFP",
-        "n_sources": 8,
-        "lead_ts": 1798239741
-      },
-      {
-        "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat - CBS Sports",
-        "link": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS Sports",
-        "n_sources": 7,
-        "lead_ts": 1798236288
-      },
-      {
-        "title": "Luka Doncic out for Lakers Christmas Day game against 76ers, LeBron - NBC Sports",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkQ2YW5MbHNZNXU0RDJxVUFfMFlhOXJDWlJvU0hrV1o1Vm9pdXRRVk1ZOHRTUmItRzRRNWpGeW9fb2J0cXhGeHZLRll1Q3ZKdWZQOGJFdWF5c0JKSXNkdzBSemUzNG01VTRKQnFNYll2alQ5Z0Y5dkFOT2F6b3VvM2JsNm14RUd3c1NodDNWc2ktQ2w4S2xSRzB5TTFScDB5OGhR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC Sports",
-        "n_sources": 6,
-        "lead_ts": 1798208775
-      },
-      {
-        "title": "Studs and duds from the Bears\u2019 21-19 Christmas win vs. Packers - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nfl/articles/studs-duds-bears-21-19-232300316.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1798240980
-      },
-      {
-        "title": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals - ESPN",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelhhdzhWSEM4Z1ZNSERWU3N3WU1ZZHFKeW0wUUZDMU50QzYzVV9lLXdLSl9veVpOT0pIX3V0UTloQS1zZzNkWDd2ajZrWjhDT2RaOWdWY1htWXhsaWQ2SHZkN1h3REFiWTlQMEZmT3l0dTlpV1BHYkhNd2RkenY1X3BpT0xLVEY4aE96dA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ESPN",
-        "n_sources": 5,
-        "lead_ts": 1798239900
-      }
-    ],
-    "culture": [
-      {
-        "title": "\u2018Harry Potter\u2019: What The Critics Are Saying About HBO\u2019s Big-Budget TV Adaptation Of J. K. Rowling\u2019s Book Series - Deadline",
-        "link": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 7,
-        "lead_ts": 1798216525
-      },
-      {
-        "title": "J.K. Rowling Responds To Comments About HBO\u2019s Harry Potter Series Cast - Deadline",
-        "link": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 6,
-        "lead_ts": 1798240951
-      },
-      {
-        "title": "HBO released the first two episodes of \u201cHarry Potter and the Philosopher\u2019s Stone\u201d on Friday, hoping to be a \u201ccoming home\u201d for existing fans and give new fans the same feeling that millennials had when the story first came out. - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWVINGlfY3lUN3FjQm1xOVk2YTNySFdTSHVLWFlSUlhiNTc2djZ4bENmVjc5eklfc21PWnFCeVQwemYyLUkwZDBybWMwRkRSTmxVeHNWdDlUa25nODZtY3lKWTRiZmU0aG0zSGhhVldzZDRzdWpPMlBLVDFObi12ekZxQzk4NDFZY1JEalBtRjhCX1oyUW13VFI3Y1dwdXpsRk9Ec1V6SlQxcEtwVlgzb1RzdmhtRFhsQndVR0VqM0J0ME1DVkY3eDZibHlmWExydHVZ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 6,
-        "lead_ts": 1798221301
-      },
-      {
-        "title": "HBO\u2019s \u2018Harry Potter\u2019 TV Series Distinguishes Itself With Key Changes In Premiere Episode - Deadline",
-        "link": "https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Deadline",
-        "n_sources": 6,
-        "lead_ts": 1798214400
-      },
-      {
-        "title": "\u2018Harry Potter\u2019 Review: HBO Series Kills Whatever Magic Was Left in Wizarding Franchise - TheWrap",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SN1lNS3hscWRzTDZyRTRTVjFTTUtDamdPU0xEVWZ1Q0RJYXVwS19paE9NZGNuOGpER2pKLXB4cE5iNDNaMkZXMnJ1ZXpqUTdUQW42U2lFNmpCbEdGLS1zOEtPV2tjc2xmaUEwYlhMRmgtQjlkbFZtbnUtYmt1ak0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TheWrap",
-        "n_sources": 6,
-        "lead_ts": 1798212786
       }
     ]
   }
