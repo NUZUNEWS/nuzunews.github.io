@@ -1,53 +1,51 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-28T10:40:26Z",
- "build_seconds": 21.1,
+ "built_utc": "2026-12-28T10:55:26Z",
+ "build_seconds": 22.0,
  "feeds": {
   "total": 460,
-  "ok": 433,
+  "ok": 438,
   "empty": 21,
-  "failed": 5,
+  "failed": 0,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 133,
-  "failed_names": [
-   "France 24"
-  ]
+  "direct_ok": 138,
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 101,
-   "clusters": 75,
+   "items": 107,
+   "clusters": 78,
    "multi_outlet": 10
   },
   "mideast": {
    "items": 102,
-   "clusters": 83,
-   "multi_outlet": 12
+   "clusters": 82,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 95,
-   "clusters": 87,
-   "multi_outlet": 8
+   "items": 92,
+   "clusters": 85,
+   "multi_outlet": 7
   },
   "tech": {
-   "items": 90,
+   "items": 89,
    "clusters": 82,
-   "multi_outlet": 4
+   "multi_outlet": 3
   },
   "business": {
-   "items": 95,
-   "clusters": 86,
+   "items": 92,
+   "clusters": 85,
    "multi_outlet": 3
   },
   "sports": {
    "items": 99,
-   "clusters": 87,
-   "multi_outlet": 9
+   "clusters": 85,
+   "multi_outlet": 11
   },
   "culture": {
-   "items": 98,
-   "clusters": 88,
+   "items": 97,
+   "clusters": 87,
    "multi_outlet": 8
   }
  },
@@ -62,25 +60,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 5,
-   "Business": 2,
-   "World": 7,
-   "Middle East": 6
+   "US": 6,
+   "Business": 4,
+   "Middle East": 4,
+   "World": 6
   }
  },
- "stories_folded": 30,
- "links_direct_pct": 25.9,
+ "stories_folded": 33,
+ "links_direct_pct": 24.9,
  "promo_filtered": {
-  "no headline": 21,
+  "no headline": 22,
+  "shopping": 4,
+  "betting picks": 6,
+  "horoscope": 2,
+  "not an article": 6,
+  "how to watch": 2,
+  "promo publisher": 1,
+  "stock tips": 2,
   "fantasy advice": 1,
   "puzzle answers": 2,
-  "betting picks": 6,
-  "not an article": 9,
-  "horoscope": 2,
-  "promo publisher": 1,
-  "shopping": 4,
-  "how to watch": 4,
-  "stock tips": 2,
   "promo code": 3
  }
 }
