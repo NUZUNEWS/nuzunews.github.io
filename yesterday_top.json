@@ -3,6 +3,13 @@
   "today_top_by_section": {
     "us": [
       {
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports - The Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 15,
+        "lead_ts": 1798418386
+      },
+      {
         "title": "Trump says he won't sign chip export control bill but will let it become law - ABC News",
         "link": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "ABC News",
@@ -29,13 +36,6 @@
         "source": "Reuters",
         "n_sources": 5,
         "lead_ts": 1798413479
-      },
-      {
-        "title": "Serbia\u2019s student movement says its candidate Radomir Saicic won the presidential election - The Hindu",
-        "link": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 4,
-        "lead_ts": 1798412579
       }
     ],
     "mideast": [
@@ -54,6 +54,13 @@
         "lead_ts": 1798413120
       },
       {
+        "title": "Three explosions heard in Hezbollah stronghold in south Beirut: AFP journalists - Arab News",
+        "link": "https://www.arabnews.com/middle-east/three-explosions-heard-in-hezbollah-stronghold-in-south-beirut-3017996?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Arab News",
+        "n_sources": 3,
+        "lead_ts": 1798418706
+      },
+      {
         "title": "Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks - The New York Times",
         "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "NYT",
@@ -66,13 +73,6 @@
         "source": "Haaretz",
         "n_sources": 3,
         "lead_ts": 1798405920
-      },
-      {
-        "title": "US push for diplomacy goes unanswered amid Iran\u2019s taboo on direct talks - Iran International",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bXdRelhzQkNMZkkzV2VmYVZ6R2lwQ3hWWVdLaExldDJ1UnFWX0pUeTlCUDk3RldlVVoweEZTdUlNTWNablNFVEVTQXNMSXB2MUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Iran Intl",
-        "n_sources": 3,
-        "lead_ts": 1798405904
       }
     ],
     "world": [
@@ -84,32 +84,32 @@
         "lead_ts": 1798417490
       },
       {
+        "title": "Tony Popovic resigns as Australia coach to return to club soccer - Yahoo Sports",
+        "link": "https://sports.yahoo.com/soccer/articles/tony-popovic-resigns-australia-coach-004522878.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 4,
+        "lead_ts": 1798418722
+      },
+      {
+        "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh - The Hindu",
+        "link": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hindu",
+        "n_sources": 4,
+        "lead_ts": 1798417800
+      },
+      {
+        "title": "Why tensions between the US and Cuba are escalating - The Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFRONFBkMWZoSC1DWkIxQVZabThEZHpiS0FKNDMxX0Y4VkpLOHZHZ3lkQTF6dUEzdm5NRkdBcVUyVnlfWFliUVVrSUR0ZnJBYlBWdjJVZC1nbjI4OG1UQTZiVWI5VUpadF9ZZWFKWGMxZFVocUZ6OFdXRGZ1LTdTeXI1SkhUZC0wNmMySWdBSTlYRVk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Business Standard",
+        "n_sources": 4,
+        "lead_ts": 1798416239
+      },
+      {
         "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return - Al Jazeera",
         "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "Al Jazeera",
         "n_sources": 4,
         "lead_ts": 1798414514
-      },
-      {
-        "title": "Organisers of French rapper\u2019s show in Cameroon arrested after at least 21 die in crowd crush - The Straits Times",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2pwWGs3WWdhdTNkQ2xDenVYT3BfMTBKNEVGZFJKdTJwZ0xnVTNOdG5rYXJOeEh1OWlMVVpRZkRLTHk3SGVPVk01S0JvYUNRTG1GU3RiUjdSRXgzN09YNy1CaThjTXpZSUV0OVNnVGdQeUhjaEpjQWk4a2RmNVZ6NlIyRkNNb3phaF84cmt5eUtWOVZzRXhEZXNwTmVGY3ZjLVNqcllwb2NuYThXM3hPUjhWeXJoT3loUnZzUERQVUJLeElw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Straits Times",
-        "n_sources": 4,
-        "lead_ts": 1798413180
-      },
-      {
-        "title": "Australia coach Popovic to depart Socceroos, pursue club role - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTFIMldLQ0dFNU83YzJfRF8wdWtidVlPRy13MHpUbGM2TG5rb0U2bzN1UFgzNU5nRmNsdUNKZE1kWXpLX2gxMzBOVzRtN1hpeXBmTldnX0FNTjVrdlgxNkJSOWRRTXAzOTluWnc5dk1sa3ExN3p3ZFFNdFg3VG1BaXJFODVPREQzNWdKZ0lmQjh0VXptYnNERzdoR19VSWN3aGJkdk03UklOOE0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 3,
-        "lead_ts": 1798417089
-      },
-      {
-        "title": "Congo\u2019s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response - AP News",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 3,
-        "lead_ts": 1798415276
       }
     ],
     "tech": [
@@ -160,6 +160,13 @@
     ],
     "sports": [
       {
+        "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10 - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/fernando-mendoza-throws-241-yards-raiders-beat-titans-139200436?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 3,
+        "lead_ts": 1798418303
+      },
+      {
         "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas - CBS Sports",
         "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
         "source": "CBS Sports",
@@ -174,25 +181,18 @@
         "lead_ts": 1798412811
       },
       {
-        "title": "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw - Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORW56NjlnNlZCZDctcm1ndzdTeXBkT2h2Y1gxUnRJUmZEYU90cDAwbVFobXNGdk1hVnhDZlk4M0l5cmc1Q0p0QmpaRjhETjBnaDV2czZ4V2lVNFhmZG9kQnZuc0stYm9WNjhmTUl2YUZXYW9fSkU4azRDRW14TTZzR3d5ZHZBS0p0LTNCT3ZSV0EzbzVEeUFIRE5zTGpZVDhyWTEtcTZ1WExoLTI0MUJWdUVTRGJxd3FXdk1KTUI5ZmNBZG1rMkZOUUdWbjRuWjlsbmdVdE1zMmV3NjJiLWtv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Sky Sports",
+        "title": "Mahomes throws 2 TD passes and the Chiefs shut down the 49ers' high-scoring offense in 20-9 victory - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/mahomes-throws-2-td-passes-chiefs-shut-49ers-139200453?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
         "n_sources": 2,
-        "lead_ts": 1798416177
+        "lead_ts": 1798418292
       },
       {
-        "title": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-230001128.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
+        "title": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust - CBS Sports",
+        "link": "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
         "n_sources": 2,
-        "lead_ts": 1798416000
-      },
-      {
-        "title": "Who has made Troy's Premier League team of the week? - BBC Sport",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC Sport",
-        "n_sources": 2,
-        "lead_ts": 1798415764
+        "lead_ts": 1798417572
       }
     ],
     "culture": [
@@ -225,11 +225,11 @@
         "lead_ts": 1798400843
       },
       {
-        "title": "Timothee Chalamet Celebrates 31st Birthday With Fashion Highlights - BeritaJejaring.co.id",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBERTlrb05DNWhSc0l4YW9TWDF0NjRVOGxWbml4YU1FQmR5OVhVb0VzWm9ZZHVJS21RX0dCRmlSNU5xaFNzUEFlNFBQX29ONmhyejQwampyUUlEeldZTjlRMlRtWVFVdS1wQ3lnYkdQRDFyZGhhRzdN?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BeritaJejaring.co.id",
+        "title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola\u2019s Concert in Cameroon - Rolling Stone",
+        "link": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Rolling Stone",
         "n_sources": 2,
-        "lead_ts": 1798413300
+        "lead_ts": 1798417490
       }
     ]
   },
