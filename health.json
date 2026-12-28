@@ -1,54 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-28T10:25:26Z",
- "build_seconds": 21.3,
+ "built_utc": "2026-12-28T10:40:26Z",
+ "build_seconds": 21.1,
  "feeds": {
   "total": 460,
-  "ok": 435,
+  "ok": 433,
   "empty": 21,
-  "failed": 3,
+  "failed": 5,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 135,
+  "direct_ok": 133,
   "failed_names": [
    "France 24"
   ]
  },
  "sections": {
   "us": {
-   "items": 104,
-   "clusters": 77,
-   "multi_outlet": 11
+   "items": 101,
+   "clusters": 75,
+   "multi_outlet": 10
   },
   "mideast": {
-   "items": 105,
-   "clusters": 85,
-   "multi_outlet": 13
+   "items": 102,
+   "clusters": 83,
+   "multi_outlet": 12
   },
   "world": {
-   "items": 92,
-   "clusters": 84,
-   "multi_outlet": 4
+   "items": 95,
+   "clusters": 87,
+   "multi_outlet": 8
   },
   "tech": {
-   "items": 86,
-   "clusters": 80,
-   "multi_outlet": 3
+   "items": 90,
+   "clusters": 82,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 93,
-   "clusters": 87,
-   "multi_outlet": 2
+   "items": 95,
+   "clusters": 86,
+   "multi_outlet": 3
   },
   "sports": {
    "items": 99,
-   "clusters": 88,
-   "multi_outlet": 8
+   "clusters": 87,
+   "multi_outlet": 9
   },
   "culture": {
-   "items": 96,
-   "clusters": 84,
-   "multi_outlet": 10
+   "items": 98,
+   "clusters": 88,
+   "multi_outlet": 8
   }
  },
  "video_tiles": {
@@ -62,24 +62,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
+   "US": 5,
    "Business": 2,
-   "World": 4,
-   "Middle East": 7
+   "World": 7,
+   "Middle East": 6
   }
  },
- "stories_folded": 38,
- "links_direct_pct": 25.0,
+ "stories_folded": 30,
+ "links_direct_pct": 25.9,
  "promo_filtered": {
-  "no headline": 19,
-  "shopping": 4,
-  "not an article": 9,
-  "how to watch": 5,
+  "no headline": 21,
+  "fantasy advice": 1,
   "puzzle answers": 2,
-  "horoscope": 2,
   "betting picks": 6,
-  "stock tips": 1,
-  "promo code": 3,
-  "fantasy advice": 1
+  "not an article": 9,
+  "horoscope": 2,
+  "promo publisher": 1,
+  "shopping": 4,
+  "how to watch": 4,
+  "stock tips": 2,
+  "promo code": 3
  }
 }
