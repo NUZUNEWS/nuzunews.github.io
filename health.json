@@ -1,54 +1,55 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-28T14:55:23Z",
- "build_seconds": 19.1,
+ "built_utc": "2026-12-28T15:10:28Z",
+ "build_seconds": 23.6,
  "feeds": {
-  "total": 460,
-  "ok": 442,
-  "empty": 15,
-  "failed": 2,
+  "total": 459,
+  "ok": 438,
+  "empty": 17,
+  "failed": 3,
   "skipped": 1,
   "direct_total": 140,
-  "direct_ok": 136,
+  "direct_ok": 135,
   "failed_names": [
-   "France 24"
+   "France 24",
+   "Times of Israel"
   ]
  },
  "sections": {
   "us": {
-   "items": 93,
-   "clusters": 71,
+   "items": 90,
+   "clusters": 68,
    "multi_outlet": 10
   },
   "mideast": {
    "items": 97,
-   "clusters": 88,
-   "multi_outlet": 8
+   "clusters": 81,
+   "multi_outlet": 9
   },
   "world": {
-   "items": 105,
-   "clusters": 81,
-   "multi_outlet": 7
-  },
-  "tech": {
-   "items": 87,
+   "items": 103,
    "clusters": 79,
    "multi_outlet": 5
   },
+  "tech": {
+   "items": 89,
+   "clusters": 82,
+   "multi_outlet": 5
+  },
   "business": {
-   "items": 93,
-   "clusters": 84,
-   "multi_outlet": 6
+   "items": 90,
+   "clusters": 83,
+   "multi_outlet": 5
   },
   "sports": {
    "items": 99,
-   "clusters": 91,
-   "multi_outlet": 8
+   "clusters": 93,
+   "multi_outlet": 6
   },
   "culture": {
    "items": 99,
-   "clusters": 90,
-   "multi_outlet": 6
+   "clusters": 91,
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
@@ -62,23 +63,23 @@
  "ticker": {
   "count": 20,
   "by_section": {
-   "World": 4,
-   "US": 7,
+   "World": 5,
+   "US": 8,
    "Business": 5,
-   "Middle East": 4
+   "Middle East": 2
   }
  },
- "stories_folded": 33,
- "links_direct_pct": 22.7,
+ "stories_folded": 37,
+ "links_direct_pct": 24.9,
  "promo_filtered": {
+  "betting picks": 4,
+  "no headline": 22,
+  "how to watch": 4,
   "shopping": 5,
-  "betting picks": 6,
-  "no headline": 23,
-  "not an article": 8,
-  "stock tips": 3,
+  "not an article": 7,
+  "stock tips": 5,
   "puzzle answers": 3,
-  "horoscope": 2,
-  "how to watch": 3,
-  "promo code": 1
+  "promo code": 1,
+  "horoscope": 2
  }
 }
