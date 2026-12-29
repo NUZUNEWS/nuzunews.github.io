@@ -1,46 +1,48 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-29T22:27:11Z",
- "build_seconds": 15.9,
+ "built_utc": "2026-12-29T22:42:10Z",
+ "build_seconds": 15.4,
  "feeds": {
   "total": 460,
-  "ok": 454,
-  "empty": 5,
-  "failed": 0,
-  "skipped": 1,
+  "ok": 453,
+  "empty": 6,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 108,
-   "clusters": 82,
-   "multi_outlet": 13
+   "items": 103,
+   "clusters": 86,
+   "multi_outlet": 10
   },
   "mideast": {
-   "items": 101,
-   "clusters": 91,
+   "items": 102,
+   "clusters": 92,
    "multi_outlet": 10
   },
   "world": {
-   "items": 90,
+   "items": 91,
    "clusters": 86,
-   "multi_outlet": 4
+   "multi_outlet": 3
   },
   "tech": {
-   "items": 93,
-   "clusters": 85,
-   "multi_outlet": 7
+   "items": 90,
+   "clusters": 83,
+   "multi_outlet": 6
   },
   "business": {
-   "items": 93,
-   "clusters": 84,
+   "items": 92,
+   "clusters": 83,
    "multi_outlet": 8
   },
   "sports": {
    "items": 100,
-   "clusters": 88,
+   "clusters": 86,
    "multi_outlet": 8
   },
   "culture": {
@@ -51,48 +53,30 @@
  },
  "video_tiles": {
   "checked": 17,
-  "live": 0,
-  "left_out": [
-   "asia",
-   "australia",
-   "bloomberg",
-   "canada",
-   "china",
-   "culture",
-   "earth",
-   "europe",
-   "finance",
-   "france",
-   "germany",
-   "india",
-   "japan",
-   "mideast",
-   "uk",
-   "us1",
-   "us2"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
   "by_section": {
    "US": 8,
-   "Business": 4,
-   "Middle East": 7,
-   "World": 1
+   "Business": 2,
+   "World": 2,
+   "Middle East": 8
   }
  },
- "stories_folded": 33,
+ "stories_folded": 37,
  "links_direct_pct": 28.5,
  "promo_filtered": {
-  "shopping": 6,
-  "horoscope": 2,
-  "fantasy advice": 4,
-  "not an article": 12,
-  "no headline": 28,
-  "betting picks": 5,
-  "promo publisher": 2,
+  "no headline": 29,
   "sponsored": 1,
+  "not an article": 12,
+  "horoscope": 2,
+  "betting picks": 5,
+  "shopping": 5,
+  "promo publisher": 2,
   "how to watch": 4,
+  "fantasy advice": 4,
   "promo code": 3
  }
 }
