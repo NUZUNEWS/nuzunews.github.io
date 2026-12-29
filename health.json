@@ -1,7 +1,7 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-29T22:12:11Z",
- "build_seconds": 16.1,
+ "built_utc": "2026-12-29T22:27:11Z",
+ "build_seconds": 15.9,
  "feeds": {
   "total": 460,
   "ok": 454,
@@ -14,67 +14,85 @@
  },
  "sections": {
   "us": {
-   "items": 107,
-   "clusters": 85,
-   "multi_outlet": 12
+   "items": 108,
+   "clusters": 82,
+   "multi_outlet": 13
   },
   "mideast": {
    "items": 101,
-   "clusters": 92,
-   "multi_outlet": 9
+   "clusters": 91,
+   "multi_outlet": 10
   },
   "world": {
-   "items": 92,
-   "clusters": 87,
-   "multi_outlet": 3
+   "items": 90,
+   "clusters": 86,
+   "multi_outlet": 4
   },
   "tech": {
-   "items": 91,
-   "clusters": 81,
-   "multi_outlet": 8
+   "items": 93,
+   "clusters": 85,
+   "multi_outlet": 7
   },
   "business": {
    "items": 93,
-   "clusters": 83,
-   "multi_outlet": 9
+   "clusters": 84,
+   "multi_outlet": 8
   },
   "sports": {
    "items": 100,
    "clusters": 88,
-   "multi_outlet": 9
+   "multi_outlet": 8
   },
   "culture": {
-   "items": 96,
-   "clusters": 89,
+   "items": 95,
+   "clusters": 87,
    "multi_outlet": 6
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 17,
-  "left_out": []
+  "live": 0,
+  "left_out": [
+   "asia",
+   "australia",
+   "bloomberg",
+   "canada",
+   "china",
+   "culture",
+   "earth",
+   "europe",
+   "finance",
+   "france",
+   "germany",
+   "india",
+   "japan",
+   "mideast",
+   "uk",
+   "us1",
+   "us2"
+  ]
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 7,
-   "Business": 5,
-   "World": 1,
-   "Middle East": 7
+   "US": 8,
+   "Business": 4,
+   "Middle East": 7,
+   "World": 1
   }
  },
  "stories_folded": 33,
- "links_direct_pct": 27.6,
+ "links_direct_pct": 28.5,
  "promo_filtered": {
-  "fantasy advice": 4,
-  "horoscope": 2,
-  "sponsored": 1,
-  "not an article": 12,
-  "no headline": 27,
-  "how to watch": 4,
-  "betting picks": 4,
   "shopping": 6,
+  "horoscope": 2,
+  "fantasy advice": 4,
+  "not an article": 12,
+  "no headline": 28,
+  "betting picks": 5,
   "promo publisher": 2,
-  "promo code": 2
+  "sponsored": 1,
+  "how to watch": 4,
+  "promo code": 3
  }
 }
