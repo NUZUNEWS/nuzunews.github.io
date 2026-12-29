@@ -1,51 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-29T03:47:30Z",
- "build_seconds": 27.7,
+ "built_utc": "2026-12-29T04:02:28Z",
+ "build_seconds": 25.9,
  "feeds": {
   "total": 460,
-  "ok": 451,
+  "ok": 449,
   "empty": 8,
-  "failed": 0,
+  "failed": 2,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Politico Europe",
+   "Reuters"
+  ]
  },
  "sections": {
   "us": {
-   "items": 101,
-   "clusters": 70,
-   "multi_outlet": 11
+   "items": 94,
+   "clusters": 66,
+   "multi_outlet": 12
   },
   "mideast": {
-   "items": 96,
-   "clusters": 80,
-   "multi_outlet": 9
+   "items": 99,
+   "clusters": 84,
+   "multi_outlet": 11
   },
   "world": {
-   "items": 94,
-   "clusters": 81,
+   "items": 98,
+   "clusters": 83,
    "multi_outlet": 10
   },
   "tech": {
-   "items": 96,
-   "clusters": 96,
-   "multi_outlet": 0
+   "items": 94,
+   "clusters": 93,
+   "multi_outlet": 1
   },
   "business": {
-   "items": 94,
-   "clusters": 81,
-   "multi_outlet": 6
+   "items": 101,
+   "clusters": 84,
+   "multi_outlet": 7
   },
   "sports": {
    "items": 100,
-   "clusters": 92,
-   "multi_outlet": 8
+   "clusters": 89,
+   "multi_outlet": 9
   },
   "culture": {
-   "items": 99,
-   "clusters": 91,
+   "items": 98,
+   "clusters": 90,
    "multi_outlet": 5
   }
  },
@@ -60,25 +63,25 @@
  "ticker": {
   "count": 20,
   "by_section": {
+   "Business": 3,
    "US": 8,
-   "World": 6,
-   "Business": 2,
+   "World": 5,
    "Middle East": 4
   }
  },
- "stories_folded": 25,
- "links_direct_pct": 21.0,
+ "stories_folded": 23,
+ "links_direct_pct": 21.9,
  "promo_filtered": {
   "no headline": 14,
-  "not an article": 105,
-  "betting picks": 2,
   "shopping": 7,
-  "puzzle answers": 2,
+  "not an article": 56,
+  "promo publisher": 4,
   "how to watch": 5,
-  "promo publisher": 3,
-  "stock tips": 2,
-  "fantasy advice": 1,
   "horoscope": 2,
-  "promo code": 5
+  "promo code": 5,
+  "stock tips": 2,
+  "puzzle answers": 2,
+  "betting picks": 2,
+  "fantasy advice": 1
  }
 }
