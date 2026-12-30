@@ -1,51 +1,54 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-30T08:25:23Z",
- "build_seconds": 27.8,
+ "built_utc": "2026-12-30T08:40:21Z",
+ "build_seconds": 26.2,
  "feeds": {
   "total": 460,
-  "ok": 453,
+  "ok": 452,
   "empty": 6,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 2,
+  "skipped": 0,
   "direct_total": 140,
-  "direct_ok": 138,
-  "failed_names": []
+  "direct_ok": 137,
+  "failed_names": [
+   "France 24",
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 97,
-   "clusters": 75,
-   "multi_outlet": 9
+   "items": 96,
+   "clusters": 77,
+   "multi_outlet": 7
   },
   "mideast": {
-   "items": 101,
-   "clusters": 85,
-   "multi_outlet": 10
+   "items": 102,
+   "clusters": 88,
+   "multi_outlet": 9
   },
   "world": {
-   "items": 91,
-   "clusters": 86,
-   "multi_outlet": 4
+   "items": 88,
+   "clusters": 80,
+   "multi_outlet": 6
   },
   "tech": {
    "items": 99,
-   "clusters": 85,
-   "multi_outlet": 7
+   "clusters": 84,
+   "multi_outlet": 8
   },
   "business": {
    "items": 97,
-   "clusters": 86,
-   "multi_outlet": 8
-  },
-  "sports": {
-   "items": 100,
    "clusters": 85,
    "multi_outlet": 9
   },
+  "sports": {
+   "items": 101,
+   "clusters": 83,
+   "multi_outlet": 12
+  },
   "culture": {
-   "items": 94,
-   "clusters": 88,
+   "items": 93,
+   "clusters": 87,
    "multi_outlet": 4
   }
  },
@@ -61,23 +64,23 @@
   "count": 20,
   "by_section": {
    "US": 6,
-   "Middle East": 6,
-   "World": 6,
+   "Middle East": 7,
+   "World": 5,
    "Business": 2
   }
  },
- "stories_folded": 35,
- "links_direct_pct": 25.5,
+ "stories_folded": 39,
+ "links_direct_pct": 25.0,
  "promo_filtered": {
-  "no headline": 31,
+  "no headline": 32,
   "not an article": 4,
-  "betting picks": 5,
   "shopping": 6,
-  "sponsored": 1,
-  "fantasy advice": 4,
-  "how to watch": 1,
-  "promo code": 2,
+  "betting picks": 5,
   "horoscope": 1,
-  "promo publisher": 1
+  "fantasy advice": 3,
+  "promo code": 2,
+  "how to watch": 2,
+  "promo publisher": 1,
+  "sponsored": 1
  }
 }
