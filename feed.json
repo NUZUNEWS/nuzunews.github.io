@@ -3,7 +3,7 @@
   "title": "NUZU News",
   "home_page_url": "https://nuzunews.github.io/",
   "description": "NUZU: Real News in Real Time",
-  "updated": "2026-12-31T10:39:11Z",
+  "updated": "2026-12-31T10:54:11Z",
   "items": [
     {
       "section": "US News",
@@ -13,11 +13,221 @@
       "published": "2026-12-31T14:00:09Z"
     },
     {
+      "section": "World",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan - BBC News",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:52:37Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases - BBC News",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:50:55Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Iran says new U.S. attack would threaten the whole region - NBC News",
+      "source": "NBC News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakRvTDNONXFlRDNCcF9oOXJrejlpYk90elE2aUFkZ05EbVFrcjROZnlROWEyWXU0clNvRWRGTDNVT0lxVk51NWNTeHAxd0pLNHJ4dVhjZVd0SlAyc3RacGt2UHB1MUJyOEItNWtIRWFHTklyNi1SUF9YWk84akZpWGRxdVNneWdKdDZ2TVhNd0E1XzcwbUVnVjREY0I4Nm8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:49:43Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Egypt - Urban & Transport - Ahram Online",
+      "source": "Ahram Online",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3VEZi1lNzhVWDhoQjhhUWxuUzUxXzVrbEluWHVKb2xJQU9zVEozVXdBa0xhMU5NNUtMaEF1RHU4RXhyY0dVX05qcWkwbTRST29adFBxU2NZTktEMDFWTG83VmhTbTBNTGwzdWs4RFUyMzdRdURETXZkcnF3c3dLaTI0Tk1hR2hQWjEwbG1HVUVsaGMxNzVWdVMwOXA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:57Z"
+    },
+    {
+      "section": "World",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times",
+      "source": "NYT",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:49Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times",
+      "source": "NYT",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:49Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "10 Nutrition Lessons to Carry Into the New Year - The New York Times",
+      "source": "NYT",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNVhBM1lCYzRVQ3kwTERHZVU5Vk9rc3UtbndMODF1a0RpVi1VOFNzY2Q1cEhwbmdvX2U4SGs5V2tyRnNTOHBWbjVJdjdrMDVHXzJ1bFlfYlgtcGp2S2NCZVpSWDJKZTBxbXNXSDFkekI1ZUpLZF9ObGRWdXhyQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:49Z"
+    },
+    {
+      "section": "Business",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times",
+      "source": "NYT",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:49Z"
+    },
+    {
+      "section": "Business",
+      "title": "National Healthcare Properties Wins End-Of-Year Buy Rating For Its Senior Portfolio - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM3FiS0N4S0oxT1JfRF9lNlhXRUcwMHphN1FlamdubTFiUGZnYVNWeUJHZ2ctaW9DaFEwcDJPeVRlcmpwLXVJN2J5TWpoaXZzNS1lUUhoWUYyR0R2UjhuR3RqUTRMRmJYS3NucGgtUkVEbXBaeGdLTTZnRGc0NHhaUko3RTgwUjA0cmtNUHdXd0t4VVRyRWtRYlhXSUpuOExnNl9lZEU3Y2l6Mm5SdkJJekFCRXMzc2NEYWYwUjQ1OEdNbEJVWWlJZHQxZVVJRFdyV3Fza2E1Unh5UHFtWVh5NC1iM21kNFM4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:48:10Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Iran threatens to kill bereaved families' children abroad to stop memorials - Iran International",
+      "source": "Iran Intl",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GTW9WTmtPSzFPcWtrOUNLNE5vNzl1aTUxZ0dCdzRrUDJDc1RhRlA2RnBJbWpEMlB5QmFtUzVWRmstdFNwODVJb2xsVmFhVW5oQVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:47:53Z"
+    },
+    {
+      "section": "US News",
+      "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold - CBS News",
+      "source": "CBS News",
+      "link": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:47:31Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
+      "source": "CBS News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamEzZllsN2d6cGx4TVFPV2dvV05SWnRZeXVpcE1XNzJZUS1saXBDb1d3M2MyQk1TS3djX2dob29oU1NvY2c4bF94RVNYS1Z3NnBUSHBNSWJIZGtweHJfREZiVnZZak1UOXN1Unp0QTVHb2N6b3lreWFZWHlBdVJnZzJzMzR4X2tnbVdFbUNR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:47:31Z"
+    },
+    {
+      "section": "World",
+      "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold - CBS News",
+      "source": "CBS News",
+      "link": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:47:31Z"
+    },
+    {
+      "section": "World",
+      "title": "Death toll from Serbia munitions factory blasts climbs to 21, interior minister says - Euronews",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/31/death-toll-from-serbia-munitions-factory-blasts-climbs-to-21-interior-minister-says?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:47:00Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Israel Cannot Afford To Leave Swaida Out Of A Syria Deal - Report - i24NEWS",
+      "source": "i24 NEWS",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVvUktRTDVmLWRORGRkZDFjT2k5cHY0N25yM3ZCLWVId2VtbzNtbFhGSzVKR3dob2R5VHBlQk1TZTViRFdyOFk4NXZxdS00Y0hsNjdQbEsxSXRPaF9ZWGJZeTFjLTZpVUxXYlV1RGZOX2kzd2xETTltdF9jdGtoSjJ1SGpIeFhyRll6anEzOFd6anktbmRLU1pGcjZZeEkzWnc0cVFka0NJXzJPdy1nSmxDeWxaQVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:46:21Z"
+    },
+    {
+      "section": "Business",
+      "title": "Meet the Hated 8: Wall Street\u2019s Most-Loathed Stocks - Barron's",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10WWhiQWlJTGRpMTVkWGkxOVhCWnlxbnNnV25jcUd5Y1dJNWhxMkZ5c3JEX1I5eGlUcEpGUWZqcXVnanMzWk4tZ2VlWmNPUkFGNm9CamJoM3VCbnhVbDJJS3pPVTZVaFI2RGZUcXJEMjhibGtRNDYydmlCX09mQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:45:00Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Rave: How a Co-Viewing Startup Is Fighting Its Deplatforming by Apple - www.trendingtopics.eu",
+      "source": "www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMWJqVFNDNW1Lb0hRSlpOUG84T1c4UUNTM3FHcHdSVDlUc2hoZjZVb2JKSExSbFNIdEthQWxYaFNLaGRqRldvNDIzWGF6OXBrTHgzRV8wdlVDVlluY3l0cFRBbWFLTlBNTzAzVDdn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:43:02Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "US Lists Which Cybersecurity Standards Are Most At Risk From AI Cracking - Engadget",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:42:58Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Jeff Teague: Cooper Flagg is the best American player in the NBA - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "link": "https://sports.yahoo.com/nba/articles/jeff-teague-cooper-flagg-best-104140521.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:41:40Z"
+    },
+    {
+      "section": "World",
+      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues - Al Jazeera",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:41:15Z"
+    },
+    {
+      "section": "Culture",
+      "title": "\u2018The Odyssey\u2019 and \u2018Buen Camino\u2019 Power Italy\u2019s 2026 Box Office to $696 Million, Best Since 2016 - Variety",
+      "source": "Variety",
+      "link": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:40:56Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Rich Paul Brings Up Victor Wembanyama On NBA Trade Security - Dallas Hoops Journal",
+      "source": "Dallas Hoops Journal",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGNya3ZBRDFFVmxyTXhoZTN4ZXNaRmdfZ3BIeTl3eTlUdjJmS0J2ZWxTZ1RjUWR6elYzSGp1UWZ6QjMxRmFNUjJuZmI1YkV2a2hoNmVTb0NPYVNyeHRWbVNkNG9jUHZNSG1naFhlWVZ4b0pTUjExd0V6eTRHWkloRHBWdXVGc2hZRk9jRlU5ZXFsVXhRODFkOVlB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:40:37Z"
+    },
+    {
+      "section": "Sports",
+      "title": "49ers-Eagles loses Sunday night spotlight. Here\u2019s why the NFL changed the game - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "link": "https://sports.yahoo.com/nfl/articles/49ers-eagles-loses-sunday-night-120124837.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:40:32Z"
+    },
+    {
+      "section": "Sports",
+      "title": "I also believe that Golden State's recruitment of Kevin Durant is the reason LeBron James is not the definitive greatest basketball player o - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "link": "https://sports.yahoo.com/nba/articles/believe-golden-states-recruitment-kevin-104023886.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:40:23Z"
+    },
+    {
+      "section": "World",
+      "title": "Photos: New Year 2027 celebrations around the world - Al Jazeera",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:38:07Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Iran\u2019s foreign minister says his country is ready for war, and other Mideast news - The Hill",
+      "source": "The Hill",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc1ZvQWFXbnZnbExvZUt4aWNmN3NJRWZPd29ZRWo3Z0tQcFB2dVNqOWhiZXJ1VDFZeDFIbEJLWHhBRlRydHdqSTl6V2t5VjB6WlZVUy1DdHdsakJJMWE5Y3UyLW53VmNzbFZpSjZYODNkMExUMkVnSGFqejBMYUozakc0azZkQjhxbkNFQ2xqRGxPUXVjZm01YlFtc29LbFk1UHBIOTM0Y1N2NnRSYml2a2dhYVRVcmx4aFNHVklhSVBMTm9ITnRSUzJldUx5RHVuSXZtVg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:38:00Z"
+    },
+    {
+      "section": "World",
+      "title": "Xi says China attains year's major economic goals, expects growth of about 4.6% - CNA",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:38:00Z"
+    },
+    {
+      "section": "Sports",
+      "title": "\u201cSeason Starts Saturday\u201d, \u201cNeed It Like Water\u201d \u2013 Warriors Fans Hyped as Anthony Davis\u2019 Debut Set to Coincide With Steph Curry\u2019s Injury Return - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "link": "https://sports.yahoo.com/nba/articles/season-starts-saturday-water-warriors-103548547.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:35:48Z"
+    },
+    {
+      "section": "World",
+      "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won\u2019t be hit - The Hindu",
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:35:44Z"
+    },
+    {
       "section": "Tech & Life",
       "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:34:01Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Tennessee wide receiver Ian Duarte plans to enter transfer portal - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "link": "https://sports.yahoo.com/college-football/articles/tennessee-wide-receiver-ian-duarte-103346525.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:33:46Z"
     },
     {
       "section": "US News",
@@ -27,25 +237,11 @@
       "published": "2026-12-31T10:33:41Z"
     },
     {
-      "section": "World",
-      "title": "Xi says China attains year's major economic goals, expects growth of about 4.6% - The Straits Times",
-      "source": "Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjBVWmNmbXZ2NmVUT0VYSy1xQTBJMEVGYTdudzZoVGtnY3I5ZjhEclhwSk9HVG84N3lJWFlhb0dfby1ybzB2YXpNWVpUWHhiS19xTUtnMWVBZHNWb3NLR2x5dDRIeGdXNE9mMUhHWnVXV3I2R0dJWFZ5TUUtdURCT1VkeFB2d3JMLXBzUVNwMjE5bzNEVEtoR1FFaHUtRHNFWjdRdDZhMW9UN2FrdU4w?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:32:00Z"
-    },
-    {
-      "section": "Sports",
-      "title": "Bowl game schedule today: Breaking down the four college football bowls on Dec. 31 - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-breaking-103049442.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:30:49Z"
-    },
-    {
       "section": "US News",
       "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope - Axios",
       "source": "Axios",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xbmJaeVZDZEx2NG02MG15S3c0RE8yS0U5Y3ViRFk3YVlILUg1NUE3ZDFZLWo3R2FKX0dLUnFjR1VtdUQ3NWFIVWxYUndSZjlEa3V2Smh2bXNRNHRBa05GQ1pwMjhaYmpNZ2hPY3ZDX0Q?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:30:29Z"
+      "published": "2026-12-31T10:30:19Z"
     },
     {
       "section": "Tech & Life",
@@ -55,11 +251,11 @@
       "published": "2026-12-31T10:30:00Z"
     },
     {
-      "section": "Sports",
-      "title": "WWE star Becky Lynch name-drops Aaron Rodgers during recent show in Pittsburgh - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://sports.yahoo.com/wrestling/articles/wwe-star-becky-lynch-name-103000341.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:30:00Z"
+      "section": "Middle East",
+      "title": "Iran 'loaded, locked' against any renewed US strikes, foreign minister warns - DW.com",
+      "source": "DW.com",
+      "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:29:02Z"
     },
     {
       "section": "Tech & Life",
@@ -104,6 +300,20 @@
       "published": "2026-12-31T10:26:02Z"
     },
     {
+      "section": "Business",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019 - TradingView",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObW14ZHMtNVYyMWNZZmZiX3Eya2s3S21jMUlSYjl4ZFBXb1dFdVZBVkxUdnF5VkFQOTVXMWhRM0FDZzRreUxsaU1WLUNvUVlIVTdtSkZUaGFOaGlBMHB6ajFiY3lETFNKT1FtMHFUb3VPVU9tVXRyN29JU3d0YnViaEpTN3pqY2lMYmRwSlZrSUs0cWNQbTltUXgyalI0OFp3RnA0WUJMaUhUZmFyZEEyVnhSUUY2WW8wLVpkMUEycFJxM2F4dGc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:25:50Z"
+    },
+    {
+      "section": "Business",
+      "title": "Reliance Stock: One Very Large Order Doesn't Make A Growth Story (NYSE:RS) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWJBMzlKeHBGVTdvRWRJd3lOSGhYdWNzNG1GUklhblZGX1RSdV9ISHZxQmNYYm5iZ3FDNU0tTnhQQ3drWks3VUx2a1AxTG5xalVyczllNko5Z19XRXMyV3lQVzVLUjNZZmFndHpmSkJSMERsLWNMMXJQTTRfUkNUTjg5WlExMFZ6QVNrVTMxZkZGOC1zdWJjN2lUUW5Tdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:25:37Z"
+    },
+    {
       "section": "Middle East",
       "title": "Saudi net FDI edges up 0.9% in Q3 to $4.6bn - Arab News",
       "source": "Arab News",
@@ -125,20 +335,6 @@
       "published": "2026-12-31T10:23:12Z"
     },
     {
-      "section": "Middle East",
-      "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister - DW",
-      "source": "DW",
-      "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:23:00Z"
-    },
-    {
-      "section": "Sports",
-      "title": "'India don't have the team to win the final': Former CSK batter's bold prediction for 2027 World Cup - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://sports.yahoo.com/general/articles/india-dont-team-win-final-102300565.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:23:00Z"
-    },
-    {
       "section": "World",
       "title": "Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says - The Kyiv Independent",
       "source": "The Kyiv Independent",
@@ -153,11 +349,18 @@
       "published": "2026-12-31T10:22:12Z"
     },
     {
-      "section": "World",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan - BBC News",
+      "section": "US News",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan - BBC",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:21:51Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Why Techno Digital is staying out of the GPU-as-a-Service race, for now - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGxYZ0RWV2dqb25VbnN5YUJ5MDZrblZ0eG1EMWx6U0VLeUlWQ21QWE9GMllFWEs3YWRsMWhxN0licXdZT3ZsM0t3RTdTQWpnRHI3M08xVjV0a2w5Tkw5bmpmOEd6S21ScmRwRXNweldTeE9rRWFqbjVsZ2c3Z0VEdFZvazhQZmJyYmhqN0xidEtibHJsc2czN3ZRS1RMbHU2WDJYZ3IxdXk3TThvODkwcTlhOVlXNEJKTXVkV3lsOWhZSUl2bEp0VkZYME9SYlJ5cGNpRTJn0gHbAUFVX3lxTFB1ZzZBV2M2VUs0ZzU0dmFaTS1wcnNiT3hlRkhrTHBYRDZncG9PalZnMmphQUhxMjc1cUJoeFNoMXF6SW1aZ1NMR2VacVZCN3VULW9yU2s3TC1yQWc3azZHSFgxY1dyLW5fSU9GX3otcTJVSjRNR3VYUjh4VHRfOVlpWkwwSDBMYVpaNUw5NV9YU0EzSk5VXzg2b003cG83YnlFZ3F3aDhpeXRBbWRoMlp2SkVuc2VzTW5nMkZJRGZ0Z2ZPaE5oeGpOV3FVWFNnOTlKR3UwZVZyRTlBSQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:21:12Z"
     },
     {
       "section": "World",
@@ -165,13 +368,6 @@
       "source": "Bangkok Post",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXk3Wl9mNTV5LVZGak1XaVlJdGo1UFBQRkNmQVpBa01ON2xGYUdNSWVYRnlfZ1RQdHFoN3Q5VW1UVVdNLUM3X296UWZQdmFZS0VCWngxLS1kMTRkalhsYWoyVzFPM3RpVWFDdUNLamFJbG5YRGk3Uno1a2E2ZEJsTW8yTWpqcC1CVkdlWnhLbFZlTlVBSWc1dGhfQjItYnlvVkE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:21:00Z"
-    },
-    {
-      "section": "Sports",
-      "title": "49ers-Eagles loses Sunday night spotlight. Here\u2019s why the NFL changed the game - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://sports.yahoo.com/nfl/articles/49ers-eagles-loses-sunday-night-120124837.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:20:46Z"
     },
     {
       "section": "Middle East",
@@ -213,13 +409,6 @@
       "title": "JNF forces Palestinian family out of East Jerusalem home to give it to settlers - Haaretz",
       "source": "Haaretz",
       "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOYVk0NUxXNGJaQkJVS1dzbDFhWXpsZ1dHTHlHUkI3T1d3dFhBUkNmZFQwWDR6M19idmt5anBfbjh0NHNJYkk2a3JDSHl6eHg3RnJ0clJlRmNkTmU5UzBXbDBValpYaFJUWkZmMXlwWWJqSWMxYVJON18weW82Z2J6RnVaUTVJZkY4WnN4OGU1NVhqbGxqZFo1aEpwY2tKemNFTkxQVTFrc0pVTWRWenJtdG5GeDlJa1NxQm1NamZVeTlEUG53MXZfM3RxTUZlRVlENThCcktCSi1EMHBzNmZsdFNJOHRYUzNDNXpGWWhnbS1reEpZaV8tUjdZZUZmeHJkTWw0bFpyeDBjb1FMN1BVaDByaV9mNzhsV3JyWlh2N1JrM3lKdWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:18:00Z"
-    },
-    {
-      "section": "Sports",
-      "title": "Leoni finally earns Premier League debut 16 months on from \u20ac35m Parma transfer - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://sports.yahoo.com/soccer/articles/leoni-finally-earns-premier-league-101800140.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:18:00Z"
     },
     {
@@ -286,6 +475,13 @@
       "published": "2026-12-31T10:13:46Z"
     },
     {
+      "section": "Culture",
+      "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027 - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44UXZzb29fTGpPOG9RUGRxTkNqV19Vck1QclgyY2pVUE13b3B1U05uMzNfMWZ5cWREZFdxeUE2OTFBTVdraHlXN2F0WkRRNTFKMnFCOVYwSTVSeU0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:13:20Z"
+    },
+    {
       "section": "US News",
       "title": "When Naming an Emergency Contact Causes a Crisis of Its Own - The New York Times",
       "source": "NYT",
@@ -301,7 +497,7 @@
     },
     {
       "section": "World",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges - BBC News",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges - BBC",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:11:44Z"
@@ -318,14 +514,14 @@
       "title": "Robots, stepped-up security, and 'adaptive autonomy' will dominate the AI headlines in 2027 - Fast Company",
       "source": "Fast Company",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEljWUJ2TGRJMmE0cWY2ZUhyNzliYzBJbEJ6ZmNwQU9ZZVpucTZYWGpBQ0h3U0tZdVYzdEtvVU9TYmp1UGY3TWkxMHE2R2doWnF3dEVLbk9LNG5RMVJFd1EzNjJxZkg2aXZkLWE3aHQ5TVdSa3NobmpYT1A5dEt0VGVqTXVEN19XcDgwTTFsOFhKdmNqZkp2dlVQeDVoWGR6T201RHhTd04zc3B1RzFEOTVGWVpjSGpDRVFBcFlFS3cyZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:10:08Z"
+      "published": "2026-12-31T10:10:23Z"
     },
     {
-      "section": "World",
-      "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won\u2019t be hit - The Hindu",
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:08:58Z"
+      "section": "Sports",
+      "title": "Mississippi State Football | Mississippi State Football News, Scores, Highlights, Stats, Standings, and Rumors - Bleacher Report",
+      "source": "B/R",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Xy0xakNSVVlLaFJkRjktai1zYmltV2hDWDQ0dDcxRUNyYk5wNG5XTldmemJua2tRai1ycnZUMXRzemFCenVRamtueVBacUZQbWJMUUk4S3U3SHVDM1FBWDYwMA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:09:17Z"
     },
     {
       "section": "Middle East",
@@ -347,27 +543,6 @@
       "source": "Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:07:30Z"
-    },
-    {
-      "section": "World",
-      "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline - The New York Times",
-      "source": "NYT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:07:19Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline - The New York Times",
-      "source": "NYT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:07:19Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "Kids battling addiction, homelessness fuel push to reform mental health system - Bradenton Herald",
-      "source": "Bradenton Herald",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1la1FhMU55c2IzNlloQnB1WGx3UW9GM2NPU3A5eVlvcXZ0THhSYW9hSU1ET0dNTDJmWW8zMENJdzh5c29FTEEwdl9fdkN2cm4yYUFzQjloR01NRXp1Y2VTVkh5aDRLZDRtY1FOVmR4cTdtVHRm?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T10:07:00Z"
     },
     {
       "section": "Business",
@@ -410,6 +585,13 @@
       "source": "Straits Times",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTDJxdTdGOFF1WUl5U3cyTHdUU2ROM3lQbGxCV0hSRkhNWVFZRk5ScnByNlFmT3dfWjNmZ2hjLS1zZWZyQThpZG9zS3lLY3F4aENJQ0JhSmc3bGJWMVVFVkRaT2lHWjdDN0N0ODZHUEo1di1sVHhMX29Sc0ZhMWd4NWQzTnlUZGJwV1RTd20yYlBwWFBjdndORnFVamdkVjVhQmdIMDlnaEZTdzhpcWowNWdlb28zM0ZBRHlzVWNzcFFTQlNGN1FFbA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:05:00Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC) - ReliefWeb",
+      "source": "ReliefWeb",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbE1QMlhjeUdTQmtLWlZmMHJWQlJMSWJKdjFZU19lVmlfV1JTNUFDWmwxSC1saEZwcmJPR3JmSWZzOXB3c3hhX0t0YkZPbFkyYUo2cjJycWlrSnVEOUpwdHJvaVRmbW1OeDN0d1dPTmdlLUJRZVV0dmtydHZXVE40UWVibHNsX1BEYmdmMVhGZ0dmUUd3ck1jaXR3Tm9WWVFnbG54UFpvQmJZTjJTclZlTVRhR0Z0TDJJX1o0cG9XOXUwdmVYeXZvUzZJS09YX2VuWEZmb3QtbkgzRHFqODk2b1NyS0hLdjQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:03:27Z"
     },
     {
       "section": "World",
@@ -475,6 +657,13 @@
       "published": "2026-12-31T10:01:41Z"
     },
     {
+      "section": "World",
+      "title": "The Year When Ukraine Went Back on the Offensive - New York Times",
+      "source": "NYT",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:01:26Z"
+    },
+    {
       "section": "Business",
       "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did - New York Times",
       "source": "NYT",
@@ -490,7 +679,7 @@
     },
     {
       "section": "US News",
-      "title": "How a looming hard-right wave could threaten Europe\u2019s post-war order in 2027 - NBC News",
+      "title": "How a looming hard-right wave could threaten Europe\u2019s post-war order - NBC News",
       "source": "NBC News",
       "link": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:00:41Z"
@@ -602,16 +791,16 @@
     },
     {
       "section": "Tech & Life",
-      "title": "Stonehenge opens for weddings in 2027 - Popular Science",
-      "source": "Pop Sci",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82QmNuQTlqN3pvZXZOWEcyQUVaSVloT2UyV1dhaVJKVWFGQTFKNDFkUmxGMXZXSnh5OGRtSHhha21uRGVYbWR1ZzNpRU1RV3E3dDgwdFhSazAtNWs3b1p6YVpuSmotNG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Netflix Lost Its Halo in 2026. Why 2027 Could Be Its Comeback Year. - Barron's",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWlp2enR0bkppY1BZYllwdmxiY1dGT1g0cXY1UjN1SFRhUzVCTlQ3UlhNX3V5OXBaWVcxa2FHLWVVbExsVjFvZjYtZDBtZ0pVZm4tLWkyZVphaUFNOGxfX281MWh3dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:00:00Z"
     },
     {
       "section": "Tech & Life",
-      "title": "Netflix Lost Its Halo in 2026. Why 2027 Could Be Its Comeback Year. - Barron's",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWlp2enR0bkppY1BZYllwdmxiY1dGT1g0cXY1UjN1SFRhUzVCTlQ3UlhNX3V5OXBaWVcxa2FHLWVVbExsVjFvZjYtZDBtZ0pVZm4tLWkyZVphaUFNOGxfX281MWh3dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Stonehenge opens for weddings in 2027 - Popular Science",
+      "source": "Pop Sci",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82QmNuQTlqN3pvZXZOWEcyQUVaSVloT2UyV1dhaVJKVWFGQTFKNDFkUmxGMXZXSnh5OGRtSHhha21uRGVYbWR1ZzNpRU1RV3E3dDgwdFhSazAtNWs3b1p6YVpuSmotNG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T10:00:00Z"
     },
     {
@@ -637,6 +826,13 @@
     },
     {
       "section": "Culture",
+      "title": "Netflix Lost Its Halo in 2026. Why 2027 Could Be Its Comeback Year. - Barron's",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWlp2enR0bkppY1BZYllwdmxiY1dGT1g0cXY1UjN1SFRhUzVCTlQ3UlhNX3V5OXBaWVcxa2FHLWVVbExsVjFvZjYtZDBtZ0pVZm4tLWkyZVphaUFNOGxfX281MWh3dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T10:00:00Z"
+    },
+    {
+      "section": "Culture",
       "title": "Today\u2019s famous birthdays list for December 31, 2026 includes celebrities Ben Kingsley, Bebe Neuwirth - Cleveland.com",
       "source": "Cleveland.com",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWc1QnEyeXVTSEpJQ3Vzc04wQ2JlakxndzExc18xaU12YWFXVlRYUGVPT2tzTHdaMTVodVRIeGRYclJ0a2ZFZmVIeHdSejZsU3o0UGdhUTFRZk5aOTd1aEhZcnowYUVFX0Q2Q1FtenlSUWd5QWNOaXU0cnQwQ1Ribm1iazZzcVU3eGtnMW5CSVpMeERYZWx3VTk2U1JnRHRJeXZ5N2ZOY21EZDh6WXpnaWdDQVZ3X044aWNuSDQtZGxYSU5EWTlKdzBjY0JBV1ZHenRHa2ozcXk4X0tFcVBIV3RZV1Q?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -653,7 +849,7 @@
       "section": "World",
       "title": "Rethinking how South Africa pays for free education - Daily Maverick",
       "source": "Daily Maverick",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ0NYNWVHZDhQU0lSaFJKOFJjSGJiVVAwYlNnMnhuajVhX0dGcW5ZTzc0SWp0RC0yOUhJbEk2U0t3YjF1Ul9QVllUMGU5M0hUZVlTazZBeGZBWG40eHpxVVlKYmtxWll3aEdFN0J6WF9EQ2Z6MVg0dVRZWDJYRzA5dUJDT0x3ZTliV0QtQjR5RTZFRktGdXZfWnZXa3BQa2xLcU9DS3ZvU0loNkdmdUczNHpmRjVCOExkc2dpZWpSX3FUZlVLMjJIZ1VpSlhzZzRLVmJ3Ylp3SzFLclV6UWc1eQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQd1Y4Zm1fSk9OM3R3QWJHYlV1XzJvRGZ3bTBuV0syaHVfWHBRU0FGeGZXMTlQMHJISXIwQkN6ZlI2TGZTNzd1TFVvbjgxc1ZfTl9WM1g0UlZROFEzb1ZyVmdVMlN0Z1BvYW5IU0tHZlJxXzFsUWkzYjVKNFV4SS1tX2FneGxOV0J2V2FLc2g5V1dnSHVhZmtFVzZjdndsWUdTci1NWlpMNTJvSWttMHAydTk3MGs1SGZTbUZDa210cFlqV3JoU29ZbVJWOFcyY19KWXBrTzhQZ2w0RXRqM3Nab3VCNG5McXp0Vlc4REZiY1EtWDFwV2cxLUVUMTZlVXB3UWdKbkwwNGZkekh6T3h2QXdPTzJmTDdUZHlHSnRFTXl2aXB4d3c3cGdPSVhrdTN4eE9sc1MyRmpHVmxnd3NRclNTb0toai1pSWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:59:23Z"
     },
     {
@@ -688,15 +884,8 @@
       "section": "World",
       "title": "A Christmas wave of AI-enabled cyberattacks hits Asia\u2019s banks, hospitals, and airports - Fortune",
       "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXRHRThXa0FseGE4N1doWWVwQV9XRG9nSU01dXJLOW4zOVl0TVFieXU2MzdqWHRkdnlOMlZiMUFaRzBWSHZMbWQ4Ni1jUTZkUktSZ19NWEN2bnpzemxNcVlid01WVk5tenEzT3V0Q195WVF0VE5uaVZCNDUxbkdmbVhmZERfWXVJUVY5ekhKVUM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:57:00Z"
-    },
-    {
-      "section": "World",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - NPR",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:56:52Z"
     },
     {
       "section": "Middle East",
@@ -762,6 +951,20 @@
       "published": "2026-12-31T09:54:04Z"
     },
     {
+      "section": "Sports",
+      "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list - Motorsport.com",
+      "source": "Motorsport",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeFRFczVBM3pWd2JaWGxiY0l0RmdmUDA0UVpya01lNEJXd0V5WlZINW5hZWFTZzRubzJNRkxOZVdieXFqU015TWVHX25mbTlRVUh0Qm1qTjI3NW9WTEdva1JFMTlCYnBKYmlKdEx2Vk1Qc3c0M252SDNmNkVmeVZkdm9TZDh2X3h1eVQzS2Zoai1VS21oTFluUXdwQlRjZlIzbG1OOGlaU21lUHJKaVlGa0RmQXM2aldZb0s0cmpUcTU5TVEtZlMxMEZCbEtPajRrWWs2dUVrZWlscEI4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:53:53Z"
+    },
+    {
+      "section": "US News",
+      "title": "Flood, avalanche warnings posted as California braces for year-end storms - CBC News",
+      "source": "CBC News",
+      "link": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:53:14Z"
+    },
+    {
       "section": "Middle East",
       "title": "Palestinians hope 2027 finally brings peace after years of Israel\u2019s war - Al Jazeera",
       "source": "Al Jazeera",
@@ -781,13 +984,6 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN3NpVHQtN3N6bEpPRzF3VnJwSkQzNDFEbFZXNGJLcGEtcUhjcDJlUG13VXZnLU1ISXhnZWx3V0pfeXFIRkNWVWdaUDk4OHQzZzYxWXZFTFlobDg5T1VqNGFINFlOSFpNMkZlUVZBQ0xHVXpZc2NjUkFlYnBFQm1RWHMzc0FrRzFBNVJrQ01iaEdzWmppeVAtVldET3lRTEctZ3RPczV3aUtJNXBCczJhODNZRTVmbWVzcWg3Y1hYdjZLR01BXy14Vmt2YWF4NlJzd3dDTDlKbm5oSE1GS1BTcE1vUWQzdFJQWERn0gHyAUFVX3lxTFBvN0pWb1ZDZWI5YUh2V2RmT0NGSF9yMjFqZ1I1MGR4cmNJYXdPalRsLTFabl90ekF6YzdMT1FXZmxJZWw5YVNQT3JaV21MZ2FsaG5icGFYUkRPWXFIU2k2X3NyQVlfZWg4clJnREVCa1FSV01sckQ0Nlk1MWdGR2VxRFVYWTlRU3RtRW1CUjE3U2pKOWgzcW1raEhhWEpJZDU1aHMxVmJRdy01WlIxTU5iT2lBdWh3VHFjYjhULWRmM2FEUHFsZ050VEZibXByYzdqZ0RCX3lVTnVmeTJqZnFkYm1vbkx5QXQ1aFM2T05kYWJB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:48:59Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "'Locked and loaded to confront aggression': Araghchi warns US against striking Iran - The Jerusalem Post",
-      "source": "Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVVNKVjBZVEQxTG13WEhzUDdQdWhLOVMzMTlZXzIwRXJ0eFE2OHdVaW5qRTA4RnZSZzFsTVkxWkl2OXNIeGxLNG1wdEdkZWx5d3dWbVVfd1pNckRxRE43Ml9Sbzc4RzZGekE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:48:38Z"
     },
     {
       "section": "Tech & Life",
@@ -826,16 +1022,9 @@
     },
     {
       "section": "Middle East",
-      "title": "Iran says new US attack would threaten the whole region - Al-Monitor",
+      "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Al-Monitor",
       "source": "Al-Monitor",
-      "link": "https://www.al-monitor.com/originals/2026/12/iran-says-new-us-attack-would-threaten-whole-region?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:46:30Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems - Al-Monitor",
-      "source": "Al-Monitor",
-      "link": "https://www.al-monitor.com/originals/2026/12/turkey-says-us-must-lift-sanctions-restrictions-after-removal-s-400-systems?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://www.al-monitor.com/originals/2026/12/turkey-expects-us-start-lifting-sanctions-restrictions-russian-made-s-400s?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:46:30Z"
     },
     {
@@ -865,13 +1054,6 @@
       "source": "Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHRtRlpyYVhWOXlwclRkS1Q3OFdXZ0xNSXRaQjRMdjFja1J1V3ZwTWVLR1l2cThJaXVzLVFBQ01Zb1ZtQ0ItYmVKZjQ5UlFXNXFtTVBuMDFaMlNiQU9EdVJabWhjUHhHbjI2VDQ4bDdxSmg3bGZTYjA2SUVfSkpzUkw0cjZNRHZwZEliRnh5ckI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:45:00Z"
-    },
-    {
-      "section": "Business",
-      "title": "LandBridge: My Thesis Worked, But The Risks Grew Too (Rating Downgrade) (NYSE:LB) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUxMa2pXRkZqbmxxakJLeGF4U1U5YjNoVFhQeWR0RENGa3RVclp1LVdTLTJYWWliMVBqRl9PMHJKUTl0UnY4NjZ1MDBlTG5hckJ2Y190eVJ3RXRjaDgwSzh6c0FOX0QyRldETW1QSEItQWFhS1h5a0drUEoxaDBlbFhOLURTM29JUVlIeHVXTlFKc3EzZWhoYXN0aVVENjNZWDlFcTM3RWlQTTI3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:44:40Z"
     },
     {
       "section": "World",
@@ -923,13 +1105,6 @@
       "published": "2026-12-31T09:39:01Z"
     },
     {
-      "section": "Sports",
-      "title": "Crystal Palace 0-2 Bournemouth analysis: Subdued Palace miss Mateta threat - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNnNNajk2d1RaQS16cGxWUGZTTWlFRmM0el83R3VDR0FzYnppS0g5SDdJdDEweVNmMHNaTUphQnNHWkpqSUFmM1NJd1NUd2NhV1RuUjJZTXJtTGh2d0d4b0EyT0thUlJwVFIxRGQ5QjVjb3R3MW9rdUxsSmVSbTExWldoVlE2NjVZSDAtX1hQcHgtX0xhRGI0RGZhcFdaVGhWSlBDZ3V0am4ta1F0WXh4YXU3cURZbTA0UmphMk95SG43MU1HUXpMb3pjRlA3enRDZVROLTVSMUJUU1dXUTdsQnlPVklva0ZjU2lrQndIM1ZqUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:38:15Z"
-    },
-    {
       "section": "World",
       "title": "Merz: Supporting Ukraine Is in Germany\u2019s National Interest - Kyiv Post",
       "source": "Kyiv Post",
@@ -938,10 +1113,10 @@
     },
     {
       "section": "World",
-      "title": "India news: More than 60 feared dead after avalanche buries village in Kashmir - DW.com",
-      "source": "DW.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVU2Ri1SdzI5YnZIRWpQU01CR1ZiVFBWczlTNzhwU2lnVkIyWkpSNUliS2E5S2pTdnZyV1dKeEx3YlBjMFJrUFBVbzNpV3NMZEdaV0FPWEtFejctXzBicU03Q2x2Nm9wRnlzQTFtT3kxQ2xZN3JoUmMweHpwd05LWHQzYUhISko2TjBsSEdGaGZ1MXM3LXZGVW1rN05uSXFJTkd0V0hWNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:37:39Z"
+      "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:37:15Z"
     },
     {
       "section": "World",
@@ -976,7 +1151,7 @@
       "title": "The top medical advances of 2026 - STAT",
       "source": "STAT",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96SGx5UzFRZGpJRTJpUVVpNEZ3c0VzdW5NN29STEx1Z05WREtKWU1xMFFUa25nTHJCWlpqQ3REY2tDa1RBbEY2cDlqX3Axei1kTVdWY0p1R0xZRUdfdktYUDd3WEFUZXNaSFd4NXBZMHlCNDA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:33:43Z"
+      "published": "2026-12-31T09:34:09Z"
     },
     {
       "section": "Tech & Life",
@@ -1000,6 +1175,13 @@
       "published": "2026-12-31T09:31:54Z"
     },
     {
+      "section": "World",
+      "title": "How Chinese Carmakers Are Avoiding Europe\u2019s Tariffs: Building EVs in Spain - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:31:39Z"
+    },
+    {
       "section": "Business",
       "title": "How Chinese Carmakers Are Avoiding Europe\u2019s Tariffs: Building EVs in Spain - WSJ",
       "source": "WSJ",
@@ -1014,13 +1196,6 @@
       "published": "2026-12-31T09:31:10Z"
     },
     {
-      "section": "Middle East",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - The Washington Post",
-      "source": "WaPo",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRksyQU44MmRpMVNCMVRlTTloVFJUNUxxZ2xKb1U5b05Zd09NLXZKMlZGYzNEUmN6N2tQNVZ2cEljY3pFVi14Q1JldzI2U25DcFA5c255ZE9MQ0FxQUllSWtaZnFpZzJjcy1QLV9XQnVOdUxqX3RMZ2pCVVVSOW1La2NGWGJQY2cxQmZhX2pzdUR5eUpSNTc0Y3dMcHRCbDZuY21JSW4yR3p5R1k3YjJ4N1RoNWpadjg4Ml9LLTVfWXQ5OXo5a2dUcEVIYU8xWkpxWmRuWGlrdDFkZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:30:17Z"
-    },
-    {
       "section": "World",
       "title": "Iron fist against corruption and countdown to 21st party congress: 2026 in China politics - South China Morning Post",
       "source": "SCMP",
@@ -1033,20 +1208,6 @@
       "source": "STAT News",
       "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:30:00Z"
-    },
-    {
-      "section": "Business",
-      "title": "Here's Why I Am Downgrading Anthropic After Its 90% Run (ANT) - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlVtT0JFYTlLWC1ZRTk4R0FxTHhTemdSNC1NLXZIeXF3Q0J1Z2dObHRuekpmaWlTa3ZfVENLWVA2QzZDT29FWTh0REFtNTNYWVBJenVBcjJBWjRvVWFQb0RNSFpQQlFZQzNvWGN3bmxHbkQ5UldyenMwTlo5WFVKd19ySWMyNktwSkNudFBRRjk4STlwYkZnaHczdURTd0ZNeHVBWg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:29:52Z"
-    },
-    {
-      "section": "Business",
-      "title": "PROG Holdings, Inc. (PRG) Stock Price and Data - Business Insider",
-      "source": "Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zUG1YendFdGlXbEZPek1LYllHT0FFazJ4dnpYa1JTWXJKUUhEOWtoQmFFS21VLXU2NVdsc3JpYWdvZC1Cd0xlNmRfT0FIZUVsUXpqRFFXNFY0QU9wREVvYXFLc2pHS2M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:29:41Z"
     },
     {
       "section": "Middle East",
@@ -1084,17 +1245,17 @@
       "published": "2026-12-31T09:25:16Z"
     },
     {
+      "section": "Middle East",
+      "title": "Israel unsure if US will cut Iron Dome, David's Sling and Arrow funding - The Jerusalem Post",
+      "source": "Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XXzlLWkdNdmt6ZjBiM05zODdNUXVFRlZZeHZnaW1jeDd2MVZYaXpxdUxTUjRTeVE1UVpBMDdkSnF2NlF4YVpzSl81M1U0NnZmUVNPVmxyX3VSNXJYVW16bmQ2dkRYV1ZZUzdUUVlR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:25:01Z"
+    },
+    {
       "section": "Tech & Life",
       "title": "On a budget? Here are 7 tech gadgets under $100 our editors loved in 2026 - CNN",
       "source": "CNN",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcHY2TlBaM2FRbVRMVnpHNlNOV1pZRkNuZFdtc2d6WGRmangtclloNUl4anRNd0ttQlU1bW5wZXo3SnN0Q09mYnpEQS1jMk5LczFSaTk5SnFRbDhzanN6MjRLSG9LUnNBYmQyRVNjN2s2OFMzdjEtV3I2UFRSdGQ5WmE4Q01fOXlDcmVfMDVIV1Bwdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:25:00Z"
-    },
-    {
-      "section": "Culture",
-      "title": "Find out what issues will likely dominate North Carolina\u2019s health care landscape in 2027 - North Carolina Health News",
-      "source": "North Carolina Health News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0k5RnB4eFNpQXVYSXQ5QkxvY3ZVZU0ybGNiMVVzZUJFMGQwWXFSOHVWNjdxV2Nuc1hGVU51RWlyTFdlYnlZZExtVFBKUy1nczdwSkpab1NpQ0VhSEtBMXhOeU5Kd1U0MFE1NTFhTUlaRDZTUE13aDZMWjRBaWtrSkJkNUVhdVVUSjd6aDZsWWNScTdJUnpWZ0psT2RDbjRtMXNERm5OOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:25:00Z"
     },
     {
@@ -1103,6 +1264,13 @@
       "source": "Asharq",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41RGxYbVRrYnc1QWVLcjJOZWYzVmVmMWhJT1cwQ0k5cFJya3NWMUFILVBoRWVzcjhEUlJZa0R1bjJYNXVUUW5hWTJJVU5hRVlHdExjX1AzV0tQSXV2NGctcVc1cUstdzJZZGxrRm1Jcmc1dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:24:30Z"
+    },
+    {
+      "section": "World",
+      "title": "Xi Tells Putin Will 'Maintain Close Exchanges' in 2027: State Media - Cambodianess",
+      "source": "Cambodianess",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXhZcW1RSTRIOXU3cVlxTDUzWW9QUV9lbmNRSTNXU2U2dDctVWF4YzNzUXJBMktBZ1RSQV90SnhtZnlpX3NRaEsyMkh0Z3pWWVlTbE5sS0lBM3dHN2tpNmZ1Mk52UDhuMXZyLU1pdUx5WFY4dllVMjR2MDF0VXN2SkFuZncwZGVHczJwRXEzZkhFOE9SQk9LYjIxcXJOTXYwVldERW9zZmFfQlU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:23:42Z"
     },
     {
       "section": "Middle East",
@@ -1126,25 +1294,11 @@
       "published": "2026-12-31T09:18:36Z"
     },
     {
-      "section": "Middle East",
-      "title": "Times Square: New Year\u2019s Eve Under Tight Security Amid The Threat Of Renewed War With Iran - i24NEWS",
-      "source": "i24 NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMTNyWEV6cDB5WjRsOVlHY1paNWVld3pLcnRHclFoQzZBM3hwTnJpUjBhZ09hanc3dTlmQVdMR1FVRFZITkxiZ3JCYVlqZHh5RHV3cHpqSHl1R1NoanZadWN0X1RnNWpJdTFISWZTemk2REdid3Nld3ZuOXBvODQwc0d1bmtvRU9zVUtzSldVSEw4a0Z3eUJKVWFoQi1qTXdock1nODBmbG5udHl6bWtFYmlFN3VYc0ZmbUpwV3AxSlAtaUpwVzJ0bkxXcUVLdHRGVXdDaTZ6TjJqS0F1SjRrSkN3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:18:00Z"
-    },
-    {
       "section": "World",
       "title": "Municipalities prepare ahead of system to draw external participants to local events - The Japan Times",
       "source": "Japan Times",
       "link": "https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:18:00Z"
-    },
-    {
-      "section": "US News",
-      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
-      "source": "NYT",
-      "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:16:27Z"
     },
     {
       "section": "Culture",
@@ -1175,6 +1329,13 @@
       "published": "2026-12-31T09:15:12Z"
     },
     {
+      "section": "Sports",
+      "title": "Here is the latest Big Ten Conference sports news from The Associated Press - kens5.com",
+      "source": "kens5.com",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMGZYLXFMc3Rjb0ZwX2ZneTBtN2VGaElfb0FDT1lWcmNjVjZzeXBJN2xVTWtRTUJ2U3MtaGRoeEN4eDNTQm1feTdhaGRKU3lXWEFhTTNySHRwZl8tdXhXbjMxMWJzaHBiYktPVVFvc0Q2M21XeEhTaUN4SGFVYlJSUGRhZDlfeEk0LVV2R3pJbG9VRjVkcF84SEQyVFVadmJoR0pCVlhjUVdMaFh3R2FDMl94SzZpdXlOX0dIWjViMFlWMkRGaUZRa1VoVnZWUFpQY0NYREFCeUNNS0o4S1NUN0xYYmFibENSUGhDVTg1cGU1eTZHQjRQMnJySUJucXowcFUzcA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:15:02Z"
+    },
+    {
       "section": "Tech & Life",
       "title": "How to submit | Quantum Information Science - Nature",
       "source": "Nature",
@@ -1182,32 +1343,18 @@
       "published": "2026-12-31T09:14:17Z"
     },
     {
-      "section": "World",
-      "title": "US rapper Future accused of raping ex-girlfriend - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "source": "ABC News",
-      "link": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:14:11Z"
-    },
-    {
-      "section": "World",
-      "title": "'In defiance of death' \u2014 In Kyiv, a Christmas ballet tells a story of resistance and immortality - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "link": "https://kyivindependent.com/in-defiance-of-death-in-kyiv-a-christmas-ballet-tells-a-story-of-resistance-and-immortality/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:13:35Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "Tour Bus Crash in Turkey Kills at Least 23 - The New York Times",
-      "source": "NYT",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:13:16Z"
+      "section": "Tech & Life",
+      "title": "Science Service, Inc. is collaborating with JSTOR to digitize, preserve, and extend access to The Science News-Letter. www.jstor - Science News",
+      "source": "Science News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzdXSHRTRkZFVFZXMTc2OEF3R2l6WU5DVHFIeEI1NFBhNDNQNThzRkNOOUlxZzBxcDhNWkRyV1FiWXAwbE1tZ2xsaEdEUFNSVG8ta1BmR1dPQlo5NU9xWm5FaktWWXUwMzI3VE92Nm1XSnJjamVHSzBsZUtYQXlMX3ZhVkFjc0lrbWhCSWZWSXRjM09mdVFGTVRUYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:13:38Z"
     },
     {
       "section": "Sports",
-      "title": "F1 2026 recap: McLaren\u2019s title defence falls flat in a season of contrasts - Motorsport.com",
-      "source": "Motorsport",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTJ6Z190b0pCZW1qZjBaWnpvdVZjWDBkQ0NNQmJWbjR6ZzY5ME44S1d0c1l4OXlJendNY3E5TEczRkUtMjNiUWZteV9OeFM4VGY0RzlIdVhxRWdNaG5DVFhLb0t0SXdfU2VnY3VuYVBGY3ZhYTYzYl9Wcjl3bjdjNzVfbWtwaW5pUTkxbnNUcnljdDFpQUR6X2ZSa3kydDdQT1p6cHZCNXpUUnJJMzNSNEdXVE5paVBZ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:13:06Z"
+      "title": "Italy Cricket Team matches, scorecards, news and statistics - Cricbuzz",
+      "source": "Cricbuzz",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTUlzb0xJZlVvdUN1ZnJTYUtNa3FoZ1VwMzVwSTBkN0J1ZVIyWWtLaVdFVFhhVHMydzFtTTlHX3RuMV9WQ3BMQTI4bDhPcjdBUmFzbXlMTnpBX2Z3bzlfNHJGSThyUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:13:31Z"
     },
     {
       "section": "Middle East",
@@ -1215,6 +1362,13 @@
       "source": "Foreign Affairs",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZxckJ4U21pNjZmRC1MLTA1Ykx2blUxRjdfQXJRODMxV0tJSklKdWZoQTNUT05GR1VQTmVwS0pJRVk4aU9Xb3hISG1EaDkxZWNITktYb29POWZaQk1icjJIQUl3cmxyNGtIc1Y5Q1lhZTRrQ2VqejdTRkFPc0ZlN1djMklYUm95dEhvYXZINVZQTlotdmVJMnZxV3g?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:12:52Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Loneliness and the human brain: insights from neuroimaging and priorities for future research - Nature",
+      "source": "Nature",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYTh0aThjWG5nYUFpWVNLZGRfV0dKSER5T003c2RvM040dlJvWlAzem5qU3lESHRnWFRGaDZsWTE4aDhtd1BCVmJmVjdVT0w3VGljd0JUR2ttVnkzRE5NdGk4akVIYjZqVnBGOFNvNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:12:35Z"
     },
     {
       "section": "Sports",
@@ -1246,10 +1400,10 @@
     },
     {
       "section": "Sports",
-      "title": "Washington State Football | Washington State Football News, Scores, Highlights, Stats, Standings, and Rumors - Bleacher Report",
-      "source": "B/R",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqZVFXTHZtS09HbGNGTjBhazVNM25waEVOdHJ5di1KZlhXYkNITV82SWt1d2kxSU54T09hQ0Z0Rklsd1Q3V1FtNldvbTA1WWRRa2RXa1FMYjlNZ2M5VjRTOVpR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:10:04Z"
+      "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites - NCAA.com",
+      "source": "NCAA",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnpLeV9HU280UnA2amdzLXdZZ1l1MERzM0o5M3FaUFB5amdKQW9NR2xXQlFycGw0OGtaVWpNeHlaV0lORWN0UjVsaUFZeGtmUEtWNGFQZmtRaFBLU1NqalRleWtKMmJEeDZ6bmltdGRCTW43YVhtQmJURmdsVFNTRE4zeklUdkI5c3FiQkVYZW43ZzdzdzJ0Vy1uT0FrUVo3Sm1OVUs2MWw2ejVFVEFCNHA3RlA4a1ZGQ2fSAb8BQVVfeXFMTmtnaXY5TFA3VXFwaVgxVTZnTl8wdTE1S2FvNVI3dHotTDhPNjA5cmN5MVVNM3Z0QUF3eFVBaXM2Q0VOTGdXZzU1SlVGWWJkX09iSm1WY1Jxdk1JZTdpMkdXd25vbnhmeFIzek5HY09nUFRkWi1QOFVPanB4c3dmUUpSa2VQQkRUT0ZwZjFCY2JqRnlwZmljSEJSRVE0XzFma0I0cTZpQmNEal8yOFdSX2VZWGVEOEpITkM1aGVCTzQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:09:15Z"
     },
     {
       "section": "Sports",
@@ -1280,25 +1434,11 @@
       "published": "2026-12-31T09:07:33Z"
     },
     {
-      "section": "World",
-      "title": "Russian attacks kill at least 2, injure 37 across Ukraine over past day as US-monitored New Year's ceasefire begins - The Kyiv Independent",
-      "source": "The Kyiv Independent",
-      "link": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:06:44Z"
-    },
-    {
       "section": "Sports",
       "title": "Newcastle 2-2 Nottingham Forest: What Matthias Jaissle said - BBC",
       "source": "BBC",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NaEVSeGJialc4VUhaa0dOOUJEbENhd05xODMycko3czRveEJNVEQzanV3dUFlOE9MOXZ2cXQxM3BBWkZpaXVCRnJxTEZxUnhOeHM4allEYTR0VHdnSU9GbEt5ZHpkalRs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:06:41Z"
-    },
-    {
-      "section": "World",
-      "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:06:11Z"
     },
     {
       "section": "Sports",
@@ -1315,25 +1455,11 @@
       "published": "2026-12-31T09:04:57Z"
     },
     {
-      "section": "World",
-      "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir - Al Jazeera",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:03:59Z"
-    },
-    {
       "section": "Business",
       "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations - CoinDesk",
       "source": "CoinDesk",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcW43UTAyNjdNbm9Xc1p4WW9meExTSlNLTDl5WG9venk0RXBrTWFPaUF1RU1wblo3YnFNcnAzdldxU0RvU2ZZaDlMdFlaZGxIZ2VoZFluZ2Qxd01kMUtNLXhnU2pPb3VWOFo4ZEVmd1c5TzNvTjUzd0V5REhWbFNEaE5wY0pibmJaNXRGVTVQTXVibXdXU3RQZzk0NW9HWW1kVlJsMGk2bTQtWTlCUldjeEdyZEFJQVBaMFFLQ01FTDhZSllIOXRQQnNNb3RiUWNpZHg2Yks5QkRIdU0wVUxvcWRscTU0TnhzeVlfQ216UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:03:55Z"
-    },
-    {
-      "section": "World",
-      "title": "Major winter storm to hit parts of Japan over New Year holidays - The Japan Times",
-      "source": "Japan Times",
-      "link": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:03:00Z"
     },
     {
       "section": "Culture",
@@ -1350,18 +1476,11 @@
       "published": "2026-12-31T09:01:40Z"
     },
     {
-      "section": "Middle East",
-      "title": "Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz - The Times of Israel",
-      "source": "The Times",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXYtS1FRNEpnaHhZbG1YNWQzakVNUUdySjhleTVUb2E5STB3dUh1cXNGWERrM21ram9MOGZYLXZxTHRoY19HVS1NOVVfdExOU3R6aHRGSU90TXBhb2lRS1llYnJkY1FjeXkyRjY2R1hMSmNRUUFuekF2N19ERHN0cjR6TGpKRVRWTFkzYmtISmZpbGtjeUJRQThRa3JLMnQxU0hlbDZfYWlCQk14UEgzS0FjdTVlcjZ4Ym5mTExWVl9ObGFXSlE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:01:21Z"
-    },
-    {
       "section": "Sports",
-      "title": "Here is the latest SEC sports news from The Associated Press - KVUE",
-      "source": "KVUE",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMVplVWdFWFkwMUF4YTVkbXJvOVVKWEVrWGRzN3g1V1VQeHhWT3c1MFJYdnNvaGVJWk1KeUx3NllrWVRMRWVZdmJWN1ZPbHgwdXdHRXZqbkR0NVo2UjFVZDNaYU5VS2tsdjRia01vdlZOSUYwYkNyblF2XzV2blF4WWNjUHh6NVRzNXZ2YmNuRGtCdjlnVi05UFhRMGUwc3B4TGQ0cF9FU3hCSEg2c1RxOTl1SFBsbjI2TndZTFN3X1lkMUVTV25Cb1BtYXk3Z3lpZC01YXFUOFdGOEpNbktTZnRKby1lelhmVzlSdExJOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:01:00Z"
+      "title": "Wembanyama rallies Spurs past Clippers after NBA Cup heartbreak - AFP.com",
+      "source": "AFP",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xMmhlbUR3MDBpLXBFZHJTd0I0bVhMVzcyWGdPVkpVWldsa3h2OHZUaHdzc3Rqb0haTTZtV2duN2JlQmFLT2dsRG1kWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:00:38Z"
     },
     {
       "section": "Tech & Life",
@@ -1385,11 +1504,11 @@
       "published": "2026-12-31T09:00:21Z"
     },
     {
-      "section": "Middle East",
-      "title": "Iron Dome completes tests against drone swarms, rockets, cruise missiles - The Jerusalem Post",
-      "source": "Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RGVQemI2b05rdmtLYVlKQi1VZnU5X0FTMlRweE5JZnNzNFhBZ0lDUkZuemotRm5BRXVwMUc1dzBySmVHSmlDVkVPbXB6MXcyMHVkMm9GS1V6NVBkUEJPUWN5MA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T09:00:08Z"
+      "section": "US News",
+      "title": "Last-ditch New Year\u2019s Eve meeting expected to OK Trump projects before Democrats take control of Congress - CNN",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkRTcWlkQVNIQ20xazVTN2x2enZ3TmFrMm9IeTJiYms2OEdYdWFoQWNWVlhuUUFhMVdnc2lQTW1GNVR2aDNTenMzSU5iUk0xU20xQThPMHR3N1JicFNZT1pSOXI5elFEamZZNUdmSVFJSHZLTEtLM29UQVpzeTdORm1RODF5TWFpN0I3YWF3QjlmV2toWUVZZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T09:00:20Z"
     },
     {
       "section": "US News",
@@ -1418,13 +1537,6 @@
       "source": "CBC News",
       "link": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T09:00:00Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "Iraq PM welcomes Iran-backed groups\u2019 pledge to surrender weapons to state - The National",
-      "source": "The National",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV21WajRWRTZvZ3BrQXdZM1ZkYzJoYTZWY0NkT1BFdmVWdExWM1o3WnpLQ0FpY1NGWUVmNG15MjIydVp0M0VOLVNpV2gxUm1rZ1lnNWk1QV9Pazkzb3d6MWlFVnkzRHlMT29DTDducHhKZjIyb2w1Zk9jNnFYOTFBb2M0SHJfdl9BWlRUT0tRbmlRUzFWOXV4c0JTdl8yMm5YOFEzNEdGaWM5YVVfa1dGbkZBaW5velcwZFV0cFpOUVRqYU5G?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T08:59:57Z"
     },
     {
       "section": "Tech & Life",
@@ -1498,6 +1610,13 @@
     },
     {
       "section": "Sports",
+      "title": "Man Utd 2-0 Sunderland: What Regis Le Bris said - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VSVZobWRIaTI3b1liYVNoUXoyWFF4MFNoWDlxYndjX2JSUmZmV2FpUUZPUk5iSkozcEV6RVo2ODZsQ1NpeTdlTmhaSlVLeDJGZDVqc04tek80UU9tTE1nUDh6aHJsNnNl?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T08:46:13Z"
+    },
+    {
+      "section": "Sports",
       "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Oklahoma, Louisiana Tech - CBS Sports",
       "source": "CBS Sports",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWG1JRk5kNDE3YkNiS1JzM0ZnRmpMMGRnbDUtMS1YMHJsU0o2QmxEbV9XUVJ4S3o0TGtUTkJCMUE1XzRZTzNuOHRtU1lldXZUaDRFZmdzMjZHMDNRZVVuTGpzYWlKSnpiNm03bDNLSXJfdVBWdkdaMjZuUUN1OTVLd19rekVpZWxuT2VNdUVRR2xJUVdlV2xNVUY2ZFlZUkluRUJ5MVE4dnctZWlqLXRxX3Z3dVJkVFNJYm9vODBJOFh1R1Y3WjByYXAwS0JPaFJuTTk0eg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -1509,6 +1628,13 @@
       "source": "Newsday",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVJBSklOOVZlWURHVjBkOGE5dllCSXNocE9qNUxENXV2VTVoZlJDemlQX0c5ZkpFSXMyeGo5VGE0c3dDX0xaelVneFF0RTVLLTVlUUx1SkpJb2JGSVlCNWlIM3FjNWU4Ym53cGlUTTdEU2NsR0hpQkREVDBwRnA4bk1FejRkWU1Nc0FOenVDeVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T08:41:11Z"
+    },
+    {
+      "section": "US News",
+      "title": "European Gas to End Turbulent Year With War Risks Still Dominant - Bloomberg.com",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmYydzVwM1lIRzkwX0lSWDIwNHhZQW9aNHZ6SmVTRWloUUlxSm0tREJudVZsaE54WGVlSkFnbHl0cjF3UTBEV05iMy0yLTNXaDJuV21hZHd6TkNXMW4zRlpvcGpYdFNXUlBkbkduT3JiVlpyTGtoRk5tblFrS2xUUlBNVWlTWnJYLUZ4WFhsWHBxUmd2VDl6Sl9PV2J5RHRZWm9GMmF0N1pEVGRDUXN4NTdxcWxWQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T08:40:18Z"
     },
     {
       "section": "Sports",
@@ -1530,6 +1656,13 @@
       "source": "City of Austin, Texas (.gov)",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTlHSkdOak1SOVdlRUZSQnVVXzcwVE1SVnFxTGFZbjZXMkJDN1VJUC1XQ2t3QTFaMEZrbUNVX25GSVpLZnFkdTJNdmtaVE1IUEM4Q0l3c2RYYXpFdTdVU2VBOHphNDRta181aWh5dkNxV1NUU0ZZZXMzWmtBOWhCS2I3dTl4NDFuV2M4amFsMWVfNjQ0VDVpelduZnF5UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T08:36:38Z"
+    },
+    {
+      "section": "US News",
+      "title": "Ruben Fort \u2013 U.S. Congress \u2013 PACs - OpenSecrets",
+      "source": "OpenSecrets",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc3hlSlU2cnkwNlRYeUpjTzJfZDhCNmNfWmVJN3hINnNseHE5dkc2REFPcG0wTGJwSGNUMXNUS2xGbzBmeDNCV3pfajNjaElYUWo4Z2kwRElNelNtWDVqcUtMZ1ZtalJsOVB3T1BNZTFiREVxVzhDZVM0aHYwRlNkUnBfMA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T08:36:07Z"
     },
     {
       "section": "US News",
@@ -1621,13 +1754,6 @@
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T08:16:10Z"
-    },
-    {
-      "section": "Culture",
-      "title": "Rebecca Gayheart remembers Eric Dane as daughter marks big day without late actor - The News International",
-      "source": "The News International",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWZNRmdLd0EyQ2I4dGpKSGZCS0Y3TVBBVy1JdzVEci1jTlJ4cEVxc3psMGRFTmgxUmVtRDhmSVAtcEtZUHBpeXhKRlhDYUxwbC1OcjlKRDNPRmhldTVVVHlsdTRpbTRlZUJVM183cC1qdS1QQmlPdDVhQVhMcW5mZXpqdDlRWUdmcy1jWDZDdkVOZUV0dXpDdHBKNGhVTzc1OVRPQV9GVXpFOTdHT3JDYXRFQno3NGNGZWNfT9IBvAFBVV95cUxPZWZNRmdLd0EyQ2I4dGpKSGZCS0Y3TVBBVy1JdzVEci1jTlJ4cEVxc3psMGRFTmgxUmVtRDhmSVAtcEtZUHBpeXhKRlhDYUxwbC1OcjlKRDNPRmhldTVVVHlsdTRpbTRlZUJVM183cC1qdS1QQmlPdDVhQVhMcW5mZXpqdDlRWUdmcy1jWDZDdkVOZUV0dXpDdHBKNGhVTzc1OVRPQV9GVXpFOTdHT3JDYXRFQno3NGNGZWNfTw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T08:14:20Z"
     },
     {
       "section": "Sports",
@@ -1735,6 +1861,13 @@
       "published": "2026-12-31T08:00:00Z"
     },
     {
+      "section": "US News",
+      "title": "European Power Prices Ending Year at Highest Since Energy Crisis - Bloomberg.com",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUpTUEMzUXZiT3psekxpeE9oS09VcTJ2WjRiYlBIRjdEcEpnVzRnRTJfUWR6VTNKVndjY21VWkxCdkktNkMyWU94RHVpQ2twYzZ1WTBrOFRya3B4LXJ3NDJkY3pITFFoekh0c2VubWhla01xeTdVRXI5SUZNWDZ5MHdEbXZVbVVIbkZHdHVnX0JjRzR0UjFiQWVfS2h5TmYwRXJKVFVoeUtIM3lDal9VRUtYamk2dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:59:00Z"
+    },
+    {
       "section": "Sports",
       "title": "MLB Gameday: Los Mochis at Guasave, Probable Pitchers, Lineups, and more - MLB.com",
       "source": "MLB.com",
@@ -1742,11 +1875,11 @@
       "published": "2026-12-31T07:57:49Z"
     },
     {
-      "section": "Sports",
-      "title": "VJ Edgecombe (back) attempts four shots vs. Suns - NBC Sports",
-      "source": "NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2xyS09DTXVQZG1waHctOFBtY1BwTlAzd0lvZHZ3Y2ZyOXJSRkRJQkdaOHN1ZjBWakMxSFFVNGNudUF4dkpOZlZyWDJtd21TejRnSmxJLXBrUjVPTjhyaUoyc1lJR2g4MGQ5cmp0bXJLRWtieWR6alVEMFNRN2l4c0Jxck1PU1RudjhVNWtubW41LUFkekhVYUVmcHBQQ0ppdWtyc0tJWVp5bk9Zc2hlRA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:57:03Z"
+      "section": "Business",
+      "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:56:51Z"
     },
     {
       "section": "US News",
@@ -1754,13 +1887,6 @@
       "source": "FOX News",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUl9jSnczVzJkZk5JTVZ1aEZMeFpLYnFoSF9LT1NucUtRbmV0WHJZUWlKby1iTnpIakF5VGZPdUpfUm5QekNncjlWcHBVV2VNQm9leDdOSk5OX3c1M1pfTXVnT3A2Z2FscWVPcVhRWVdnVy1NRDJsTS16OG1MazRScXhkaXJjSnExZU5SYnd4UXlrbTcxWWR0Q3NLVnRXRkZrWV85QTNhRjh2eGxNWVhFelZPVjRoZS15bm1GdXZxM2TSAcYBQVVfeXFMT25xRzNIMmIwWE1iSE1QbUQwRlFjZUVsQXowV3I5RldyNnd6RjdRNEF3dmhmdlNUQk10VG1tX29HSnhpQ3hKa2xhd3poZmY0RkZmNnhhejZncVFIak1abDcyZ1FORzJSTXR4aWFwb2FyNnZ0aEl2OVZpcm1KU2RpUUhCLTVORWZpOVY0SWtTNFptYnFtbUNsdmJYeFdyRjNfZm1ISURNZmNLeDBNUklRNUdneE1ab2pZLUthUVJycjJwYUlNZVpR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T07:54:49Z"
-    },
-    {
-      "section": "Sports",
-      "title": "Collin Gillespie records 19/2/4/1 line vs. 76ers - NBC Sports",
-      "source": "NBC Sports",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTXBMcnpRZkhwbjB3R2h4VmwtdjVWNzdNRUo1UmFzLTZkWnRGRDNBb2thcy02ZGZGc3oyS3dZclE2dlZCUElrd2V1RWFnS09BcjNUclJlU0NUWDVrQl9KMFoyWUVQUEJGcGRmWUhlajBBQ0NfcGZfMTR3ci1iY1pjejYxSFRLQ1BPWXZZWmlXUkJ0MnA4YmdiY2JRcnYtWFNzbUdwdnZsamJPNWQ0OW1IS3plY3ZmUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:53:08Z"
     },
     {
       "section": "Culture",
@@ -1777,38 +1903,31 @@
       "published": "2026-12-31T07:51:00Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "10 Nutrition Lessons to Carry Into the New Year - The New York Times",
-      "source": "NYT",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNVhBM1lCYzRVQ3kwTERHZVU5Vk9rc3UtbndMODF1a0RpVi1VOFNzY2Q1cEhwbmdvX2U4SGs5V2tyRnNTOHBWbjVJdjdrMDVHXzJ1bFlfYlgtcGp2S2NCZVpSWDJKZTBxbXNXSDFkekI1ZUpLZF9ObGRWdXhyQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:49:46Z"
-    },
-    {
-      "section": "Sports",
-      "title": "Lakers vs. Pelicans Preview: Last game of the year - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEtMWWNXWHRKNWp6NkkyLXhKYWFLUDlCc1h5WXpsSzRiaElValNDLVUwd2pwXzdPMnQ1QXpINkZ0dy1tVV9IOExkUFJlSWJFbHZ1RHN1WDVHLW5lcTVNSGltZjlibEExYzJRd05xSXBnT2JRdnhaNXQ1bkZ5TG1uYnVENDBQSFNVNGdQQw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:44:00Z"
-    },
-    {
-      "section": "Sports",
-      "title": "Life after Draymond Green: The Warriors may be better, but they'll never be the same - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdENfRENPbmdVX1BTQlEyZ29OOS1ER0Qwc3M5OWtHZ3d2UzJPMzRDLThOdlJINXRkWV9JeFJBOVN0cjhWVlh2U0dGQ2lHRTRKbll4aUxPVThEeWh2Z2otSXg0ZFRIaWxLUFVOaGNxUmEtWTNtTWgtUEY1U1dLRFB4dmNkdDJyVGlKcktVVVFCcS1QSkdjNm8wemlmTVZROGhKdXhpYWRRWnJZMDlEWDhpNlZZTG0yZGY1YVJnREluQUtacEtCZWpqZG1tQUpmZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:43:00Z"
-    },
-    {
       "section": "US News",
-      "title": "China used Cuba to collect intelligence on U.S., new Pentagon report says - The Washington Post",
-      "source": "WaPo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVk5RdE1RSS12WXR6ODdMcXZrUklVLWlUWXkxdDdxamVzNnk0Y3FKREpLTkxXdUk1eEdxb2RLdzFZdUxMbExQT0lib2RCbWZQb0xzMVN4NzRWaW5nN3dQc2JyRnZxSmZCU0t1VHdxdnB0VExtR2R0cWp6VVpkVndod1lYREtXai1Jd29IX2Jwd09jM1otZU9nX2NRdFhHYmoxYmk4b0VZam5VcEkzcTdJa3hRS2lRRUozc25EamdYYk1MSnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:38:15Z"
+      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
+      "source": "NYT",
+      "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:46:27Z"
+    },
+    {
+      "section": "Business",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:41:50Z"
     },
     {
       "section": "US News",
       "title": "Washington Supreme Court upholds pause on trans sports ban - The Washington Post",
       "source": "WaPo",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlJZdmlSUWlPUzhkN3ZXTUtENXVlSXFqb2h2RUtnU05UMzVGWmRiV3hKMl9QbE9PSXpzWUNLQ1lXeVNFVENKeVpTZzk3ZTNBcDNaTHRSLWNSWXo4bnQtdTBabC1GbWpzVHpvcUlLN1B5M1FZaUU2elZacll4X01XV1ZrX3lDeEtLQlFWbzVqbjFUMUdhMVFLS3lWcE1GbE5iWnNzYkhLdU8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:38:15Z"
+    },
+    {
+      "section": "US News",
+      "title": "China used Cuba to collect intelligence on U.S., new Pentagon report says - The Washington Post",
+      "source": "WaPo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVk5RdE1RSS12WXR6ODdMcXZrUklVLWlUWXkxdDdxamVzNnk0Y3FKREpLTkxXdUk1eEdxb2RLdzFZdUxMbExQT0lib2RCbWZQb0xzMVN4NzRWaW5nN3dQc2JyRnZxSmZCU0t1VHdxdnB0VExtR2R0cWp6VVpkVndod1lYREtXai1Jd29IX2Jwd09jM1otZU9nX2NRdFhHYmoxYmk4b0VZam5VcEkzcTdJa3hRS2lRRUozc25EamdYYk1MSnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T07:38:15Z"
     },
     {
@@ -1848,13 +1967,6 @@
     },
     {
       "section": "Business",
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
-      "source": "CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:29:16Z"
-    },
-    {
-      "section": "Business",
       "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out - CoinDesk",
       "source": "CoinDesk",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSTluWlpfejEybW1Yb0d6T3J6NkJEcmw3WmZEeVkyR2h0VnFhVWkwUjVQUDF5dG9tZmNwVmVHdUY1VXA5RXNTYzA4RXR5d1JEOGJHbjQydmtZZXNyOGlQNWVIb19NN0JWM0pJdHNOeWVTZ2wxd1lWYWRDTTJmdUtadHpXcWpkMm1zQTkxWHNNanZnT1FhMHU2Ukd4V2dQQms0ZDIzVGVaR1czLWIxcVFlck5ndnhIVmV5UU90WTVOLTBVRjN3bzZTRnl3VjVsT3ZRTng3b2VLb0pYWlRqRFA4Sw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -1868,6 +1980,20 @@
       "published": "2026-12-31T07:29:00Z"
     },
     {
+      "section": "US News",
+      "title": "Oil & Gas Recipients - OpenSecrets",
+      "source": "OpenSecrets",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVNDcEpGcEtiNnlwblV6c29FUTRlTVEtZHVobWpERUdia0lxVG96V3VpcU9ZMkp0SHdZMDMyN2dRSkVrUXl3Zlp2T3dyZ2hSWU9mcnl4ZWp3SnhTX01hS0R6N3VIMWdHRDBEMkRPMXFjR2haczdLOWRmNVVJWFFQeE13dFdWd0VVZGQtUFM4T182MGpnN0dDalJtVVpORnVvNHlOX1FaSkE5dGVH?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:21:31Z"
+    },
+    {
+      "section": "Business",
+      "title": "Payroll payments - Latest News | Page 4 of 4 - American Banker",
+      "source": "American Banker",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VcmFzZmpOLUNRV3U0Nmk0VjljblZsSlRHUkhsenhaWk4taFlUVnZmalJHdV9nbUw4NFlyankwSm9SQUdTTGhGN2s2cFFnVEFudlE0VWFzdXhSVjUtVXRiVWNDQUFVNUs2TUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:19:56Z"
+    },
+    {
       "section": "Tech & Life",
       "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes - WSJ",
       "source": "WSJ",
@@ -1875,18 +2001,18 @@
       "published": "2026-12-31T07:17:00Z"
     },
     {
-      "section": "US News",
-      "title": "Sri Kulkarni \u2013 U.S. Congress \u2013 Elections - OpenSecrets",
-      "source": "OpenSecrets",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObklHdVRhNllUZVhaNC0xZURMYUswaXAySzBxYTg5bGs5QTdZTFF2SmJKTDUxOVcwaTNvaGtkZjB4NFBnNWlLcW5NTjFOMWhuWndiU2NOR3NaY3VXME9BYnZNak4tRmRGUTZwc1YydG94YXNENHR2bnBFNXV2dmVac2pRNThCMVE3bDBYVQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T07:07:30Z"
-    },
-    {
       "section": "Business",
       "title": "What Wall Street\u2019s 2026 S&P 500 Forecasts Got Wrong - Cabot Wealth Network",
       "source": "Cabot Wealth Network",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkg5ZFlpSXdETlNTLV85NnVjdTZYY2hQRTBrcjBrdEFpekVfQzQxdVFWZjRTdjdvMFZ1Rm5wQXNvYVgyVEtpMEhQYWM3bzVKOHFwR2VzU3BFendPdm9TMXJVMTg3RDdNeDhLeC1wVWIwRUxFRzg5N1NCamxYVjBneGM4M0VHWXhyR2dSb25zZlZmdlU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T07:03:19Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "\u2018The Greatest Challenge Our Species Has Ever Faced\u2019: 10 AI Predictions for 2027 - www.trendingtopics.eu",
+      "source": "www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfUGFzLTJPQ1J5eUYwS0JvQlpRa3pScVNxYWhKNWJLM1hJYW5Lb3F4UTJIb3Atb09jS3ZzUjgxU3NmVFZGUXh2anRULVMzUWJfZ2lsaDVBVkxaQmVpZmYxUUZMMkRSczFD?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T07:00:00Z"
     },
     {
       "section": "Business",
@@ -1910,39 +2036,11 @@
       "published": "2026-12-31T06:49:55Z"
     },
     {
-      "section": "US News",
-      "title": "Russia-Ukraine war: New year ceasefire between appears to hold - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:49:42Z"
-    },
-    {
-      "section": "US News",
-      "title": "Taiwan\u2019s Lai Urges Military to Better Prepare to Deter China - Bloomberg.com",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEJERFR1SEkzYi1KcFlUeFF6TENyVkY3cnZwb0FBWm5mT1Zpd0NISE5WSnFycTVBU2J5TjBtQlZ6dWVXcnJTcEJDLWVfU2RjaFJONzBYSk5EVDczLS1lYWI3N3htRjM0bUVSMm1sS1o3dm1jVG5aQTlhUnppbGI2WVRhUjRYR2JSMEs3RjJvcFJCSFZUQ3VSYUVMY0w5NkZoNDA5MW1Ma3FvNHA0UFpjZmM2MA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:40:00Z"
-    },
-    {
-      "section": "US News",
-      "title": "Congress Passes AI Chip Export Controls Bill, Sending It to Trump - immigration-analytics.com",
-      "source": "immigration-analytics.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZuYTdtQVFrMEF3blpsZzBqSzlNeHhuZXRGZjlFeWRscUtXZUxvQlhCbndCV2ZhdjZfVWxXeFc3VUZiUllGRWI3dnJMMXdjVlVDV1hUTGtja2lYdGFJY1cwbk95WENqeXBmZXdXWk1QazRGc1lhSEE2cUVJRUJVSERuUENvX0Y2ZDlEM1NFeldQb213d0E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:34:14Z"
-    },
-    {
-      "section": "US News",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan - BBC",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:32:41Z"
-    },
-    {
       "section": "Culture",
       "title": "Daisy! Celine! Zendaya! It's official, these are the 11 best-dressed celebrities of 2026 - Harper's BAZAAR",
       "source": "Harper's Bazaar",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ybDdaekw5SDhMNjJfU0RkRW85ejlnZWZ5cGpYbFBTN2duTUdwZEFzU2ZUUnJ2dE9MQTBTYTdWWUM1V1ZyVC1ZZE9aUmFlcWVRUkYtMUhFaGZnUGktU3Z2MGVrT3Z0U3huRUxkNjI0VmNrdW12bEJjRg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:25:16Z"
+      "published": "2026-12-31T06:27:55Z"
     },
     {
       "section": "Tech & Life",
@@ -1957,13 +2055,6 @@
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T06:14:43Z"
-    },
-    {
-      "section": "US News",
-      "title": "Dangerous storms are pummeling California this week - The Washington Post",
-      "source": "WaPo",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZ5UmJzNGtrbUh6WUg4a1M4eDFJRXp2MmhCTXFFbWhvN1FDODFZSXBHd3ZXN1NfeVpkT3BSQW5CYkxYQi12clRia0kxYW53M2pvR3V3aHBuTlJxaUVyd1puNnQ2dGNMZENmUU5oZ0ZUZ19NaHdvSUpkNnVzYjRHbkpkWjl3cVl3VXZBd09rdUo1b3dfSC1iT3E3V1Nvdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:10:15Z"
     },
     {
       "section": "Tech & Life",
@@ -2030,13 +2121,6 @@
     },
     {
       "section": "Tech & Life",
-      "title": "The AI race is putting Europe\u2019s cybersecurity under pressure - Technology Org",
-      "source": "Technology Org",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50UFdqb2ZGN2thTGpXMVhwNXhPUEdhV1BFVGtmQ1M1THJsOXRseDBubWU2MC1RTlpfSnVKQVpaUDlOdWh0eDNvWFNxU2lVXzFIbXRkTVVfMnFyd3BLSzZvdzFtMkFOMWsxdDJZMkxhU1VEWE5aMUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T06:00:00Z"
-    },
-    {
-      "section": "Tech & Life",
       "title": "Eating less on weight-loss drugs may do little for the climate unless diets change too - Earth.com",
       "source": "Earth.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9ld3U0b1hlZ0Z1cFlIOFJpNHRrMkRMOXZGdTFwc3pmMHd5OHQ1QW9fcE5kQ0NRc1h1eTlSbFJZWVUzQVVvVXUwaFZZQl9uZzRQNWRQeXA2UHJGTUtBZnl5VE4yaUtsTDN5ZlE2TUpfRHVScVF3Q25aZ0MxVllldWZUUlA2ZEpDeE9zd3cyYXRkZGNLRHgzOFFpa0xjLWdmNVhvd2J4S3hoTDFQOXYxNjZycnVWamllREM4QVFn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -2054,6 +2138,13 @@
       "title": "Turbulent Year for European Stocks Hinged on Iran War and AI - Bloomberg.com",
       "source": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T06:00:00Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "The AI race is putting Europe\u2019s cybersecurity under pressure - Technology Org",
+      "source": "Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50UFdqb2ZGN2thTGpXMVhwNXhPUEdhV1BFVGtmQ1M1THJsOXRseDBubWU2MC1RTlpfSnVKQVpaUDlOdWh0eDNvWFNxU2lVXzFIbXRkTVVfMnFyd3BLSzZvdzFtMkFOMWsxdDJZMkxhU1VEWE5aMUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T06:00:00Z"
     },
     {
@@ -2085,32 +2176,11 @@
       "published": "2026-12-31T05:48:45Z"
     },
     {
-      "section": "US News",
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - New York Times",
-      "source": "NYT",
-      "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:47:21Z"
-    },
-    {
       "section": "Business",
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - New York Times",
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - The New York Times",
       "source": "NYT",
       "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T05:47:21Z"
-    },
-    {
-      "section": "US News",
-      "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:42:44Z"
-    },
-    {
-      "section": "Culture",
-      "title": "Ballet of Lights - Cinderella in a Sparkling Show - Consequence of Sound",
-      "source": "CoS",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT1l0djVRZkJYVEk5M1VpZzNpT1Bta0dQZ0l1MGVxdDcyMGpWVllvZkRqZjB0SUtOZEJmSVQ2WmZZRWRiUy1LRWRXZ29vemhhNGNWbXEzcXlWX1NFXzJTRVpBa1FiTVFUM1BlZUptYk5aakRfVWV6ajNsWExMb0YtdEV1amw1Y3VVQkQxNmFxVGZibERLSElVbUlXdEZIamVMWTJVVVM4cmxNcmFwV2Nob3FRSXMyR1gzVnFpZUttZTZOMVhNQ2FacWFqLUt3VEpJdm00dHlBYzZBZzQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:36:16Z"
     },
     {
       "section": "Culture",
@@ -2135,13 +2205,6 @@
     },
     {
       "section": "Tech & Life",
-      "title": "AI competition in 2027 will hinge on cybersecurity and intellectual property: Debjani Ghosh - Lokmat Times",
-      "source": "Lokmat Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUnZYakdaRFNTZUk2S1lMOF9Ic3ZIRm1scXg5UDJ0U2lEcW81ZU9HSXQ4bE5KZGtwaTRDclR0bmtGTWU2UUNQVUtGS3lKYVZPY1FpSHhlSnlNdG1rYkxING9IRXlndk41eGVibElpcFpMOFpXblM2U28tOVo3dkRWV0gteUExT1gtcDdKU2tSYlVUREtDQnNGdzBsS0R0QjJiSGR0MU9VWW9PZDJSN3RtMUVtM1VCYjJTZEllM01QTDB4RldlWWY2LUNuTExOVzNxSHVJ0gHYAUFVX3lxTFBkSU9PTHNiN1BiaGlld0hodEYtS3dRa2FuQmlkbFNEY3VGNFVaXzc1bWxOOHNYcjVDYmhCOHlTQ2QyWnRTSUVvbmpvQlR4RGxQbFlTcG5HUmY2Z1hvNzlLQXQ4UmVhMDNISGpmVjVzMV9BZGQwOHVFZ2hCd0NiU2k5ZHZndzAtU3V2QVNoMUFiOFVBYXZxc2c3b2RBN0FHbExXZjgtT25XYklYWDl6WXAyaEVHOFZrSzA5a1RfakxqOUJ3ZTlKWURBcElXS1E4Vi1uNlFodkwxUw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:25:28Z"
-    },
-    {
-      "section": "Tech & Life",
       "title": "2026, the year in extreme weather and disasters, and the role climate change played | HT Explainers - Hindustan Times",
       "source": "Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSE5NWDFLV2thdWtRS1lHdVFrOWUxa3JmT081YzhVWWlVZGptME9qWXVaMl9qQm8wbVZIb3psdld3b2V5Y1phTThOWGswdzdGWUxJdzEzeEJqM0xYUGJpT0h5V1hUVWVvcUlyaFhxamZkb3V0VHBaVGlrM2JHVlBqbjN3VHVDekpuV25CYkVtRHpJR1RFT1BmOVhBQkM1OTVOeEpvdFU2TjNmWFpZVktJZUdzX25zU1NmN2tRWHBPN3RmOHk5UmZqeXNnT2VfdkRZb3FVOGVBTUN4R2NGNGNWNEMybVFkOXZZaGZwV2dSeUNielppNnNTdEpPbG9KUW13U2Z5bTlMd2JETG52VWJTcENNYmx5b2plazFsSnBISkRmZ9IBpwJBVV95cUxON1E0ZklWbUlqOXhhSEpkaEN4RDdSRTVSYk02Z2NpR0tPMk84enNWQjE4UHRxcEF5dTBqbDdBQlF6VFBibWczbDBrdGdzYXB6amVMZ3k0bGF6d1Mzcjg1RV9GM2F2amlhR0hXX2V4MUdSMERxY0sxTVJRaGFqQ0JIelpRcDJyS183UDR4NUJLNGotQklMb0ZlaERMNEF2X21VQ3pUcnY3Q2xNbW1YVUdKUkM5TGJEN04wUHBMdmZyZzRRcWpZQU5ySUhiaXYwYm5feGpSbWk5SXRnZWhSRV91T3BjWmJhak1IRnVkMmpwaW11UXVIbGt4aV9ZUkhrNG1aNkdmWEZISkl2TjVfcEJqTXhiYjN3dmtuWkIwZUVIdzhpOVQ0LXlj?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -2153,13 +2216,6 @@
       "source": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T05:11:01Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "FBI and CIA Were Breached Too; AI Exposes Decades-Old Security Flaws - \ub9e4\uc77c\uacbd\uc81c",
-      "source": "\ub9e4\uc77c\uacbd\uc81c",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54c2diVURfT1l1TjBmemhqQ2h0UXJ0TkVQal9VM1RVQjB2X2JSOEM2VlhTb2NSRjdJY2ZqbmItTjBEa1d0bG0yZXhlX1UxU2M?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:10:02Z"
     },
     {
       "section": "Culture",
@@ -2183,25 +2239,11 @@
       "published": "2026-12-31T05:02:11Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "How AI powered Daikin\u2019s business transformation - EY",
-      "source": "EY",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUctOUVvY1AzUTFIRTg1MUo1NVVxZzN5R3liTnNtSjhSQ3M5dDJ6WThGdENFV0JXQnRRaVk4QTktMjA1MnRBMHpRQ1FISllIbl9DX0VtMTdERzJNcDZ5dElhVkJhbzB5TjV0dFlaQXJUdUdDM3FlVkZVNVRfWHF0Y1FFYWNkeE50OUowRg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:01:15Z"
-    },
-    {
       "section": "Business",
       "title": "Sixth Street and Bayview frontrunners for Aldermore acquisition - Financial Times",
       "source": "FT",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzlKSzljQnc0d1JERllrN3g0S1k1SS00SGFReTF0bFFWQmxpTzhfWWtvdDMtN2pVb3FxN2dEMHFYdzRFeG5SWnhpQ3JDclFXUGZTTHRtUkhHb0VaM2RqeXlWRzNfeEhCYzhxbzQ2Wmt1bU16TDlyV09BSzBzc3FSWkRJMmM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T05:01:13Z"
-    },
-    {
-      "section": "Business",
-      "title": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year\u2019s Eve and New Year\u2019s Day. - Barron's",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:01:00Z"
     },
     {
       "section": "Business",
@@ -2211,11 +2253,11 @@
       "published": "2026-12-31T05:01:00Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "Best of 2026: Michael Pollan on why AI will never be conscious \u2013 podcast - The Guardian",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:00:41Z"
+      "section": "Business",
+      "title": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year\u2019s Eve and New Year\u2019s Day. - Barron's",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T05:01:00Z"
     },
     {
       "section": "Business",
@@ -2232,32 +2274,11 @@
       "published": "2026-12-31T05:00:02Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "\u2018The Day\u2019 Review: Minnie Driver Faces a Bank Heist on Paramount+ - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQjNnWFlDVWx1akNEZF9XUGhpTzJ2VkV2akRmS0NiTVhrNUQ0WUYxSmlQdXNMS2EyNjd1LU9OQ2g3WnhMVVZLTTlVaFc5RENxazBMeE1BZWFfSmN4UWh2NjNoLVVhMlFvelNTNVJjOGJsMGoxUGEzQXNqLW96SWhkV2hBM1BfQWFSY01OX3UyaXdFeVk4Uks3N1Q1OG9KWFBPMHhoOWZnZUJJaW1ja3ltV21uNA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:00:00Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "AI keeps getting smarter \u2014 here are 5 ways I'm going to get smarter about using it - TechRadar",
-      "source": "TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFZuR2tQTVhGWFZ4UEIxUVE1VHo5Q21maUVyZjMxZkk1WmNKck1ybXRISGJ6Q2p6cXZCRmNIdElRV2hreXlPRHdJNXJZbGprd0tpS0xYWmJ6dlp2dWZWakE2WEtQQklNeGJaRDQyNjRmNGF2Vk1fQV9qZmR1Q2szWktaX29ja2ZxR0NUZnhR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T05:00:00Z"
-    },
-    {
       "section": "Culture",
       "title": "Netflix Launches Chinese Sci-Fi Drama \u2018We Live in Nanjing\u2019 Day-and-Date With Youku Premiere - Variety",
       "source": "Variety",
       "link": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T05:00:00Z"
-    },
-    {
-      "section": "Business",
-      "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
-      "source": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T04:57:51Z"
     },
     {
       "section": "Business",
@@ -2267,25 +2288,11 @@
       "published": "2026-12-31T04:53:33Z"
     },
     {
-      "section": "Business",
-      "title": "Petrobras: Still Undervalued Despite A More Ambitious Investment Plan - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2Q3X0NITkVMTUlRbG1iR0lZdVkyNklHUXpSTG82SVBHQk1neGVqYkhFWlAzTVlfQVpyc29iUkFNQ2hKdEQtYklJb0tfQS1VaXRXTUdwNkZJUlh1MWJ2MVFfVTYyNElpV1NLd0F0c0l5VEpILVpIUHhvUTl6MW1WUU9qR041ZVJFb3ZuSTBLb0tCekFiY3N6V3hkcFhMaEs4MXhUMjc5dUtQTkV2U3c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T04:53:00Z"
-    },
-    {
-      "section": "Business",
-      "title": "China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg.com",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3VnJCVm41Nk9MZWJzaVhDUVV1cnFoeld6cFBMVjl1ZnkwTXBtQ0xRN1ZMM1JRRDU0SXlROWxHNXFXVC1BaFJQa0owWlNKVnBZY2VhSzllVFczOGtCMS1IUVBRQ0J3dUZJZ2VreENLVnBMWHZ1bHdndl9uV05Xb2k0cTRpeS0zb3E5bFdzVkhHSDl4OGxKOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T04:52:00Z"
-    },
-    {
-      "section": "Business",
-      "title": "Empowering Investor Success - Morningstar",
-      "source": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVzdPQUZLbHNUend3ZUtQRVlIRmFBT2V2ZnJ4MEc4bU9WWDBHV2JaeWZVMHFuMVZEV00teHctc1VLRXlyWjFac2VnSjNGblAzSjctQURxakhlNEFYcWdFMDUwRlVJVkFkSDNJOUs4Q0lhSEhpMWlKbk51YjN4ZW5lYWtydjNOYnhicnZmYktfZnRBMVV4RTNrSDZQQ1NBSmNRU1ZId2VERnJkMkFHNktLd1AyQThTQlloNlhiV1RidncwQWhQQU4xdDRvb0gtamgzM1o0WndlWTJVN1ZFS0QxdDVDd2NHUWVWQ2VPWE1QbWU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-31T04:43:36Z"
+      "section": "Culture",
+      "title": "Six Kuwaiti artists showcase work in contemporary color exhibition - Kuwait Times",
+      "source": "Kuwait Times",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX295NHM5dmVrOFRYRWU2LW5UbGw5c3pKUE1feVhCMVluRHJOY2NCdDExQmIzdm9WQmFydnAwN1N4MzF6U0R4VFpnYVV6X1FyNU8tMWI3bURrX0dxTGUxSVhrR2dlYWtuVTU1dzl2VVNwdnhkWVlJcWhjZmoySDJlM0dmSU5iRTZJMVVMNFlob1F3N1Ywc2lHT2VYMk5Ca0hycWszUjJQam16ejJpdjVDRmJ30gG2AUFVX3lxTE9WamhxbkVrQUpOVDlES1RrWDdlVzdjTXQ3eGNxUmhzYlVnd2tQSHVlclZOVW41dkhhdWtpSjA3blp1aVlrS1J2ZEt6cC1LNTR4eVhsamVMMjFwZnQxczJ5T0VkWDhnUzY3YUFlTUJOMl9KTjBSY3NLN1E0Y29EcE1qdkN5OFdiU2g5MDVBZ3NSMGJGZVd2M0hfT1RvVFM2ZFFUX2s2ZVVfaFNicUJ0azJJMkJpY2ZR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T04:31:53Z"
     },
     {
       "section": "Culture",
@@ -2300,6 +2307,13 @@
       "source": "Rolling Stone",
       "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/pedro-pascal-fires-back-haters-behemoth-box-office-bomb-1235685630/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T03:56:35Z"
+    },
+    {
+      "section": "Culture",
+      "title": "Snooki Diagnosed With Diverticulitis Months After Overcoming Cervical Cancer - NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlFSRmstcElzTnViTlhISnJzWjhhT3YxWHoteHZuSHBUZ1hyWGhmdkFjLVNzV2RpMVFvRHlMTExkWWEzXy1vc1Q3UXZCNmtWci1RZnlYUmtoSndieWRwTlRDUjBwcElDMWt1UWFNVVNoOENEc0s0QXdXbUZabG4zcE5lZldNNGhJd0lXWC1yaUw1cWJVZjBNN0pGWWZ4cG1ZX1EyOWExc2s4U0dyUWZaYWxwR1lIa24tcnNRemQtM1QyRlVWMndnT0tmQ3oxYWM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-31T03:40:26Z"
     },
     {
       "section": "Culture",
@@ -2338,16 +2352,16 @@
     },
     {
       "section": "Culture",
-      "title": "Taylor Sheridan\u2019s Very R-Rated \u2018Tulsa King\u2019 Spin-Off Is His Latest No. 1 Streaming Hit - Collider",
-      "source": "Collider",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDhoOTNrYWlQa3Q5WTlnTnZsTzFqNzZUWk9yX2NOblI4VkZkTW5temhoWDAxZ2lFTDQzdnhpUnVBQ3Z0VUtJZ1FQd0R2aEdscGoydGVFMlJVRXB1M1VnNzA2RDV3bGs1eXVCLWpac3lfbXVUR0JpTGliellTaXZUWXF5SVBLdFVRMDJPWkU5d3JQVjB0V2VKY3BoLVA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Jennifer Garner, Jennifer Lawrence, and More Stars Co-Signed This Timeless Jeans Style \u2014 Shop from $22 - People.com",
+      "source": "People.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSS01dXVIUC1DU3U4WlpEN3pNeEFRVTc4cExObWtoQmhveFN6NVd6NWtnc1lBYzRoRmgtZVRDZG1reWFqZ280c0Q1SVJiamlyWDZ3blJ5cmVvaXNiQWw1U3NDa1RSUXZmMVZqNVFza2pJcWwyVWJLLWpfWkUtS2w0OHR0X1k4VXNIcVpVZEpPcXBpYU8tQ01BUTdn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T03:15:00Z"
     },
     {
       "section": "Culture",
-      "title": "Jennifer Garner, Jennifer Lawrence, and More Stars Co-Signed This Timeless Jeans Style \u2014 Shop from $22 - People.com",
-      "source": "People.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSS01dXVIUC1DU3U4WlpEN3pNeEFRVTc4cExObWtoQmhveFN6NVd6NWtnc1lBYzRoRmgtZVRDZG1reWFqZ280c0Q1SVJiamlyWDZ3blJ5cmVvaXNiQWw1U3NDa1RSUXZmMVZqNVFza2pJcWwyVWJLLWpfWkUtS2w0OHR0X1k4VXNIcVpVZEpPcXBpYU8tQ01BUTdn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Taylor Sheridan\u2019s Very R-Rated \u2018Tulsa King\u2019 Spin-Off Is His Latest No. 1 Streaming Hit - Collider",
+      "source": "Collider",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDhoOTNrYWlQa3Q5WTlnTnZsTzFqNzZUWk9yX2NOblI4VkZkTW5temhoWDAxZ2lFTDQzdnhpUnVBQ3Z0VUtJZ1FQd0R2aEdscGoydGVFMlJVRXB1M1VnNzA2RDV3bGs1eXVCLWpac3lfbXVUR0JpTGliellTaXZUWXF5SVBLdFVRMDJPWkU5d3JQVjB0V2VKY3BoLVA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-31T03:15:00Z"
     },
     {
@@ -2513,13 +2527,6 @@
     },
     {
       "section": "Culture",
-      "title": "Law Roach Hasn\u2019t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can \u2018Convert Red Carpet Dress Into Ticket Sales\u2019 - Variety",
-      "source": "Variety",
-      "link": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T23:35:51Z"
-    },
-    {
-      "section": "Culture",
       "title": "10 unforgettable red carpet moments that defined 2026 - HOLA",
       "source": "HOLA",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjRwTzl4M1pKU08xbk5mNnBraXRNeEFCYTM2SHpqY2U1OVZmN1RKWjhYQzBQYld3djhQSno0YXM1TWJIOFg1a18tVUhYUUd2TVFqVTFlN1c2RGtsZ0hoYjVWaTJPVUFSUWxuakd5SmxkaDhoY3dZU2NiSm54OHBxM0FJNlVBaXl0LWM5T0hjSjU3Yzdi?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -2534,16 +2541,16 @@
     },
     {
       "section": "Culture",
-      "title": "Indie Releases Ride Year-End Buzz Into 2027 \u2013 Specialty Box Office Preview - Deadline",
+      "title": "Indie Film Preview Jan. 1: 'Werwulf', 'The Debut', 'Artificial' Holding - Deadline",
       "source": "Deadline",
-      "link": "https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcll6STY3V0M2TWd6cVk1emt6cXhCRnNwQkZkMlRTM3JWNm41VHpHcHN6aXhkN3RadHdpOGlLWFJWSDJRR3BfVGFRZC1DcTFoNllzYk1faS1EM2xFNDNnbS01SjBHcDd1SDY4UmVud1l4ZVJwaXl2aFFKVnBsampfUF9rdVhHUDVVWVJlYW1MVUhidS1SVG9PQTFfS3hYWnA5cllVUS0wVVptaFk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T23:30:00Z"
     },
     {
       "section": "Culture",
-      "title": "Indie Film Preview Jan. 1: 'Werwulf', 'The Debut', 'Artificial' Holding - Deadline",
+      "title": "Indie Releases Ride Year-End Buzz Into 2027 \u2013 Specialty Box Office Preview - Deadline",
       "source": "Deadline",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcll6STY3V0M2TWd6cVk1emt6cXhCRnNwQkZkMlRTM3JWNm41VHpHcHN6aXhkN3RadHdpOGlLWFJWSDJRR3BfVGFRZC1DcTFoNllzYk1faS1EM2xFNDNnbS01SjBHcDd1SDY4UmVud1l4ZVJwaXl2aFFKVnBsampfUF9rdVhHUDVVWVJlYW1MVUhidS1SVG9PQTFfS3hYWnA5cllVUS0wVVptaFk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T23:30:00Z"
     },
     {
@@ -2583,17 +2590,59 @@
     },
     {
       "section": "Culture",
+      "title": "\u2018Obsession\u2019 Hair, Makeup & Costume Design Team On Creating Nikki\u2019s Twisted, Evolving Style \u2013 The Process - Deadline",
+      "source": "Deadline",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2g2YjYwYi1BbzlkVjBiZjZXU0pCdWtsWnNQX3Robk1fcng1bEg2QVVWNkphblVHNmc2WXJzc0VVcy1rODc5dFQyZGxneXZPV2M0dzVlOG5OZUVkYzJiV00tSWxHdDVDcUFPd2dnMl9lVEtscjctdHJ1NmJPamNBc2ZuRkFIZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T23:00:00Z"
+    },
+    {
+      "section": "Culture",
       "title": "Why The Rolling Stones new album Foreign Tongues features a political message about modern America - Yahoo",
       "source": "Yahoo",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjhHRVcydklVb1ZhYW9Cd29uTjA0WGd1MUV2NDgzUm80aDRGZHJaQnFOVVp5LTh1SzFNdDdORW5hWTBTWWpGdFJvYlZSa0Njdl9iamFWVVdxSDFhZTVVYWhYSnNjaEdHTFI4c1p5WEg4dTM3ZGZ6aTR0U0l2dFc3Mjl0WmZhUy1yZVRWVVg2SWNQeFY2LW1qcjV6NWJVajM1U3hkdk1pRHYwUGRhMEE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T23:00:00Z"
     },
     {
-      "section": "Culture",
-      "title": "\u2018Obsession\u2019 Hair, Makeup & Costume Design Team On Creating Nikki\u2019s Twisted, Evolving Style \u2013 The Process - Deadline",
-      "source": "Deadline",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2g2YjYwYi1BbzlkVjBiZjZXU0pCdWtsWnNQX3Robk1fcng1bEg2QVVWNkphblVHNmc2WXJzc0VVcy1rODc5dFQyZGxneXZPV2M0dzVlOG5OZUVkYzJiV00tSWxHdDVDcUFPd2dnMl9lVEtscjctdHJ1NmJPamNBc2ZuRkFIZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T23:00:00Z"
+      "section": "Sports",
+      "title": "Nitin Kumar Sinha/S D Prajwal Dev VS Jake Delaney/Max Purcell | Head 2 Head | H2H | ATP Tour | Tennis - ATP Tour",
+      "source": "ATP Tour",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUkxFLWxmcFp2eVNaT0NiYUFsU3ZLXzd2cHZfYTQxZnN6elFzUmJmYk9NOHFyZXBfV0o5XzVpZnpBZzVwdEVrMDJBTkZtLXZRbUNnR3V1UnZFRThhQldFcHEyZGdERjRJaDFkTjhwRFZZbG1CZEl6cEFSZkZpSFQ1MWY1a3VGQmNwcFJqUXBPWXZNM1hicnlkaEFBUjJma2hY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:53:35Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "IRGC maintains limited presence in Cuba, role in drone program unclear \u2013 CNN - Iran International",
+      "source": "Iran Intl",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yREE2aDhudTluZFh5TGhvZnNqdWVpVU9CckZFeXBlV3ZyZ3kwb1REUXVzVVh3YlNIbEF2YUU4dVN2b0lza2hOUmNsaGRwQkp6dnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:52:41Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Gaza Reconstruction Plans: The Dangers of Counterinsurgency Doctrine and Disaster Capitalism - Arab Center Washington DC",
+      "source": "Arab Center Washington DC",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamJjWEVwaXRiY2l5YkdxVnNreDBoTThuWEwyMUtvaXZJTVBGSVpGdVNSVjBYdUxDSnVnUUtjTkU3TERoUmsxdl9YUVVDSHRrSnhaRXlMaVI2V0N5Zm5qYlpxWU5FRzBWMkhEaVBhWW1rX3B3cF83ZkNUOWVsczNGWUo1cFZpOVAyZ083QUNHWDFKcXM0YUNXb0gtZEVjLTllZkNSNGR4cXhRc2MtLTZPXy1zT1pZOFVIUk5yVE5kZ3I2ODR6?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:51:52Z"
+    },
+    {
+      "section": "World",
+      "title": "The European Union and the Genocide in Gaza: Enablers, Balancers, and Dissenters - Arab Center Washington DC",
+      "source": "Arab Center Washington DC",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUFpVU5LRnMxZVRsODNqcF90VjJ0MFRZMXI1MURhVTNvWnFiVTBVSGhEaHNWMTBDY09VSUFqSzZOSXRlSUVFMVRFdXZ2ZV9jRGJYaDFVNkVTS3FuYUU0UzdjbHlsVGtsdkJVeDFaNkxjVmJUa0liTjVNOUJBci0wMHlHTF80dTEyd2RGOW1ha2RJTjhOX0FnNTVxaXFRRmtWME1BYVVlN3NhZlAxOHlhaVpR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:51:50Z"
+    },
+    {
+      "section": "World",
+      "title": "\"Chinese Global Migration\" - by CWP Enze Han | - Columbia-Harvard China and the World Program",
+      "source": "Columbia-Harvard China and the World Program",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbmZEZ3N6YmU3Vko0dWhrWi1EODJta19talVxdG5JZjc0eHE3MnNvbzdkaXpISjNfQ19KZ2hiX2RjZ2tNVXc1NzZNUnRpXzgzeGdBTlhkUlQ2Q3VSdnBReUtlVWNQd094c2swM0x2RUJoQ1BBZGt3ZThpM3o?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:49:41Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "SpaceX Secretly Used Anthropic's AI to Train Claude, NYT Reports - Gizmodo",
+      "source": "Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxazFnbDJoUmlQQzRkak9VenpWeGxaOXJpM0JnNFN4bktlaWlHeVpZUEduZkR5dThQTFJ6Nm1JRjVTRnpqRmtuMlhZTFF5QjVEZGREcDdVM3g3TWI3bEg1ZDJ5ck5xYmFSTVh4MUZzZVB5ekszVzZRRXl5Zk9NU2NQR3A0eE1IdGRhU0V0TlRPbTAt?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:49:32Z"
     },
     {
       "section": "Culture",
@@ -2603,11 +2652,95 @@
       "published": "2026-12-30T22:47:21Z"
     },
     {
+      "section": "Sports",
+      "title": "NFL Christmas Thriller Sets League Streaming, Holiday Records - Front Office Sports",
+      "source": "Front Office",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVThoSE1ONjJvZGhMUzZJdk1TemlmcFVjdWJldVlnUnJhQzV3UVZ2UjQ3MEhYc1VtZFhqZmFPS1h5NllxbXJKWnlaczBwVjFwQUhIZmY4d0Z2cXlfd29raVVFQlFZbnB5NDRndUh5R2NyOHZVemhWX2V0aUg1VF92WXM0YjhlTUhEcU5kdTNmY1M2WnZDNl9Sa1lwanVSbjhq?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:45:37Z"
+    },
+    {
+      "section": "Culture",
+      "title": "Kylie Jenner Goes Full \u201980s in Silver Chainmail for Timoth\u00e9e Chalamet\u2019s 31st Birthday - Yahoo",
+      "source": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV09wYkZJdmhRWWt2MC1Fd1psaFgzYm9JQ1VxbjdNY2U4U3o0V0s0THMzdzBBZlhlcXdpUm1JazNxMkJPMDZBRmJDWi1CU0pYYUl0MjQ1UUk5WHhLbGpsRFVubU12RmVZemxhWHpIcWh1NGNESF9HMklMcEJvRVVLVmE3S0JxSENrdXc5eUZZU2Y4Y2Uya2ZrdnZOSWw1Z19Qb1U3OGVfbw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:45:37Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report - ATP Tour",
+      "source": "ATP Tour",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CdFBwLTVmTjhyU1I1WmFBZGMxVGlIN1UtRjBPc3VxM1RDRlBUZDFEY1JaenY4NmV5ZjN1UGl1UC1rUFZBRHpITDkyQjUya0VWNmJsNm5tWmhpSjNrVUhwRDZGSHhWU2pnU2Z1NWZIMFg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:44:56Z"
+    },
+    {
+      "section": "US News",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows - NPR",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:44:09Z"
+    },
+    {
+      "section": "US News",
+      "title": "NYC gay bar apologizes for showing \u2018Harry Potter\u2019 after getting death threats - Chicago Tribune",
+      "source": "Chi Tribune",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45dE11bXBCRzYyd0F5R1lFU2R4UkYyNDA0eGZFMXZUTmFKeEQ3bkE2cnpwQndWUzdxSjBYanVrM3NfZEh1YmNHeTRtSFh4dVNrNzJJR3dwRGt3MmlES3RHaWZaTlp1cS15ZE1rc2lkYjZEcnJLNkE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:44:02Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Highlights : Watch - Gurnoor removes Jacks | Cricket videos, MP3, podcasts, cricket audio | ESPN Cricinfo - Cricinfo",
+      "source": "Cricinfo",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZmd6cTZPUWJyQUlSV1hwOE1iNExyVjhTZEp2Y0J3d0FEZXlUSDJlU0RQN3Z3QnZwX2tPS0tham1Xc2RXTHI5amxFdW5JRGNsdjd4SFdyQVozQXZHVHg2d0cxdU8zM2RG?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:43:44Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Australian Writer Goes to Ground After Prize-Winning Stories Turn Out to Be (Allegedly) AI-Generated - Gizmodo",
+      "source": "Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjRMS2RhTVJaVU9WLU0zZTdQV25zMDVZeTBJNlItOER6OXZQWk1JZm8wWUpQakc2eHl2QTk3TUtWNDVyTVd5ZUQzcm85bThwd2ZSZlhNd3ZhMUw2dXg2ZUN1Zk9FbkhpRDJnczliSUFINTd1X2VFamRob2NQNVdtN3J6SjhNQnRZWXdyV1RraV9iWjBGaEh3Uy1ocV81aWtOYmYzaFNlN3hyU0Npa2FIWXVKQXUzZHIwc1BodE5NY2UtaTFCZFg1Zw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:43:25Z"
+    },
+    {
+      "section": "Business",
+      "title": "Gucci, Kering face backlash after leaked CEO video on customers - qz.com",
+      "source": "qz.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50dXBhM0RJWGhuQTRnZ0VUWDZMMmxPWnFWRXhQZVVpcjNVTzI1clNhTTMxY3Q3LThpLXc5TDlaRHlDU3c4dG9fQ3hqLXh1WWNsR0g4dFZZd0wyZ1V1WkV1VUxUMmw2OHBNX01mT3BiT1JOQmV4YlIxZy1n?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:43:18Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Mocking Dead Babies, Plotting Assassinations: Israel at the End of 2026 | Palestine This Week - Middle East Monitor",
+      "source": "ME Monitor",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTVlRbDVqbng3Ui0tdUY1amdacmJ4bVV2OHoyOXQzeFNiZHVaOGQtTW1VWGxrRmdZQnVRWi1zZjg5aC1uZXQ4NXktWkI3ZV9UblpMOGo4ZGk5QWhyajlndnU2RUtteUtReDM1ODkzSGxSN3NMUjROY0NSSG0xcy1Yc3l5d3N3OHdJU1htc2llMWtyWWJPT2RjdHQwTmJPci11bThsYjVRUFVCRnN3MzkxUUJ2VVRQR2w5MnY1U0NQT3FYSzF3S1VYMjJQcjUwZ9IB0wFBVV95cUxNSDJOZmRTNTNnN2xqZjM3V3dkQXdlMFZ0VnRZOC1LSlR0N1JjN0czazg1M1c0UzBYTTdGd0RMLS02TmNZcDBUalhRQS11VlZsMDl1U3V0MVlaejFwa2sxSHVJRnRUSGFyOGUzVzVhSDc2NDJ0UDVSY2tkNkZVNktMOURnLXdGUHpPNy1Fc3RaNGZnZ0MySFFGdVFIMkxtbF83Y1UyMzZWYndjM0RUUjhFYXA1N1RlU1h6Q0xPODlYVHhVanVMZF9IenRCRzBVaVkzMVdn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:42:40Z"
+    },
+    {
+      "section": "Sports",
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle - BBC Sport",
+      "source": "BBC Sport",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:42:19Z"
+    },
+    {
+      "section": "Business",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019 - MarketWatch",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:42:00Z"
+    },
+    {
       "section": "Culture",
       "title": "10 best movies of 2026: What to watch as you ring in the New Year - NBC 5 Chicago",
       "source": "NBC 5 Chicago",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGtRdEN5d3NGMWQ2dDVtb21EUFV3MFNJcnVrODhGcU5LSTE0TC1pUjlzS04wX3NIMFp6WnVwVVdfWTJCUnhhQ0R0dlVsaExWWTVDOHpDMXlmTFNaX0pfNXkxVE14VzRNTDRjdnA3bmpYZWtMU1FFeHlFOEdWM01fNU44MGFGMVBzUzNEd0ZOZDhOdnBtQmstQzgxbG5tWmNFSUQ4aUtrXzBFcVRIZWs0VtIBuAFBVV95cUxOMXJCbllqX0Z5Zm8zUlBYNVRBVGFVaXByNFQ4NHI2eExlZTdUbWNJcmo0cnZQdVpOaFBHMjBFXzBTMG9LUnhlQ1EzWWJaOHhsbFhMdEpMWS1VcVViQWhXaUlITlBGTnAxYnZzLXNFVGZiQnVuNEpZUzJJZ1AzYlRpQlF4SUViYkZWem90UFVpeHNfOXBJRVNNZFBSRHplX0w2WW1KVFF3Q0tnbW5wZVRJVlVFRGNKRVZJ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T22:40:50Z"
+    },
+    {
+      "section": "Business",
+      "title": "Investors focus on corporate earnings ahead of new year - Fox Business",
+      "source": "Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41dHlMQTJ1SGdZbnctYXNCSWhicS01dmlETWYzbElTc3NQNlp6VzNuVVp1Y2tTS0dDTVppNC0tNXFSNV9CRDAyRGFfeVZIN01UaVlHak4yYkpYeFU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:39:12Z"
     },
     {
       "section": "Middle East",
@@ -2645,13 +2778,6 @@
       "published": "2026-12-30T22:35:02Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "Microsoft AI chief's 2027 predictions read like science fiction - Mashable",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX081N1F6Mk9pQmlXSmcwXzVCM2czZThPTzFkT2hEVVprUGNMbU00X3N6ME9tOHJnV0RFNlhnRk8zRlY3bl9oVjV0WWxzQUtPeG5oS1U2d2x1YlJjY2ZKR1J6NElJMkgwc0lGd0tlTnRCcko4SWtOak1jOGh5X3NMWWpR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T22:33:25Z"
-    },
-    {
       "section": "Sports",
       "title": "NFL fines Cowboys\u2019 George Pickens $100,000 for avoiding media obligations: Source - The New York Times",
       "source": "NYT",
@@ -2680,6 +2806,13 @@
       "published": "2026-12-30T22:31:00Z"
     },
     {
+      "section": "Culture",
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet' - BBC",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:30:39Z"
+    },
+    {
       "section": "Tech & Life",
       "title": "Google Says AI Code Stolen in Hack - BBC",
       "source": "BBC",
@@ -2695,16 +2828,16 @@
     },
     {
       "section": "US News",
-      "title": "Houseboat lands near Boston Logan Airport runway during nor\u2019easter - The Washington Post",
-      "source": "WaPo",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmMxY0NMdkNTWmNtNnBBSWdtVl9XeGNzNENRQnlMUFc5RWVmNWhjQlFCVGxwWC1XU21QcTVMTkl5UHgtZG0wTjhTVE5VNUtKSDlVdGxhLUdxM0p5eHJwRFFBdUhIR2c1cFU1T19QeUZlb3JZVDFBNWNuYnR6MXpqRTJqTWZLeHgyN01wOVd3ek5BN2oxdEU4dzRDS05vdHBkT28xMGd6MzNIbTZkTUN0MGJRZjhrQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Defense Business Brief: Pentagon investments + 2026 recap - Defense One",
+      "source": "Defense One",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1dEdGVJNDA1WGg3WHN5UHFjVlZVQ1laTGdtdXQ0WWd0Qm9MY1JtNk9XMHBqaFdIZlVJU3FVSk9vVlo1Q3JRUE9OS19LNXRfRUpJVG5ZQ0JuNXZpLUJLTEJlS0NQcTdzLTNkbXlHeTlGeGxzTjgwb2RHX0o2VXQ3eWRJUTVnN1VSSFBpNEhtN2l3TU9Zek1hLWl0QTJ2SUFfaEdoXzhkM1BadHpOMk1HcE1LZDc1UWhXVXhNV3pfT1hMd05KX3c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T22:30:00Z"
     },
     {
       "section": "US News",
-      "title": "Defense Business Brief: Pentagon investments + 2026 recap - Defense One",
-      "source": "Defense One",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1dEdGVJNDA1WGg3WHN5UHFjVlZVQ1laTGdtdXQ0WWd0Qm9MY1JtNk9XMHBqaFdIZlVJU3FVSk9vVlo1Q3JRUE9OS19LNXRfRUpJVG5ZQ0JuNXZpLUJLTEJlS0NQcTdzLTNkbXlHeTlGeGxzTjgwb2RHX0o2VXQ3eWRJUTVnN1VSSFBpNEhtN2l3TU9Zek1hLWl0QTJ2SUFfaEdoXzhkM1BadHpOMk1HcE1LZDc1UWhXVXhNV3pfT1hMd05KX3c?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Houseboat lands near Boston Logan Airport runway during nor\u2019easter - The Washington Post",
+      "source": "WaPo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmMxY0NMdkNTWmNtNnBBSWdtVl9XeGNzNENRQnlMUFc5RWVmNWhjQlFCVGxwWC1XU21QcTVMTkl5UHgtZG0wTjhTVE5VNUtKSDlVdGxhLUdxM0p5eHJwRFFBdUhIR2c1cFU1T19QeUZlb3JZVDFBNWNuYnR6MXpqRTJqTWZLeHgyN01wOVd3ek5BN2oxdEU4dzRDS05vdHBkT28xMGd6MzNIbTZkTUN0MGJRZjhrQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T22:30:00Z"
     },
     {
@@ -2792,13 +2925,6 @@
       "published": "2026-12-30T22:24:24Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "With 61 novel drug approvals, 2026 was a record year for the FDA - NPR",
-      "source": "NPR",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2lVXzJjZWh3eHdhYXFRcXZ5S1hBRjhodzVUVzVVSkV0RnJaang3WjNoeFI2cmhBNy0xdFlGdThfRmlHcTBnbm5oYi1MbHdCejJSSTZiTDZ6NU0zMlF1WlZ5bjBRdWJBMy1UUGJLb3Zvd05qb3NzYzBLNFlUTi1aVmNWTXZ4T3dLQl92NVdESHdUOC1pYk1KdzhrMW1PMVgtenFtMGRJRmt6VW9O?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T22:23:31Z"
-    },
-    {
       "section": "Culture",
       "title": "With 61 novel drug approvals, 2026 was a record year for the FDA - NPR",
       "source": "NPR",
@@ -2809,7 +2935,7 @@
       "section": "US News",
       "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump\u2019s justification for strikes - CNN",
       "source": "CNN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3JaQ3BYWVVHVzRNWlRrSzhnY3pBSXRDVWp6ZG8yQzR6RzFvXzN2RjBZNlZOdk9KTURlQWVScTRaUkVidUFTLVVNMFE0YkNtWW9hLTlBWFpEQTVzUHpQZUlIZlAzVFktSmI1aUxXTnl4cmh1VkxhYlFtWmhzaVZhTEx3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T22:23:01Z"
     },
     {
@@ -2953,6 +3079,13 @@
       "published": "2026-12-30T22:11:00Z"
     },
     {
+      "section": "Tech & Life",
+      "title": "Snapchat Owner Agrees to Change Its App in Social Media Addiction Settlement - Gizmodo",
+      "source": "Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3RDaC1ZQlN4WUVaWUVKRXVDUFFpMUI5UkRycW5BSWJhOUxxRE82NEtJZm9DOWtBS1FiUWRaOGF6ckQ0MGJVVndfS3l1YjkwWjNvNGVueEpaNEVNelF0T1RJMzBhc1NQWlFZTzU1QXRkSmxkVEhUMWloX1ZxT2IwZnlySHhnQXI2QUk4NTJ6VGlzZlRZZU11ZnhHT00wa0YyOEdtYkNUMm1PcUZiOERoczk3cXQ0SkE3Zk1KZ3FXMVRUa0FZeFRLdA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T22:10:38Z"
+    },
+    {
       "section": "Culture",
       "title": "Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More - Variety",
       "source": "Variety",
@@ -2965,13 +3098,6 @@
       "source": "PBS",
       "link": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T22:09:06Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T22:08:45Z"
     },
     {
       "section": "US News",
@@ -3254,20 +3380,6 @@
       "published": "2026-12-30T21:45:57Z"
     },
     {
-      "section": "Business",
-      "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here\u2019s How Investors Can Own Gold in an IRA - Fortune",
-      "source": "Fortune",
-      "link": "https://fortune.com/article/gold-forecast-and-gold-iras/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:45:57Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "Samsung\u2019s Galaxy Buds Pro Can Now Moonlight as Hearing Aids - Gizmodo",
-      "source": "Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HdWJHNWlWWHBmYjZfNXpISjRYQml5TTdlTFJrM3cwb2pHOXJxcmE4N3FObzJSZGlhNzFRNWVQR19GLXd4Z2RaUlVaMjQ1TVo0c2psaFpOeFB2cTk0NDhjRHloSXVGNjRoTXN1Vmp6amIyXzF6cVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:45:19Z"
-    },
-    {
       "section": "US News",
       "title": "Polymarket draws more scrutiny amid reports of bets placed on US strikes in Cuba - Politico",
       "source": "Politico",
@@ -3279,6 +3391,13 @@
       "title": "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role - Middle East Eye",
       "source": "ME Eye",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb3BiYVQ4dG1LRkVWc3B0ZGd0T1JaNkdxUjBlUW1oUnpnS2Z5Z1JGd3JoXzdpa2w1Vl9mQkt3Z1pqMmc0ODMzYldBcWc0Wjlxb1VKRnhUQVhrTDlhZ1VEZlU5YTVmSmJzMVZlQnlNUDhCcHlUdDJ5MmxzclNuZzBvRGtGQWhNM25JVjl0T2xic2hZV1M1Zmx2NWJtYm0ybkwyazZfZWdDdUppaW1UWEJBeExReUFnVURxVE0zRTRMMmhNY0VBbTI4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:45:00Z"
+    },
+    {
+      "section": "Business",
+      "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here's How Investors Can Own Gold in an IRA - Fortune",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTklCZURxcWxva3ZadWhKekRIMmdVTjUtN0czaExiZzVYLTd3T0l4am53Q3A4MXVWQjRtdFRsa294dEZ5dTJxNXE3UWxLSmt4SGxtd1YybWFSd1pMZ2hCOE93ZzRQNUU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:45:00Z"
     },
     {
@@ -3294,6 +3413,13 @@
       "source": "Business Insider",
       "link": "https://www.businessinsider.com/democrat-presidential-hopefuls-target-prediction-markets-2028-attacks-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:43:57Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Observations of Earth\u2013Ionosphere Cavity Resonances - Nature",
+      "source": "Nature",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGZuYm9PakhsTXNrUDlObmhQTFBiSW53clBPczJtaEhPaFNoRkFFZWRQbVAxZGc5X2IxdkNpVGJPWlV0MDFlTHY5VnJkOF82cFpQY0lPaVdGR293SkllcDRYMlVrN0Zfc0pEQk5uRkYwb21HcWhhbGdOeTRkRGoxSV95YmlXaXRZMkhRX0g3Ny1uMEpMb25MeEpmeW1sTG9YMktXMHFoc0ZDVXpYa1lR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:43:40Z"
     },
     {
       "section": "Business",
@@ -3338,18 +3464,18 @@
       "published": "2026-12-30T21:38:44Z"
     },
     {
-      "section": "Culture",
-      "title": "Bruno Mars Tickets, Live at Kyocera Dome \u014csaka, Osaka Prefecture on Jan 19, 2027 - Consequence of Sound",
-      "source": "CoS",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmRQLWg3blh1UnAtQ3lRMHJsQ3hCYnpvbHJORi1kT3lDTThlMUdfSUZLbXhzNVc1Wk9IMk5RNWlJOTN2QVdkSFZNTDZoU1ByakJxajRkdDdPdHJzaWY3ZjI3MUNTVlpib0ZBMmhrZHhXZEZkdVNlcDdHbnBtdklCUkR0anJHYjJyV0NpWGx3TjFqUlVDc0dF?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:37:54Z"
-    },
-    {
       "section": "Tech & Life",
       "title": "Quick Quiz: Early Breast Cancer - MedPage Today",
       "source": "MedPage Today",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelJLUXdfbUFUYUJFYlR2djBURnkydjJ0TEp6SmZFa1h4THRZNEp6VUFSUDA1S1R4TGdjc2wtTF8tMkNmRXJCMmZMd3JkRlJnUVB0VENQcGFiOFM2SUxUMF9PejV3d0tBYU55aTNTLWdiWHV4anc5X3pmQTdiQzdGQUNyVzVIa3ZC?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:35:19Z"
+    },
+    {
+      "section": "World",
+      "title": "Supergroup humback whale sightings on the increase in South Africa - africanews.com",
+      "source": "africanews.com",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6TmV2ZjZyUnJubm9tZ3VSZFlEVmdhcmpydVVHdkYyUzBvTXpIOEhBcVFWeVM2VC0tVWFqS0lyMF9IZnRWcVo0TkFpVnlNUXJ4VWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:34:44Z"
     },
     {
       "section": "US News",
@@ -3363,13 +3489,6 @@
       "title": "Democrats criticize DSA statement praising Cuban government - The Hill",
       "source": "The Hill",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzRieDNRQkpmR0NaWDFMYXIwMTBZTlZZZ2hzb0pVNWFuay1hbW03U1lWN0F0Q1lNS3RBMnBVUmItVWxaM2t0Y1JpZkhHS2xWaE9iWDdsMzM1TVFZTzBtcVgzSENyWnBGT3JfMFVSc1JEcXN3RVBaSF92Tm5WaXlCRUdn0gGHAUFVX3lxTFBKR3dUdEYxaVRBTjJzTmg0UGZWOVE4QjgtY2JXV0U2UDdCOGQtX21TeHVScWh1OUZrOThGSlZBeTctS29vVW0wV0R6Vl9Wcm95VWluOUlFNU1fQ3hRZmJuM2FvcnNNbDhCNkp5NEFLVkpGaHVzMVZJNHlPcmJROWRoSGV0ZzI4aw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:33:00Z"
-    },
-    {
-      "section": "World",
-      "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs - CNA",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGNIWWs5eWd2M3pvcHdhS2ZBR0t2SlU2WXJEWUNnXzJadE1WcmZNS29BM2lsZlpJYThPbEZvLXJ1akRzanZCX185UFI2elZKZC16dTduc1hVSXpfTnZTT20zcXRMbXl3VFNJSkRPRGpUdG83bXpDU2lOWnpwallvRktaVDdGeDVzeEE0QQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:33:00Z"
     },
     {
@@ -3394,18 +3513,18 @@
       "published": "2026-12-30T21:30:00Z"
     },
     {
-      "section": "Culture",
-      "title": "\u2018Hoppers\u2019: Read The Screenplay Behind Pixar\u2019s Box Office Hit That Finds Humor And Heart In Environmental Activism - Deadline",
-      "source": "Deadline",
-      "link": "https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:30:00Z"
+      "section": "Business",
+      "title": "I took my 70-year-old dad on a bucket-list trip to a place he'd always wanted to visit - Business Insider",
+      "source": "Business Insider",
+      "link": "https://www.businessinsider.com/took-70-year-old-dad-bucket-list-trip-birthday-utah-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:28:00Z"
     },
     {
-      "section": "Culture",
-      "title": "Former Fantastic Four Actor Petitions For Unreleased Movie\u2019s Resurrection After MCU Return - ScreenRant",
-      "source": "ScreenRant",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmRuemc3WGpZTk0xcHF0dUZUWWlHTVQ2SlVMTWxYVXNNbFFUUmNtYlJxd0VYejVHdkpJaEw4TjN0T3ZwRm1uaW9sSmMzUGZyUy1IajBBdm1ZMzhPbkllZ19zWjlZUi1peFJrUnI4RlJVYVFTRGw4YWFSQzVXWTd4c0c5dEN2cnVJZmc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:29:04Z"
+      "section": "Tech & Life",
+      "title": "Watch US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry - Bloomberg.com",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHZJcGtyZUNGMVhKdl9SMWIwdE91VDNZNzR6c2NvTk1GTjlGSldkb2E0bEFueF9SdXJEWTdOX3BSOUt3LWM5VzVHZ216QWRzNWRlQzByX1ptNWNRckI3bU8wWWZwYTlwLThISzI3X0hPT0YtVUVDbXRZck5hVDZBSmhPSDc4Q1ZOVXR2LXhZUGFsdDJ5M0syang3VnBQUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:26:41Z"
     },
     {
       "section": "Business",
@@ -3422,13 +3541,6 @@
       "published": "2026-12-30T21:24:33Z"
     },
     {
-      "section": "US News",
-      "title": "Massive winter storm brings flood, blizzard conditions to California - CBC News",
-      "source": "CBC News",
-      "link": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:22:52Z"
-    },
-    {
       "section": "Tech & Life",
       "title": "Simulated Climate Change Shifts Grassland Litter Decomposition by Season - Bioengineer.org",
       "source": "Bioengineer.org",
@@ -3441,6 +3553,13 @@
       "source": "Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:20:02Z"
+    },
+    {
+      "section": "World",
+      "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard - Daily American Republic",
+      "source": "Daily American Republic",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0F4allkNXhzQmJrQVRwcWgya2RJOGk4MENGRXFObXRUNlRua0lmT092QnN3ek1fZkpBS09lQnFzZ3NCaWN5TjVVZ1pTUUx5VmM1QzZlbEFUZ0drajcxSHFONjdOYzk3UGVRVXk5ZWdRd1dKeXo4by1FRU1oVzZYeVFHYXh1SS03ZExLLVFkWXVUWWl2Z0Q3LWYxX2RxSkMzcllMcEltdVA5UkQ1WXhwZWFlNmJac1F0Z3FhT1VBOUNmMTNZdGJlX0JucWRnOG5f?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:20:01Z"
     },
     {
       "section": "World",
@@ -3471,13 +3590,6 @@
       "published": "2026-12-30T21:17:35Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims - CNET",
-      "source": "CNET",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLThkMmlQVUplbVJNczFfeE80eGlJM2ZlMVhEUVFpVmJWT0FuXzhiUEZmdzlFbFRIbVhCR2ZWb0UxS3R5V1Z4Z3hacHp0YTRMdVNWVFBJUDYwZHJ3M3Mwc21KcVpLYUgyaDB2ZEE1QzZ2d0xRTngyZ2ZFLV80MTFHaEF4dzBhbkdO?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:17:04Z"
-    },
-    {
       "section": "US News",
       "title": "Trump vetoes bipartisan fixes to landmark permitting law - Politico",
       "source": "Politico",
@@ -3485,18 +3597,18 @@
       "published": "2026-12-30T21:17:00Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "GLP-1s Linked to Rare Muscle Disease, Study Finds - Gizmodo",
-      "source": "Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXR2UHkzeTZQMGEzS0JZSHBGbmVIZHZyYWdncUNsRzdpMW80SXJ3SEJLSXQwVmtIdi12NWRXYzVhTlhtRUUzX3dpUk1Ga1hoWkpCNHF0dDlhd1hPOWFJUnBWdXpVdzhEanY3YVkyVE1BcExaQjhRSXp1czB4bWtWbnhkMGxBTE9yallfTGN5LWs5VkJzVFFEbURDdWNMTDNUU2c0dUxqcWtiUWtoVXBRX2RCWnNMSFRBV3BZVGI1OA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T21:15:18Z"
-    },
-    {
       "section": "Business",
       "title": "Liquidia Corporation Common Stock (LQDA) Stock Price and Data - Business Insider",
       "source": "Business Insider",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42MFdrVDQ0Qkl4SmhVVEFyZjlZZzBxX3kydm9oMUZoSXdKbURXd2djbTZYT1RJd3RBa283b2YwR2ljZzZJdWM2WGZ1SlhZb1JWTnFMTlJMdE9VeUJ5UW9MVEduVVIydWFC?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:15:01Z"
+    },
+    {
+      "section": "Middle East",
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group - Al Jazeera",
+      "source": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlJaWFBJUFVDOVhHMlFtUXg3R2VkLWw4OC02eng4ckZoeFR4QVBXeFVfNFpTOUtELVdwSmNfMThOcDVUMGFnamZkQ1l3YnFUY1l4OV9kQVRuRVJFUGhwT2xBRHRUWk5id0xqcldrR1k3X01RVFpzVUJsaFpFU0E5anBSQ0xxcTVmRURBemp3UkVTaG01bWlGMlU5Uk5zQjFkS3NzbjBHLWQ1MlpsaXd0VDZB0gG3AUFVX3lxTE5aZnZ6c2ktSDhXd21Bd1pLVmRKc2lHSGplTjA5X1FuTVQ2a1hwZ2pBZXZTbWpUMC1HU2lRckE2a2FmU2ItMFozUVhfNzAyeXVyVFl6Qng3S1ZjeUs4TjhibjhvSzdpSXFodVpwREJpYUx5LXFudU9Kbk5zU3V6b0xTTEV5bHBaVDNNQjk0RGdKUjhhX0t1SUgtR29OQTBOb1JkWkNFR2haQks1YVlvZ19MTlJHUkJ2Yw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:14:36Z"
     },
     {
       "section": "World",
@@ -3549,6 +3661,13 @@
     },
     {
       "section": "US News",
+      "title": "Lightning suspend Nikita Kucherov indefinitely as team works toward trade - The New York Times",
+      "source": "NYT",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3JLdG1uLWlLQUpIQ3VNOVFhVjVMTUZDVjRKWkJGTGZ4b2dScUpGRmJDQTBrdGpIMnhZbXB1bjRrcVE4SHhqNG5vd3VzWG51WlJkY21OQmp3SlNyQnlndFNIb3NpWnZRNTdEdnBkblhWdDF4THN2VWZ3ejdJVWhFTm0wQnFrRU5IeVNOMlRDX1NWa05MVDI3aHh6emxtc3hOMTk3LWFSZTNYMTdfMmc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T21:05:00Z"
+    },
+    {
+      "section": "US News",
       "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial - BBC News",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -3584,16 +3703,16 @@
     },
     {
       "section": "Tech & Life",
-      "title": "Narcolepsy in dogs, new ADHD insights, and psychedelics for PTSD: 12 big neuroscience stories from 2026 - Live Science",
-      "source": "Live Science",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0FsYnpXcTdaVmJEcFJIZ0xqRTBJSTNXX3dnTU4tM1k2LVlaTWktM1Y3LVRFdC1oTFZfMFpMRWxlOFNyTHFoNnhLQWpGQkg5c3NHX2ZvMEIwd2xOM2I2UlBsZW5vRjdfdnNWcmxablRiclZJMXpjc3R2dThZTUpkN01lTEN2elhWeTN4UnRMTV81aXg3bl9WVkNqNDJuS1kzS2FwbW12eUZoQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "US life expectancy hit another record high in 2025 - cherokeephoenix.org",
+      "source": "cherokeephoenix.org",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREhtbDRvVDlhQnRXVi0teHdnWXRKeGxoNnZuMVFhaHlabUIyS1hVY1VOZG1YZ3JfNEx3MU5uNk1uRkd2T1dGLWpnQnF4bFhQWUpsQ2pkWGpyaUVqMFV1cGVYSE05SWJuNGVINEJ6VjJidWFOUWhlLUlmOUVHYTdCWTNRcGlkNmhfUXBEMFlueWc2WjlEMnBQclJ2Z1RRR2pXOElPaDBoejQ2YndxcXVsWkItWmtWbnB4NzBTc3lyVWZtR2E4bDRYVFN2LXZON29RTnNUVHBn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:00:00Z"
     },
     {
       "section": "Tech & Life",
-      "title": "US life expectancy hit another record high in 2025 - cherokeephoenix.org",
-      "source": "cherokeephoenix.org",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREhtbDRvVDlhQnRXVi0teHdnWXRKeGxoNnZuMVFhaHlabUIyS1hVY1VOZG1YZ3JfNEx3MU5uNk1uRkd2T1dGLWpnQnF4bFhQWUpsQ2pkWGpyaUVqMFV1cGVYSE05SWJuNGVINEJ6VjJidWFOUWhlLUlmOUVHYTdCWTNRcGlkNmhfUXBEMFlueWc2WjlEMnBQclJ2Z1RRR2pXOElPaDBoejQ2YndxcXVsWkItWmtWbnB4NzBTc3lyVWZtR2E4bDRYVFN2LXZON29RTnNUVHBn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Narcolepsy in dogs, new ADHD insights, and psychedelics for PTSD: 12 big neuroscience stories from 2026 - Live Science",
+      "source": "Live Science",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0FsYnpXcTdaVmJEcFJIZ0xqRTBJSTNXX3dnTU4tM1k2LVlaTWktM1Y3LVRFdC1oTFZfMFpMRWxlOFNyTHFoNnhLQWpGQkg5c3NHX2ZvMEIwd2xOM2I2UlBsZW5vRjdfdnNWcmxablRiclZJMXpjc3R2dThZTUpkN01lTEN2elhWeTN4UnRMTV81aXg3bl9WVkNqNDJuS1kzS2FwbW12eUZoQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T21:00:00Z"
     },
     {
@@ -3630,20 +3749,6 @@
       "source": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T20:56:00Z"
-    },
-    {
-      "section": "Tech & Life",
-      "title": "Mark Rober\u2019s Next Experiment? A Netflix Series - The New York Times",
-      "source": "NYT",
-      "link": "https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T20:55:38Z"
-    },
-    {
-      "section": "Sports",
-      "title": "What grade did Bleacher Report give Shedeur Sanders in Week 16? - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDdLR21xaFlkaE0tWHI2d3JTcG1aeUtsUTQzT2J3UklTWWlKb09QWkpiNHhaZ1BrcWxWOURKTU85NHh6WWV0N1NydGYtbU9fTExjME5RTUFXMlROQzFtZFNoWmZrX2hFR21xVGY2b2JHVnJ2SFJBQXZHNFNna3lsY1ZpeXZ3U1lGTzM0RjJLWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T20:55:22Z"
     },
     {
       "section": "Tech & Life",
@@ -3719,8 +3824,8 @@
       "section": "Business",
       "title": "The S&P 500 just flashed a \u2018death cross\u2019 for the first time since Trump\u2019s tariff Liberation Day - Fortune",
       "source": "Fortune",
-      "link": "https://fortune.com/article/sp-500-death-cross-liberation-day-buying-opportunity-lpl/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T20:39:20Z"
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVm9iY3lsLWxSTnFRZDQtS01TOEVGU04xWmQtX2JwWmg0NzdNNDdHa25hemQxSktoRkphQXNERVF5TG0tbmptbjdPWmxrZGdSTGtScWdqdGVLcHFDQmU3Rnp3MTIteEczd3pYd3Q0U2RxOFJtYXp2YnFQR01XYTBERFBaTHNCTDI0OU01aUl3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T20:39:00Z"
     },
     {
       "section": "Sports",
@@ -3800,6 +3905,13 @@
       "published": "2026-12-30T20:29:04Z"
     },
     {
+      "section": "Tech & Life",
+      "title": "Hospitals, health officials navigate measles exposure. What you can do - Mahoning Matters",
+      "source": "Mahoning Matters",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jVEJDNlNNQjl1Vy1pekNiMHFzMHZSbHNCQ1BJUHpZS2VaYXZTVE5wZldmZFJrTXJheEhIbldhanNmRkVSb2RJRjVlaFhpRGJwTjZzLW0xY08zMFlwU2FhNGlRVXFPQ2hXR3BBNHJSWGNuMFc5SzI0Uw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T20:28:37Z"
+    },
+    {
       "section": "Sports",
       "title": "Front Office Sports names FOX Chicago's Sam Panayotovich among 32 rising stars - FOX 32 Chicago",
       "source": "FOX 32 Chicago",
@@ -3877,6 +3989,13 @@
       "published": "2026-12-30T20:18:58Z"
     },
     {
+      "section": "US News",
+      "title": "Waymo suspends Los Angeles service ahead of severe weather - Los Angeles Times",
+      "source": "LAT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDY2akpFNVAxUlZaakFGQndqNlR1UXJmdW8zWThINUdJV0NLSUE4d0lRQTFUNjdRVXItajJNVWluWUpfb0VFLTE0MjBBcXpmSkhSUjdBUkRpTnR3M2VOWUYwTHNWOG00ZnR6TVY3Yjc0TzhCRUtiUV9BeVJ6SVBnOEJIOEFQUzJUbUdVa2R2YVpiQ0RFVTlnTHI4Y1M0UFgwdFVZSzRDSDRmZnFI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T20:17:15Z"
+    },
+    {
       "section": "Middle East",
       "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus - Bloomberg.com",
       "source": "Bloomberg",
@@ -3903,6 +4022,13 @@
       "source": "Fortune",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T20:15:00Z"
+    },
+    {
+      "section": "World",
+      "title": "Snow and ice warning extended in Scotland for a further 12 hours - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IUy1WWGZOWFZLV0RYRWVoT251N0FuaHdmcmpJazFNTDhLaVhrT19vR2dTMTdVTDFJT2xmc2wwZ2FvZE1OZ1RXQmF5eE1lVGVyVlRXWmQ3eVZyOHM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T20:14:24Z"
     },
     {
       "section": "Tech & Life",
@@ -3948,7 +4074,7 @@
     },
     {
       "section": "US News",
-      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them. - PBS NewsHour",
+      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them. - PBS",
       "source": "PBS",
       "link": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T20:07:28Z"
@@ -3959,6 +4085,13 @@
       "source": "Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T20:06:00Z"
+    },
+    {
+      "section": "Business",
+      "title": "\"How AI SMS Messaging Revives Revenue from Stalled Healthcare Leads\" - inc-resources.inc.com",
+      "source": "inc-resources.inc.com",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xWTVIYTNoMTV3dHhxT3FRMHl2QjJwWUo2dGJxejBKaklqZFBTSVNvYmU4LVU3YU1hOG9ETmRfUXRxbEhMYlp1Nk9aNzhiM2JIRzRGVVA1ejNnU1JYUVJ6TTNuN2poOWs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T20:05:22Z"
     },
     {
       "section": "US News",
@@ -4032,13 +4165,6 @@
     },
     {
       "section": "World",
-      "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles - New York Times",
-      "source": "NYT",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:59:42Z"
-    },
-    {
-      "section": "World",
       "title": "\u2018Lift US blockade now\u2019: South Africans take Cuba solidarity protest to US consulate - Daily Maverick",
       "source": "Daily Maverick",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUozN0RMc1BwTHgxZ2gwdHlxcXhSc0kwWkFmOUZqMjRpaWN0c1VNSS1NNHpxQ1VGeGJ4clB0UmdxUFNsdDZtNnVZMUZOVXpmRnlsMXB5U1Y2UGVNcVk3ckR6NHNKazl5NUxqNEN1M09uR191ekhkZWtKb0VxcU1nQWkzT080LUwyM3lKek9rc1ZCV2FmSTVEUHNnZzZEX0xYS21oN3dib3FOY1VwMEhUag?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -4081,16 +4207,16 @@
     },
     {
       "section": "US News",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Nick Cannon owes $6.6 million in unpaid taxes, IRS tax lien reveals - USA Today",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZFBrUTVmdTg4Z0U1bWZkakdoeE1xaXBrS3dDSG5XczA2NFVVZC1aM3NXLWc5cjBNbzlqVkpDS1ZGaXBsSFBNY1VoWkdYd1JYRmI1alBNYUIxMFYyUEFxV0ZxU2tNRC1FQTVUOHN1V3owaDlzeXQ3aHE0cjFVQlQxdkRTZm5yR052Q2szc2pWVWhCb1BqY0ZUMjVrNXdWT1J3ZmRrVmwxa3RZNnNGZG55emk2V1FmaGwxX0VTOWtoMzJpU3FLQlNtNG1NRE51WlVQSVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:54:00Z"
     },
     {
       "section": "US News",
-      "title": "Nick Cannon owes $6.6 million in unpaid taxes, IRS tax lien reveals - USA Today",
-      "source": "USA Today",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZFBrUTVmdTg4Z0U1bWZkakdoeE1xaXBrS3dDSG5XczA2NFVVZC1aM3NXLWc5cjBNbzlqVkpDS1ZGaXBsSFBNY1VoWkdYd1JYRmI1alBNYUIxMFYyUEFxV0ZxU2tNRC1FQTVUOHN1V3owaDlzeXQ3aHE0cjFVQlQxdkRTZm5yR052Q2szc2pWVWhCb1BqY0ZUMjVrNXdWT1J3ZmRrVmwxa3RZNnNGZG55emk2V1FmaGwxX0VTOWtoMzJpU3FLQlNtNG1NRE51WlVQSVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:54:00Z"
     },
     {
@@ -4172,13 +4298,6 @@
     },
     {
       "section": "Tech & Life",
-      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:48:36Z"
-    },
-    {
-      "section": "Tech & Life",
       "title": "Menopause Hormone Therapy Boomed, and Ran Short, After FDA Warning Overhaul - MedPage Today",
       "source": "MedPage Today",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NTWpQMlprUHRCd2tDTndVd3RCVGg4YVBxeEdaeWhRbWNzeUVJMXZrbjJVWlE3cGkweWZwNXJ3VkN3c2MzQWh2RzNrMUxIY2hmOGUxZ1k1aVE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -4227,18 +4346,18 @@
       "published": "2026-12-30T19:41:03Z"
     },
     {
-      "section": "US News",
+      "section": "Tech & Life",
       "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock - CNBC",
       "source": "CNBC",
       "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:38:30Z"
     },
     {
-      "section": "Tech & Life",
-      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock - CNBC",
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:38:30Z"
+      "section": "Business",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low - CoinDesk",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXdjSTBieGN6WXJybzJUSmZuVXVKdzBaOE10N0dPbDhCMjg5bmYwUjhIQ0llZVpfUUt1dW9XWXBCOHR5OGw1dkp1ZGNzQ1U5ZUM5MnBWZHVHX2pSZGt3MHhfQVFKM3czbDd0bHlReGtUOExYOHRaM1M2Q1RXRUZGYXB2dF9RWElud3JmRU5XU2xVT0VmREtXVDdBa3RkRzdvTWg1dDd3YXJtY3FpcGc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T19:37:14Z"
     },
     {
       "section": "Business",
@@ -4248,11 +4367,11 @@
       "published": "2026-12-30T19:37:13Z"
     },
     {
-      "section": "US News",
-      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds - Defense News",
-      "source": "Defense News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcmg4ak5WWDRSY19ndVFBdFhneXAxc05xbkI5bFRURVVWUGw2S1UtN2l2Zm1pRzdLbjRDWFdWbjloRWgtbkl6aWlIMGh3ZUs2RHdmVVUwSnVZeW9uT0UyMEo3S3k1RVF0bmFfNlRZRi1SQjBUdFQxUFJOZ2ZLVXM2elFsM2hrNFBlVUFuU0dfM0poN2YyODIzVXFtYjFhR092VmhjNDIzc3JrRHhkYk1ubHlMRlNZMFZQekNRZ3VHdHpuazZl?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:36:07Z"
+      "section": "World",
+      "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP - CBC",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T19:34:41Z"
     },
     {
       "section": "Business",
@@ -4269,13 +4388,6 @@
       "published": "2026-12-30T19:31:24Z"
     },
     {
-      "section": "US News",
-      "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP - CBC News",
-      "source": "CBC News",
-      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:30:49Z"
-    },
-    {
       "section": "Business",
       "title": "Earnings growth fuels optimism for the year ahead - Fox Business",
       "source": "Fox Business",
@@ -4288,13 +4400,6 @@
       "source": "Voice of America English News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ0hPbWRabk93LTRFN2R3eVQ3MTJnSHJjVkdCTVFta0hKaWtYY2p6cWVHNU8zN2xLV3hCQk5OQ1NvVzdKRGFpeUhvTEpHNnVUOXo4UEkyeXpWRFQ0XzBxZmJ4TW1SdU5ObENjMzVKVFBCQ0MyZ0lxQ3c2TlJ1eWJWVkU3Nzl2alh4cnJtWllhaGd5eVB2ajItWXlQZWNEd2pvMWF2bjJFYk1ub3pO0gGvAUFVX3lxTE9CWUd3emhZN1lmdVRaaHdnc256WDF4WUlhYVFYR1NTLXFLVXE1aGFWZkZzZ0tTMVBnVzhRLVBFUE1hSTd3aVRoT2o0NWRnWXRBc0piTUE4M2JhQTVlanFGQ0ZaRWVGcldjLUF0TG80eXdCWjV1WXdTY3lERXlJQ2xJNVo4ZGI1dFZzREdWVlRKRFp5eWtUVVlMTTdzblJFeG9XRDRzRy1MWVMxZElHUkk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:28:42Z"
-    },
-    {
-      "section": "World",
-      "title": "Banks across Europe and Asia tighten cyber defenses after AI-driven attack wave disrupts services - CEO Economy",
-      "source": "CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU1hSmlGZHAzWm1ZMmVjTklzX2VGdWp4NDg3MkJ4c09MY3ZCMFFiQlljSGpUaXlMdUxPcTBGdXlOc0plQXR4cXVieHBHMHBRMWFORnpvQUNGRkJFWFJfSUVDZS1ZU3paRENPWGRBa0diMzUxN1BUSzduei0ycmI1d0NsUGFLMXQteTExYzB3eUpCZkcyYXZkREJkZXJfZXl4bHB3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T19:26:55Z"
     },
     {
       "section": "Middle East",
@@ -4316,6 +4421,13 @@
       "source": "Guardian",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHZya0trMGpkYTJBdTNVWi1rSzlHTmZRbm56S0E5TllBcHNPRi1JandsUjBKVjdSdFBtUmxjT0NiZ0g2ZFZOREhlNjFRN0xGblBXX3NrXzRTRUVseUhQaDVqMndvbFhFMHJsR05QMFJRSGVBVnlNYWhpRG11X2xKTUlUeUt5aDNDUFJNZEZfOEQ3eWY1SVBMWEN4MUtSd1lWQV93RkRleFVpMmdkYVZmTWw0amU4MDF2S1Uw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:24:19Z"
+    },
+    {
+      "section": "World",
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit - CNA",
+      "source": "CNA",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWI5UEpTUFFWX1owcUJPVGpJSlNuUHhneG4yaUdhcktsWnpNdnI3SFdvMzMtdjBDdV9uZ0NFUG5BcG1YUWwxQy1qMWJhT2tvRk5Ib3Fjc0E1WTUzNDZFd3BFb0liYUxYaXB1eUFkN19kNjhraEIwZzRQSFVuYnJQOXotSQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T19:23:00Z"
     },
     {
       "section": "Tech & Life",
@@ -4346,11 +4458,25 @@
       "published": "2026-12-30T19:20:00Z"
     },
     {
+      "section": "Tech & Life",
+      "title": "Pennsylvania measles cases rise to 2,068 this year, health department says - Reuters",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGJrVTJjWG42U1ljYjNGbXA1eDdYbVQweDBGZ3paUFBWeDhTQnBCZkdLSkFqQ2pCZlVDMEl2djBHODBtUTNXbEJISjdDZnRLcUYtZ1M4MzF0bGNvOEhJZGprdTZqd2VodFRCWjB3VkdXZ3JXTlF5VnUyWTBzQU9qdzd4M2VHLXE0cDNMT0dzWF83akd4ZkVYVkV5cV9vYVlrbHlRZjB2SVdJYjdEVTZjUkVWdEJ0dGc0MnlwTlJUQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T19:18:34Z"
+    },
+    {
       "section": "World",
       "title": "Iran's energy crisis is bringing its economy to a standstill - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
       "source": "ABC News",
       "link": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T19:17:46Z"
+    },
+    {
+      "section": "Tech & Life",
+      "title": "Luncheon Kingdom Power Moon 46 - Taking Notes: Spinning Athletics - IGN",
+      "source": "IGN",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjNQVjFoemNXSTVKdGdWRk9QSmFEdHR2bGJ4ZllpY2ZvTV8yYWpmdDdtb1Z4bFZUUzdScWJyMExBS0ctSXFhUnVSMVRMV085WmJFUjNmRzBoamxaLU00LWxfOGJ3ekdQM3B6RzRGNF9WeEh1SHBwN2hULW91YmpwZkN1YmFNbzZRWU04LVZ4NVNKRVVVdUQ4LWd6VVJJNmE0QlhMb2pBWHpEVGpDOHRlZg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T19:17:15Z"
     },
     {
       "section": "Sports",
@@ -4458,13 +4584,6 @@
       "published": "2026-12-30T18:55:38Z"
     },
     {
-      "section": "Sports",
-      "title": "Why Matheus Cunha Isn\u2019t Playing for Man Utd vs. Sunderland - Sports Illustrated",
-      "source": "SI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVl9xSTNXUDRRYi1wZ0lpd1ZTbGNlSzBjOVJSbVB3M21rOWMydGdhRXhoQnNrUER0SnZzaGh3THZqX1A2UGoxQVZsaDc3M0ZKNktHcVYzbUNWbDRMRlBkdWhNVjF1UHpVZTA1M0RrRkg3SGRVbzhwODlTajNob0s2NUFsNTFvekhKVl9hTjc0T2YzQy1vWnc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:55:00Z"
-    },
-    {
       "section": "Business",
       "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok - Yahoo Finance",
       "source": "Yahoo Finance",
@@ -4484,6 +4603,13 @@
       "source": "Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZTY3aUhCN0FRVnJ3NUdYZGZTZXk5N3RZbTVXMDJUU0tOV3dZd3RBenZOXzVyZWg0bUJ1TnhGTXFNTHdfR3g1RmtmTzNaZW9JblVkcm5RSGpCNWlCeHJtT01LRklwNmtVaFJxTk9CX29neEZjZWdERkNPc3UwdG5YcEtDLTNXbHhjUG9UUE8wRQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T18:39:42Z"
+    },
+    {
+      "section": "Business",
+      "title": "Oura Removes Pricing, Size from IPO Filing - WSJ",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONmdfZDVmZVZnZll5ZGJDZnhhMWJGLWRVLW1HT082TWdnYnFpZHhTcEtza1RwR1NEcTE5STVwTmJIeDloUFZKRmFvcUJOTUI3clNBV3Y3VTA4NnljeFZvSlJJVDFWckZtenZCbzNkY2pEZVdkOW52Qldwazg4dmQ4d005MEoxdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T18:39:00Z"
     },
     {
       "section": "Business",
@@ -4549,32 +4675,11 @@
       "published": "2026-12-30T18:24:05Z"
     },
     {
-      "section": "Middle East",
-      "title": "Iran jails creditor for 13 years after debtor files blasphemy complaint - Iran International",
-      "source": "Iran Intl",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSR1g5UEtISnBWVENyWmFGTHV0UGVtV2dybXc2YU0yWTFIZEVKSFRaTmJLYkhaZ1ZIZDhOcE1ROVJvUy00Vk1XWmprUEI3RXQyd1E?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:22:55Z"
-    },
-    {
-      "section": "World",
-      "title": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say - CNA",
-      "source": "CNA",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUVEdkZyaTRwOXQzS1FfOGcxR3RZamlQbTFDT0wycTZaaHRJT3puZjVBMjdhcmQtNE91cFJ3c0ZwRmVvaWNqSnRmUE9VLUk3Rjk1MFh6dF9PZUtvTXR1YmpSWTg3elZpbC04VWNnMEEzNDVSRkE3YlZXaV9Qbl96UHVOQmotdnBMY3dla21nSVFKQ3FKMXZBRXgtWkxpN21ZeU1HRW9ZV1VwLWhBSHc4QUJTcjBuLTFGTlQ2YVFsUEpva1EzSzBYbHdtbi1wdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:21:47Z"
-    },
-    {
       "section": "Sports",
       "title": "Why All NFL Regular-Season Games Are Now TV Free Agents - Front Office Sports",
       "source": "Front Office",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFZzYkVlWVV3UkdqdG5VVnZFYTZGemdTZGtKVVRMMlAxVWNHV2NhMVpuUVByRlVzZ0QzQzlzVDFJWnYyMUt2VDRpNjMwV3RVdUpYR0RIM0Z1RWluRTJWQjhzU0h6bFU5WWJ4RGlVWUZzeFhKaVJDN3RnWDlpbmtFZ2Rad3FUZmVWVWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T18:20:34Z"
-    },
-    {
-      "section": "World",
-      "title": "Future of leadership in Cuba unclear after U.S. attack - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "link": "https://www.theglobeandmail.com/world/article-trump-us-cuba-strike-leadership-change/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:12:07Z"
     },
     {
       "section": "Middle East",
@@ -4591,32 +4696,11 @@
       "published": "2026-12-30T18:11:29Z"
     },
     {
-      "section": "World",
-      "title": "India's 2026 Foreign Policy: Trade Breakthrough, West Asia War And Diplomatic Balancing - NDTV",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQejVhMFBIZjJkZnZET21FdVhBN3BhOVM0S0FhdGdoTS1XbDQ3VzRnR3VKQVNrd2lnczNUSkJwWU1HTXBIaWZLQ2JIX3VLTmVRdVRtT284bjFuMUQ3bDBIeWhKWTQ3UHpfNndHN3RDMW9IbWhWLXNCVmVBSGRkVlhKc0h1VE1XR1diZnJ1QUFkZGhpZEZLMWtpRTliaXB3Ri1XU09HRTRrNFdlMGxLQmY3UFA3U01XNmNWTHQ1VnIzTFcyN2vSAcsBQVVfeXFMTUZxc3UwdzZYSU9yWUJLallMREJhN3VuWnlpQ1BQdXQwX0M1alh0bjVCRmVuNGRVeUptN0V6OXdTcjNhMjMtWTg1Q0UtWnYxYWhTWWlZNzBvRkJhcHZ2T2ZGdjMwRGNZNFhmOFBtTVpEblA2SXdDdW1XY0RGYW5LUVZWY21CNnZJbE1hYzlhQlZiQzhacE1YQVlSUG1JU0hsUm1XSEhhLWpBQWQ4M2VncmkxNWpTXy1hNnM3b1BHUGZKMVRPZFlSYXZLSFk?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:09:22Z"
-    },
-    {
       "section": "Sports",
       "title": "PGA Tour honors Clint Eastwood\u2019s life in golf, from Pro-Am regular to Pebble Beach co-owner - Digg",
       "source": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yTHBwUnVFNFJkWHRCazlBdFNxS1BWRHBoeFpyalhNSWRxdER6c2tBQTdLMGo0NUVyblY1Z3VYaWVmenk0d3hB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T18:07:18Z"
-    },
-    {
-      "section": "Business",
-      "title": "2026 Vanguard: Jack Markham - HousingWire",
-      "source": "HousingWire",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IbTlIS0xDdGFVRXM5M2pJMHRBTkltZEZtSnpIcGFjalRaSWMyTnVCdDFUWGFYcldwZkZ1SkxYbXlWeFZmNEhpb1RUUUZ6RzAyU2hkb3VSOFhmZHV3TkVPMkd4akx4bWg1Q2drTjdyaWtyODc1VmZIRUd3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:07:08Z"
-    },
-    {
-      "section": "World",
-      "title": "Demand for cash surges after Ottawa\u2019s cyberattack warnings - The Globe and Mail",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1JWbXBGbVdkU2c4aXdzTE83eWNvVU8zLTVyMGhDMkpESGpLa25hQ09Gcnh5ZXJkcmVYdVB6V0FSelpfWmt5Mzh6VjEyb0lUT1ltWmprbEdvZW9BamVveVQ1c213OFZwdk5kUmgyektwdWpwZEwyRklFV3AzLU1tdngyUjBEZGxiOFdlWjJ6emZTamUxYzBpeTVFRFhWZmN5WFphcm40a1A0NG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:02:38Z"
     },
     {
       "section": "Sports",
@@ -4633,13 +4717,6 @@
       "published": "2026-12-30T18:00:00Z"
     },
     {
-      "section": "Business",
-      "title": "Royal Australian Mint records 10-year high coin making profit - ABC News (Australia)",
-      "source": "ABC News",
-      "link": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T18:00:00Z"
-    },
-    {
       "section": "Sports",
       "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final - The Guardian",
       "source": "Guardian",
@@ -4647,32 +4724,11 @@
       "published": "2026-12-30T17:57:24Z"
     },
     {
-      "section": "Business",
-      "title": "Stocks That Explain Today's Market - Barron's",
-      "source": "Barron's",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR0N6OE9HT1V2d09sWG5aeHdZRU96QUFXWXNnTFk5SnVqY2g1V3N6NVdtZnA3V25waUZMRGtTRGJlSGV6b3V3U25RcWw2N0dBUVZvcTI3TWthT2tubEVwZ1Z0NkR2YW9tV3B2RE90bGRjZFpCTGlpRDM0aW5NdXJId3J2SE1QNTFYMGZPRVNCWFVHVkY2TzVqRHdFSHFUbEwwMVNFZjlINWNsbE9tRUxySDI3ZHRRdnZQM19fZUtRV3F2THpyNUpn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:55:00Z"
-    },
-    {
       "section": "Middle East",
       "title": "PYD co-chair calls for Kurdish as primary language of education in Rojava - Rudaw",
       "source": "Rudaw",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmE0S1V0V1NpT0RDVjZmWGhsWUFNbTRra2ZHNmRZcjg5MXc4OVFzaEdkSklNbVNzWGpKdGdKdlBMUjdoODJoTUFvdEI0d2FYUWxPeVprOHo0ZXZVOTlpZUtEYlFBRkJLc09xM3VVR3A5bmlDckoxT0xHandEQURiSWtVLVlsY0FXQUhXczMwWnBvWHI5amoyS0dtQ2gtd3RneUVLSEJtVDBHblZ0MFZhNldIU3VRaVAycVl1ZHBTVWxfMnhEcHR3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T17:51:04Z"
-    },
-    {
-      "section": "Business",
-      "title": "Epic CEO doesn't think 'low quality' vibe-coded games will become the standard - Business Insider",
-      "source": "Business Insider",
-      "link": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:49:37Z"
-    },
-    {
-      "section": "Business",
-      "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnR5VHRzZEx1VVZKU2lsakhoRDluMVN0bEpHaC1seGJhS2ZhVXVySVZIb2dTWGVyQnpEdThUT1hJZkE1R2gtLVRhYlhtWHRORWxnU1FtQjY5alJFOXBMcHVVTWlpemYzdEJQbGp4a1FBYnZKSi1DY2J5Z194eFlzSnJPdkl4UUNaODNWOWlZLU8xUHBnOHUyWTllUk5LcHhKQi14R25vVjhHeFFMZnl3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:42:28Z"
     },
     {
       "section": "Middle East",
@@ -4703,46 +4759,11 @@
       "published": "2026-12-30T17:34:53Z"
     },
     {
-      "section": "Middle East",
-      "title": "Greetings from Iraq's central marshes, where water is returning after drought - NPR",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:31:40Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "US says Iran's IRGC members stranded in Thailand after flights grounded - Al-Monitor",
-      "source": "Al-Monitor",
-      "link": "https://www.al-monitor.com/originals/2026/12/us-says-irans-irgc-members-stranded-thailand-after-flights-grounded?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:26:44Z"
-    },
-    {
-      "section": "Business",
-      "title": "These Companies Could Be 2027\u2019s Big IPOs - Morningstar",
-      "source": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGxUOGhzV0RMQnNmN3I4LXNxZHcxekt6OUNPQm5hdmRER184MklUU043TXhnZHIzbzVmQXF2VERTWE5HNkNVb3A0Wk9sY1BoMzJnUmJFdldONkxRRS1lcE1TejRNT2xCU3ZQa0RpQ0h4ek4yb1ZVZmpOVDlCMDVKU1JUaXBjVjhOYW1kaw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:25:55Z"
-    },
-    {
-      "section": "Middle East",
-      "title": "Israel Says Strike on Bus in North Lebanon Hit Hezbollah Weapons - ASHARQ AL-AWSAT English",
-      "source": "Asharq",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ25RTVFncEx1SzluYjludVZzYXRMeHdNMlkxdm42cmlOdVhhRWZ6UzJjNHdiVkNlU1hFQmc0TkRmbzJqUGJqWWdkVDRyRENwMWMyTkh6QmlOY0RhcWlLTFpHeVBLY20yZUhvWkFoRlhXUzZSeDdNRERncC03bVV2aC1qN1lfeDBGYXBKVjlKWVJ5QnVUc09oX0J1b256RTk4QkFzOHR1MA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:24:27Z"
-    },
-    {
       "section": "Sports",
       "title": "Arman targets Diego Lopes for vacant UFC title fight, but \u2018BMF\u2019 champ more interested in Max Holloway - MMA Mania",
       "source": "MMA Mania",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUEE0c0M3bFIyejd1alZlNF85WU1tcmhxTnhaVGdGOUFUWmNkWG5wcjliSW1weEs2eS1jdThpcE9qRDRwSktXcUtjU00xTXNnWkJMb21BZjhWQTM1N2cxdmFiZmZPeGp4bHF6Q0gzOUNkVHNoUDRtalZvRUQxWXJUZ3dKQ1FibnV4WUpCVmFGdkhFTzZuZ3VTLUNoT21tY2RHWlk4c25GcEEwQUNYakdoS0ZadEpLVHZ3a2VuVXNFUUplQl9Ld000?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T17:22:36Z"
-    },
-    {
-      "section": "Business",
-      "title": "Top-read fintech charter stories of 2026 - American Banker",
-      "source": "American Banker",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNUpwaW1TMUZfOFVxTm5ZakMzMlZvZnJwUnQzcmZOXzgtdERmeUh4UnpYNjZBb293MENicFdEbUZUdDB4U2Z5Tm1TMVhqekZzdjBuZVZxWEQxOWxTUm1LcFVWQUU1QUZjQzVuSGRhRFV0SnFBMlJFYktqZjluMnd1NVRn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:22:27Z"
     },
     {
       "section": "Sports",
@@ -4767,20 +4788,6 @@
     },
     {
       "section": "Sports",
-      "title": "Michael Carrick on \u2018Shortlist\u2019 for Quick Return to Premier League Management - Sports Illustrated",
-      "source": "SI",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqNDNwWjlERUxleC0yOURTVFZrUFdjY0tIWTlCcmpBeDE4VUJPQkJUY1JJMWJFUWtkdXlnWVJIRm1DdmxrUGI0RXVlY1JraTc5YnRLY0s1b1BuUENSME9US1JMSE55THlLSHVZUXJzNFRMYm1DcFhfaW5IWlpYdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T17:00:02Z"
-    },
-    {
-      "section": "Sports",
-      "title": "The Bengals' Offense Has Performed at a Historic Level During 2026-27 Season - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzhGUktVYzdMdm5WdGsxNXVYQ1A0aTJKdjVUMmF6M0t6UFh2V2NmQlk3cWY5b2QxY3RlOEhhdG1DWUxNZ1NoX0ZHRFA3dEVQOG9CZVZrYzVoYU9lNnY1cVRQQ0wyNHI5UWFDVnhONXNqd3E4MlJONzNfUDNsVGg4WGc2VHItWFN0NE1tOWxTb0pQV2s2eFB1UA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T16:58:40Z"
-    },
-    {
-      "section": "Sports",
       "title": "YouTube TV delivers bad news to sports fans ahead of March Madness - TheStreet",
       "source": "TheStreet",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOW43OGZvaVBSRXRDWldkejZjc2VXaUZSbUk2Sld2N2xZcGhnSHZOc3NfR2VLRkhaVnFvVlRiQm1jMk5oejhXV2lWR2RvRW9IeXlDb0hWbGdCcUtwQmtndm9CeWFzTnQ3SWdQUXpkaXJ0bVZoNnl0U29qVTVUNGRuTUtVZ21fWnZpaS1xWFFqN0FvRmxJSE1JcUcza2t2bW0yY0JWTF85SXp4aTV0ZkVzVE5xQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
@@ -4792,6 +4799,13 @@
       "source": "Formula 1",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMkNqOE1Nbzh3YUlmZnpaRHF3LWFpaTdVanJhd3AtQUFRTzB3cWwyVThsTnVzOW4tTEQyRElWN2F4bkxYa2V2SUotYWxyTHlxVktNSWNTY2JzUG9NRnlNQ1k1ak41Ry1hSXc0RlhxU1VQVnhtcXdNQWdJT0hrV2xNVjlBdHM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T16:46:54Z"
+    },
+    {
+      "section": "Sports",
+      "title": "The Bigger Story Behind Quarterback Dylan Raiola's Transfer Portal Decision - Sports Illustrated",
+      "source": "SI",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmtieHB4ZWtXV081Z2JXSTlIbkMtU3NlLUhFb1dUTWM2OGZpMjQxNnpHQklXWnNpV2xmZGNoWkJDU0tjcXp4MENrYWFIS1pnSDY3X1lEYV8ta1QxaGFaalNPRW4wLVhuejV1OW5qNExycjcyWWJBdGljZmNpa3VDaC1FUTNnWm1PMEZ5bDNsbU1wcWZDUlZ5NDFIMjJWUE9kMGFXRm1BOFJwM0V0MEdhNlNyeGxDcUFZMFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+      "published": "2026-12-30T16:45:13Z"
     },
     {
       "section": "Sports",
@@ -4813,20 +4827,6 @@
       "source": "Sporting News",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVG5fem9ia3JXdGNRTjc1SllxaFRNX2x4MjRoTmlBRWt1cXlkcFVaRG1Wb09PWkd2SGNrNnlKd3NWUExvWDhyOHZxRUhqRW5ScEMzNXk3MGZJajBSZVBKOWM4ekpRNTB2TTBmZFNzLURkcUNJa2dLOFdKM0YxY0JXaEM3Q0ZpMHdGWms3U2ZSTFV3ZThxX25LN3pRVlVpZVZ4NGxJMjBjdlFoSHNUbzRMaGt2YXpXVjFuaDB3NWF3ZWg3c0pIVkV2azdjUW0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
       "published": "2026-12-30T16:32:26Z"
-    },
-    {
-      "section": "Sports",
-      "title": "NBA executive poll: Are Warriors contenders after Anthony Davis trade? - The New York Times",
-      "source": "NYT",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0hONk9rdm94T0xlSDZFa2RRVTlQUU81VGg0REtOWWdXaXRBTUc0S2JubW9mQVhtWlhuOXZ2Z0JGMm00RVJqR1VCWE91bVc2U0NONDlyX1ZBSlloaXQxanlhN0xoUXpHV2VoTmNTYjI0VnN6T2xUV1NmeElQclpNQjllQmRLd3NKbHIzbTRpTjVfSTFiOHc5Y3ZxcEM1NURIMDBRX084WjNhdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T16:21:07Z"
-    },
-    {
-      "section": "Sports",
-      "title": "\u2018You\u2019re scaring the sh*t out of me\u2019: Patrick Cantlay took Bob Does Sports to school on the dangers of AI - Golf Digest",
-      "source": "Golf Digest",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFVfOFo1RlJuLVRZUFBlVjVPZlRrdW1jRjdmWlNxOEt0QzlUVWpmRFkxcjlJSWlnRjB2Vzg1R3NoLTJ3OE96d181d01xUW1MNF9nTlcyNXA4cDktcTNkRDNKNE4yaWQyWnlhRkpGVmNtRWx5M05BdVQwNUo2OUJlclNhTmJ6ankt?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-      "published": "2026-12-30T16:18:51Z"
     },
     {
       "section": "Culture",
