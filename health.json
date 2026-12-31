@@ -1,58 +1,57 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-31T18:51:24Z",
- "build_seconds": 28.1,
+ "built_utc": "2026-12-31T19:06:23Z",
+ "build_seconds": 26.3,
  "feeds": {
   "total": 460,
   "ok": 450,
   "empty": 5,
-  "failed": 5,
-  "skipped": 0,
+  "failed": 4,
+  "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
   "failed_names": [
-   "Barron's",
-   "IEEE Spectrum",
-   "Jordan Times",
-   "Times of Israel",
-   "Women's Wear Daily"
+   "Deutsche Welle",
+   "Front Office Sports",
+   "New York Times",
+   "The Guardian US"
   ]
  },
  "sections": {
   "us": {
    "items": 101,
-   "clusters": 89,
-   "multi_outlet": 9
+   "clusters": 92,
+   "multi_outlet": 8
   },
   "mideast": {
-   "items": 100,
+   "items": 101,
    "clusters": 88,
    "multi_outlet": 8
   },
   "world": {
-   "items": 93,
-   "clusters": 90,
-   "multi_outlet": 3
+   "items": 94,
+   "clusters": 92,
+   "multi_outlet": 2
   },
   "tech": {
    "items": 96,
-   "clusters": 94,
-   "multi_outlet": 2
+   "clusters": 95,
+   "multi_outlet": 1
   },
   "business": {
-   "items": 98,
-   "clusters": 85,
-   "multi_outlet": 7
+   "items": 96,
+   "clusters": 83,
+   "multi_outlet": 8
   },
   "sports": {
    "items": 99,
-   "clusters": 83,
+   "clusters": 82,
    "multi_outlet": 9
   },
   "culture": {
-   "items": 100,
+   "items": 99,
    "clusters": 90,
-   "multi_outlet": 6
+   "multi_outlet": 5
   }
  },
  "video_tiles": {
@@ -67,21 +66,22 @@
   "count": 20,
   "by_section": {
    "Business": 3,
-   "US": 8,
    "Middle East": 6,
+   "US": 8,
    "World": 3
   }
  },
- "stories_folded": 20,
- "links_direct_pct": 23.9,
+ "stories_folded": 21,
+ "links_direct_pct": 24.1,
  "promo_filtered": {
-  "shopping": 10,
-  "no headline": 24,
   "how to watch": 5,
-  "betting picks": 3,
-  "not an article": 14,
-  "stock tips": 1,
+  "betting picks": 5,
+  "promo publisher": 3,
+  "no headline": 25,
+  "shopping": 10,
+  "not an article": 12,
   "fantasy advice": 4,
-  "promo publisher": 3
+  "stock tips": 2,
+  "promo code": 1
  }
 }
