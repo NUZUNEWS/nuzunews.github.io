@@ -1,35 +1,32 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-31T18:21:24Z",
- "build_seconds": 26.9,
+ "built_utc": "2026-12-31T18:36:24Z",
+ "build_seconds": 27.3,
  "feeds": {
   "total": 460,
-  "ok": 452,
+  "ok": 454,
   "empty": 5,
-  "failed": 2,
+  "failed": 0,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": [
-   "Middle East Eye",
-   "OpenSecrets.org"
-  ]
+  "failed_names": []
  },
  "sections": {
   "us": {
-   "items": 98,
+   "items": 100,
    "clusters": 85,
-   "multi_outlet": 10
+   "multi_outlet": 11
   },
   "mideast": {
-   "items": 98,
-   "clusters": 86,
-   "multi_outlet": 8
+   "items": 99,
+   "clusters": 88,
+   "multi_outlet": 9
   },
   "world": {
-   "items": 94,
+   "items": 91,
    "clusters": 88,
-   "multi_outlet": 4
+   "multi_outlet": 3
   },
   "tech": {
    "items": 96,
@@ -37,13 +34,13 @@
    "multi_outlet": 2
   },
   "business": {
-   "items": 95,
-   "clusters": 79,
-   "multi_outlet": 8
+   "items": 98,
+   "clusters": 81,
+   "multi_outlet": 9
   },
   "sports": {
-   "items": 100,
-   "clusters": 84,
+   "items": 99,
+   "clusters": 81,
    "multi_outlet": 10
   },
   "culture": {
@@ -65,20 +62,20 @@
   "by_section": {
    "Business": 4,
    "US": 7,
-   "World": 4,
-   "Middle East": 5
+   "Middle East": 6,
+   "World": 3
   }
  },
- "stories_folded": 25,
- "links_direct_pct": 23.6,
+ "stories_folded": 22,
+ "links_direct_pct": 23.9,
  "promo_filtered": {
-  "shopping": 11,
-  "no headline": 27,
-  "promo publisher": 3,
-  "how to watch": 4,
-  "not an article": 14,
+  "shopping": 10,
+  "no headline": 26,
+  "not an article": 16,
   "stock tips": 2,
-  "betting picks": 3,
+  "how to watch": 5,
+  "promo publisher": 3,
+  "betting picks": 2,
   "fantasy advice": 4
  }
 }
