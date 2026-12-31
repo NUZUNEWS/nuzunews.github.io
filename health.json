@@ -1,33 +1,35 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-31T17:06:25Z",
- "build_seconds": 29.1,
+ "built_utc": "2026-12-31T17:21:25Z",
+ "build_seconds": 28.4,
  "feeds": {
   "total": 460,
-  "ok": 453,
+  "ok": 451,
   "empty": 5,
-  "failed": 1,
+  "failed": 3,
   "skipped": 1,
   "direct_total": 140,
   "direct_ok": 138,
   "failed_names": [
-   "Council on Foreign Relations"
+   "Axios",
+   "Rest of World",
+   "The Jakarta Post"
   ]
  },
  "sections": {
   "us": {
-   "items": 95,
-   "clusters": 83,
-   "multi_outlet": 8
+   "items": 97,
+   "clusters": 80,
+   "multi_outlet": 10
   },
   "mideast": {
-   "items": 98,
+   "items": 97,
    "clusters": 87,
-   "multi_outlet": 8
+   "multi_outlet": 9
   },
   "world": {
-   "items": 91,
-   "clusters": 88,
+   "items": 93,
+   "clusters": 91,
    "multi_outlet": 2
   },
   "tech": {
@@ -37,18 +39,18 @@
   },
   "business": {
    "items": 95,
-   "clusters": 78,
+   "clusters": 79,
    "multi_outlet": 6
   },
   "sports": {
-   "items": 101,
+   "items": 100,
    "clusters": 84,
    "multi_outlet": 11
   },
   "culture": {
    "items": 98,
-   "clusters": 94,
-   "multi_outlet": 4
+   "clusters": 92,
+   "multi_outlet": 6
   }
  },
  "video_tiles": {
@@ -63,21 +65,22 @@
   "count": 20,
   "by_section": {
    "Business": 3,
-   "US": 9,
-   "World": 3,
+   "US": 10,
+   "World": 2,
    "Middle East": 5
   }
  },
- "stories_folded": 31,
- "links_direct_pct": 23.8,
+ "stories_folded": 29,
+ "links_direct_pct": 24.3,
  "promo_filtered": {
-  "shopping": 11,
-  "no headline": 24,
-  "not an article": 11,
+  "not an article": 14,
+  "no headline": 27,
+  "promo publisher": 3,
+  "shopping": 12,
+  "betting picks": 5,
   "how to watch": 6,
-  "betting picks": 10,
   "stock tips": 2,
-  "fantasy advice": 5,
-  "promo publisher": 3
+  "fantasy advice": 4,
+  "promo code": 1
  }
 }
