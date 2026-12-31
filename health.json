@@ -1,47 +1,49 @@
 {
  "version": "2.5.2",
- "built_utc": "2026-12-31T22:14:42Z",
- "build_seconds": 26.2,
+ "built_utc": "2026-12-31T22:29:44Z",
+ "build_seconds": 28.9,
  "feeds": {
   "total": 460,
   "ok": 452,
   "empty": 7,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 138,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 101,
-   "clusters": 85,
+   "items": 104,
+   "clusters": 84,
    "multi_outlet": 11
   },
   "mideast": {
-   "items": 104,
-   "clusters": 87,
-   "multi_outlet": 12
+   "items": 103,
+   "clusters": 84,
+   "multi_outlet": 10
   },
   "world": {
-   "items": 91,
-   "clusters": 87,
+   "items": 86,
+   "clusters": 82,
    "multi_outlet": 3
   },
   "tech": {
-   "items": 98,
+   "items": 97,
    "clusters": 93,
-   "multi_outlet": 3
+   "multi_outlet": 2
   },
   "business": {
-   "items": 89,
-   "clusters": 83,
-   "multi_outlet": 4
+   "items": 95,
+   "clusters": 78,
+   "multi_outlet": 9
   },
   "sports": {
    "items": 100,
-   "clusters": 93,
-   "multi_outlet": 7
+   "clusters": 90,
+   "multi_outlet": 9
   },
   "culture": {
    "items": 99,
@@ -60,24 +62,24 @@
  "ticker": {
   "count": 20,
   "by_section": {
+   "Middle East": 4,
    "US": 10,
-   "Middle East": 5,
-   "Business": 2,
+   "Business": 3,
    "World": 3
   }
  },
- "stories_folded": 24,
- "links_direct_pct": 22.7,
+ "stories_folded": 27,
+ "links_direct_pct": 23.2,
  "promo_filtered": {
   "shopping": 13,
-  "horoscope": 1,
-  "promo publisher": 2,
   "not an article": 12,
-  "no headline": 21,
+  "no headline": 19,
   "stock tips": 2,
   "betting picks": 9,
   "how to watch": 6,
-  "fantasy advice": 4,
-  "promo code": 1
+  "promo code": 3,
+  "fantasy advice": 5,
+  "promo publisher": 1,
+  "horoscope": 1
  }
 }
