@@ -732,8 +732,8 @@
     "last_fail": 0
   },
   "https://news.google.com/rss/search?q=when:1d+site:si.com+sports+OR+nfl+OR+nba+OR+mlb&hl=en-US&gl=US&ceid=US:en": {
-    "fails": 0,
-    "last_fail": 0
+    "fails": 1,
+    "last_fail": 1798681088
   },
   "https://news.google.com/rss/search?q=los+angeles+times+entertainment+when:1d&hl=en-US&gl=US&ceid=US:en": {
     "fails": 0,
@@ -1768,8 +1768,8 @@
     "last_fail": 0
   },
   "https://www.timesofisrael.com/feed/": {
-    "fails": 545,
-    "last_fail": 1798677209
+    "fails": 546,
+    "last_fail": 1798681094
   },
   "https://www.france24.com/en/sport/rss": {
     "fails": 0,
