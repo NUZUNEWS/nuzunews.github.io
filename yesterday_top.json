@@ -1,6 +1,246 @@
 {
-  "today_date": "2026-12-31",
+  "today_date": "2027-01-01",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "US raises tariff on Canadian autos to 35% from 25%, intensifying trade war - The Straits Times",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVZtYVh1MTNMbHU0bGtSS0NUTURuMHBIYWJ1Y0dIRWRNOFVqU2xPTnFaVjBhQUNQOUFHWVJDUVNzMEJONDdYVno3ZnBYR01tM3k5SjUxNExBMGMtelFHYjduVEdVS1FkMVZOM2JObkk0Y2hLRFpUVHVGNlJMSG9mYkJ0QnhpZjhKcmljZGlYVVVad3IxQU85eGpCa293VDFfT3BQVUxSWkdSbVZQbzZZ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Straits Times",
+        "n_sources": 14,
+        "lead_ts": 1798762200
+      },
+      {
+        "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N. - New York Times",
+        "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 4,
+        "lead_ts": 1798757992
+      },
+      {
+        "title": "Trump signs landmark aviation safety bill into law - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHFBTXpuSWJHb21LTVZxSEd2ajdpUUlfTVd0dkhQWk51OU0tTHVFU1MwUEFUNDE0UkpqYWtRLUhZbzBHTE53US1HdWdwOXpEZmVLNzVrWDZuUWdIc0pXQWhvd1JpZ2NwUHpIVTY2d3RtX19CV3hyZThTOGRTNTRmMDFpUG9PWEdsU0ZiSVBNV2tmV3BHeFRxZXR0dHRYU01PTUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1798761378
+      },
+      {
+        "title": "News Wrap: Torrential rains cause flooding in California - PBS",
+        "link": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "PBS",
+        "n_sources": 2,
+        "lead_ts": 1798761047
+      },
+      {
+        "title": "White House lawyer seeks to rewrite panel rules to keep Trump\u2019s projects moving - The Washington Post",
+        "link": "https://www.washingtonpost.com/politics/2026/12/31/white-house-lawyer-seeks-rewrite-panel-rules-keep-trumps-projects-moving/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1798760304
+      }
+    ],
+    "mideast": [
+      {
+        "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears - AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHhuVFRPdF9WNGJvalZXeXYzTWhLYUEycDc4Y25LbV9tVlNBb0hQUlJqaFhEYlRvWk5XWmRDQUo4OURDYzM4eGxzWHVoZEtoYjdsQmk2eVVOX2dROXJ4Z1RmOGdmRlBDRkJSY3VyS1gzenFtZEFSNlM5OFF0ekE4SGlSTFFQMDRoUXBPeA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AFP",
+        "n_sources": 7,
+        "lead_ts": 1798755530
+      },
+      {
+        "title": "Renewed strikes would not destroy Iran\u2019s nuclear or missile programs, US senator says - Iran International",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Iran Intl",
+        "n_sources": 3,
+        "lead_ts": 1798760553
+      },
+      {
+        "title": "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 3,
+        "lead_ts": 1798758195
+      },
+      {
+        "title": "Palestinian US citizen detained by Israel begins hunger strike, family says - Middle East Eye",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDdiQ3BqVEtfZVA1V0xjLUw0cjNzaXF5czRNaTBBbHRHU01LV2lLZXhKSGk3SU5rWURwWlhxenh4LXJMQWljUkZKSkx2eEt1WTJxYk5LdTNrZmpEUmtOeERXaFVXSGJqd0d1TWhZMl9WWV9MZVltQWthUFBuOTVPX3pkMjZXOXlXZWc0SDdHak16UmJrakJZX2VDbnY3bXo3TGZSbjZiUWVXV3hPV2U5LWt2MHdWQ3pxMW5tVzVabXY1bXB3bEhJ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ME Eye",
+        "n_sources": 3,
+        "lead_ts": 1798757640
+      },
+      {
+        "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 2,
+        "lead_ts": 1798750263
+      }
+    ],
+    "world": [
+      {
+        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - The Hindu",
+        "link": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "The Hindu",
+        "n_sources": 5,
+        "lead_ts": 1798760228
+      },
+      {
+        "title": "Cuba\u2019s leaders offer defiance after U.S. strikes as revolution turns 68 - Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1798762020
+      },
+      {
+        "title": "New Mexico Commission: Systemic Failures Enabled Abuse At Epstein Ranch - Eurasia Review",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjJRd2o5SW5HbWdoa2kxOWJQOElOV0FKRHdzeElTZ0RqOVZLMlBhR3BTM01IMjlONzdRbVRnUVlKY05GSUNRLU9PUmVzT09QMHI1V00za2c3bG1MeHd6YngzcWJxU1VWRTZXVkFaQkJFTHBUV1ZpcHBSc3E3YkxlQWFCRjFLSElHdHlIRG05alhzdzE3NWpIT3BaZDRZQVNqTHl6cnFXdUhwdV9sMkJV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Eurasia Review",
+        "n_sources": 2,
+        "lead_ts": 1798760446
+      },
+      {
+        "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir - Washington Post",
+        "link": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 2,
+        "lead_ts": 1798758668
+      },
+      {
+        "title": "PH, Asia-Pacific growth outlook remains strong amid cost pressures - megaproject.com",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU0lIMGN4MTJHRkJIa1BTbkV3Y2VWMVZyd0pDeHhhRHJwZ19ZdG83TExoVzdkR3ByZ2V3RWJJYTAzTzlpWUZPbTRnV3BjaG9MdjQ0SEJaaVlWYzNmbFNBTjZyanUtS1JJeWpWVXNvMTAwMXlFdWZ5MVFJNXItZFFaaGt2MTZScGVFMWEtMWJGZEVaSERMcXZMUk9jNDZZeElLNkVTbm5n?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "megaproject.com",
+        "n_sources": 2,
+        "lead_ts": 1798754886
+      }
+    ],
+    "tech": [
+      {
+        "title": "Scientists Reveal How Many People Actually Keep Their New Year\u2019s Resolutions - SciTechDaily",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnNoZ0J2NHJ3UUxKNWdMcTVvdWhXOS1jVHd4QVQ1Zm5QMmxrQXpiTW9XSE41RWdhQ1Q2ZGxvejlkRTBvRlZ4SXd0dEVMWVhlZG4yYXNtc0pYa0ExeUloSEdiZEo2cVZ4MklXdERESWtKWDlNR1EtaGI5RmtLNF9wM2F0ZUo5NXUyYXJBaG1vVDlTWlIxMUtoM0poTzQzRHFXamJB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "SciTechDaily",
+        "n_sources": 2,
+        "lead_ts": 1798749702
+      },
+      {
+        "title": "US NSA names crypto standards at highest risk of AI cracking \u2014 Engadget - UA.NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnZMS0VZYXpaMmVEVm1HMm5FUVNlb3F6N1YwWHhyM3hxLTJnTzUtTmFwSVhBbmdMWTVaOHpZcEZZSVNoRGVtQU5jZm02VXg4cENiV1dQY3Raa1NpX3h5c25QMExIQy1tQnU1NWZVbmhsbnVMRWJReXF6ZktHbWJqSDlJb0NoQ3ZKUm9hdHo3NGxpckJWNC1UZXZOdU5qb2lKSnlBT1ZEWlM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "UA.NEWS",
+        "n_sources": 2,
+        "lead_ts": 1798714896
+      }
+    ],
+    "business": [
+      {
+        "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - Boston Herald",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Boston Herald",
+        "n_sources": 4,
+        "lead_ts": 1798759575
+      },
+      {
+        "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble - Deadline",
+        "link": "https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Deadline",
+        "n_sources": 4,
+        "lead_ts": 1798756440
+      },
+      {
+        "title": "Meet the Hated 8: Wall Street\u2019s Most-Loathed Stocks - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10WWhiQWlJTGRpMTVkWGkxOVhCWnlxbnNnV25jcUd5Y1dJNWhxMkZ5c3JEX1I5eGlUcEpGUWZqcXVnanMzWk4tZ2VlWmNPUkFGNm9CamJoM3VCbnhVbDJJS3pPVTZVaFI2RGZUcXJEMjhibGtRNDYydmlCX09mQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Barron's",
+        "n_sources": 3,
+        "lead_ts": 1798713900
+      },
+      {
+        "title": "US stocks post slim gains in worst year since 2022 - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "FT",
+        "n_sources": 2,
+        "lead_ts": 1798750997
+      },
+      {
+        "title": "Read Alexandr Wang's memo telling Meta employees he doesn't believe 'humans are stupid' or replaceable - Business Insider",
+        "link": "https://www.businessinsider.com/alexandr-wang-meta-apology-memo-employees-humanity-stupid-slur-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Business Insider",
+        "n_sources": 2,
+        "lead_ts": 1798750740
+      }
+    ],
+    "sports": [
+      {
+        "title": "Rich Paul Says 'Everybody Wins' in Warriors' Anthony Davis-Draymond Green Trade with Wizards - Bleacher Report",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTBWdjZ0T0FMV0J2dmM5S1RxNHFwUHA0SElwQXJmTVRHVmFIMUFvQkhBUmdBc1NDc25nOUFTOXdfRnBiWTIxRkZJR3JEVXdLZ01YVnJicWtLNDJ5T1N3ajJMaHh4TVB6SGduZDdXVmhUQU10R0hfX0NPMV9xa3FjZlZpaW4tc2JZSDZNdzBaYWxxN1gwMVpsUk14WTdqa0d6QnNSUENYLU9hRlhXVFl1TUFucHh4VGtTWEFJSnBHM1dFNGNY?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "B/R",
+        "n_sources": 3,
+        "lead_ts": 1798762286
+      },
+      {
+        "title": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17 - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1798762083
+      },
+      {
+        "title": "A.J. McKee Among Hundreds of MVP MMA Fighters Released - Heavy.com",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DbGgwTzByWVlvNkpxcUJ3ajhIYjllX1ZhSlFDWmlRVEVxdXVSWVRqSXdVZEZsam1IRGFEMTFXa1RRcmxjN2xKODRrdUUyNnNTX0s2X0tfTEdMc2NmdlJDMHdWTnFFWEw1amUxMGlGMnlIUQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Heavy.com",
+        "n_sources": 2,
+        "lead_ts": 1798761390
+      },
+      {
+        "title": "49ers' Christian McCaffrey Not Expected To Play vs. Eagles With Kidney Injury - FOX Sports",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYldTeVJHbHFUTzBFcG15cmRGb2Flb3N2Y2xuTF9vMGE5V24wNl9CN2FldV9qYTF0Z0FoNWRhQ1RtZUJ0d29TaWUxUE9jdUZBN1Zwa0Z3UW9CU05ILTl4TjUtUDJmdURtX1RRX0FIcWVsNWtBcUVzRzdhZE80MWNuQ1lKNzdsRUJCdmhIbHZtdWLSAZABQVVfeXFMUHNpTlRmNG1YcFJLNUtFQzhtbFY2OFludDBJa1MxdW8tdTlRTlhpZDhrQVFOVzd1NUgyeHNvaHNoUmY3Y2Q3Z0JBN1Rad08xc2VHUV81dG5fTkYzUWZGcFdIRExzcTJ1MlZvR2tLVWVVMGtsTjlvUlhnLWhUelR4YlhFc0RqTUppM2xmbndiVm1i?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "FOX Sports",
+        "n_sources": 2,
+        "lead_ts": 1798761096
+      },
+      {
+        "title": "Week 17 NFL odds, lines, totals, spreads for every game, including Bengals-Ravens, Thursday Night Football - CBS Sports",
+        "link": "https://www.cbssports.com/betting/news/week-17-nfl-betting-lines-odds-totals-spreads/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS Sports",
+        "n_sources": 2,
+        "lead_ts": 1798759878
+      }
+    ],
+    "culture": [
+      {
+        "title": "A24 announced today that it has purchased Los Angeles' Los Feliz 3 Theatre, the indie company's latest expansion into exhibition following its purchase in 2023 of New York's Cherry Lane Theater. \n\nRead more below. - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamZLa1N4VHc2NlpVSTVCaGpmdmRCcjV5NjFZVmwwQXFmejJnMFlZemg1cWp3Qy05endBaXdKSHZjWTFYQmJYYm9ZNWJTV0l4WkFBT25KQlgwNFRqaUFIOGNSZFVJRGFEUFpvWGFiUi1ibUNSdGNLeWowSWNCcEJ1aVRFa29jcnhRTVRJSEZ1WGtYYktobmFPamdmeTlEbVotZ3lVYXA0dndidWNUa29oUEYtVThHNGIyVjIzWXgtVUZWNTFsdVRIa3JNdkF0Nm9GdTVSbTRB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Facebook",
+        "n_sources": 5,
+        "lead_ts": 1798754427
+      },
+      {
+        "title": "Bob Iger Officially Bids Farewell To Disney With A Nod To Paul McCartney - ScreenRant",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XZmV3TlhzTVR0Tk9Bekd1OUR5dTJEZGo3TDNEYWNMczVaVlRkVzRLT2xsaFZidHNKbEhsdDFLbm5kYVdFaXBiWTBKbG1aMFhiQTctb2xvY0tiZ3NDRHF6bHhBQWhULVhCZ0MxeGJlWGsxZw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ScreenRant",
+        "n_sources": 2,
+        "lead_ts": 1798759066
+      },
+      {
+        "title": "Kiefer Sutherland charged with 3 misdemeanors in LA Uber driver case - USA Today",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUWNFVDBWcVExQ0FBSHVYbDVjS2JFbnZxZHhQYm95MnF0R2NVNUZhcUkyUm54d0luRmgtNTZZT2hpSlpHXzZQSXZvRkdrMS1VaS1XVFhzeDFIUzA5NHZ6emdWTDF4RVpDVE9qMy1oWHEtbXltLW1sODRXaktKUzZGd2YzM3lyVDBLRXlBeTliUlJfX2dsRFVOQjVTMnc3ZHlfa2Vpdm01RE5ZUklmZ0xCbDctQlU1eXdaV1FBSFNtVWo5aVp6V3lQeUpnczNjSmdNejhKZVN0aWpQU09rQ01GQ09PVQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "USA Today",
+        "n_sources": 2,
+        "lead_ts": 1798758840
+      },
+      {
+        "title": "Rapper Lil Tony Arrested on Murder Charge - Vocal",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vTXNzeUNHZXdqcWkwa3ctS3VVYi1wUmxDZUJSRTJEX2N2anY1QTlkUWt3WGo2TDZiTU1ZTzV3MFd4WHh2Q2owYmdWQ0Mxb0ZNbVFLTGdTcVBSX0dIUjVHaHFsa2FZd3dCMWl1cGwwWVd6X2tEeW1CRQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Vocal",
+        "n_sources": 2,
+        "lead_ts": 1798754655
+      },
+      {
+        "title": "Ad\u00e9la Pays Homage to Beyonc\u00e9 With \u2018Nasty Dirty Gross\u2019 Video - IMDb",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpSTJRbnI2dUctVGF1LW5qeEphbHlXY2JvQTk1TXZOcDk1MjRYTm9wYlo2VTZhU1RyblRnSk55OXlsQjRHVmpmMENMX0Z3U013azdJNHlXdzY5S0pPVWNNZQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "IMDb",
+        "n_sources": 2,
+        "lead_ts": 1798752243
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Trump signs order to hit Canada with 35% tariff on vehicles, core auto parts - Automotive News",
@@ -258,267 +498,6 @@
         "source": "The Business Journals",
         "n_sources": 5,
         "lead_ts": 1798748040
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "World leaders condemn Trump's strike on Cuba - CBS News",
-        "link": "https://www.cbsnews.com/video/world-leaders-condemn-trumps-strike-on-cuba/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 15,
-        "lead_ts": 1798639768
-      },
-      {
-        "title": "Trump defends strikes on Cuba, says U.S. is \"having good talks\" with government - CBS News",
-        "link": "https://www.cbsnews.com/video/trump-defends-strikes-on-cuba-says-u-s-is-having-good-talks-with-government/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 11,
-        "lead_ts": 1798645805
-      },
-      {
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes - BBC",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 11,
-        "lead_ts": 1798616068
-      },
-      {
-        "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting - New York Times",
-        "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 11,
-        "lead_ts": 1798594487
-      },
-      {
-        "title": "Trump\u2019s Cuba strike: Growing doubts over weapons claims - France 24",
-        "link": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "France 24",
-        "n_sources": 10,
-        "lead_ts": 1798630691
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain - PBS NewsHour",
-        "link": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "PBS",
-        "n_sources": 6,
-        "lead_ts": 1798668546
-      },
-      {
-        "title": "Russian S-400 systems no longer in Turkey, defence ministry says - Euronews",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2N2OGRyZzZQUnNLN2RGZWk4SkcxZHZkV1VjUFRZUkVPUnU4Z0otZVM5VlltRDdBMUVyaWp6cTI1dXNQUEVKeGFCRkdfUmhfdDE1eDhfenYtNllSdkVtYUltclpjYmN3Y3BKRl9oQ3pmVlo4WlhBaGhGcGJ4c1dtZ291djk0VHRoelFGYXF2eDc1QnkwWUhtXzBKaFpIQ1pza3Bnd244UzhMUmg1Z1lWTWJ3aEdGM0tIWWVFc0V2OA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 6,
-        "lead_ts": 1798624622
-      },
-      {
-        "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets - Euronews",
-        "link": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 6,
-        "lead_ts": 1798624622
-      },
-      {
-        "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 6,
-        "lead_ts": 1798614134
-      },
-      {
-        "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WSJ",
-        "n_sources": 5,
-        "lead_ts": 1798655580
-      }
-    ],
-    "world": [
-      {
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 13,
-        "lead_ts": 1798593688
-      },
-      {
-        "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack - MercoPress",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmpxQm9TcWVuMUh1LUg1eWo1aGV2c2Y3R1dKNEp1S0xUZGVFdk9sS1FaSEhpOVcyeVV6X2FrNjE0S2R1VXhJYUR5V3RyeVVBNGhsa0dGTTZFbXFJX2RPeUVJS0dqUmxLRXFEUUlSVUxjVnVSdDJnWEhJRDk2bl9XYkpxOWpUUGdKekZXdnIxX05UT20yVWxJWDdFaWxkUUNYZjRPU0lYOWE1cXdsanc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "MercoPress",
-        "n_sources": 11,
-        "lead_ts": 1798610640
-      },
-      {
-        "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Reuters",
-        "n_sources": 9,
-        "lead_ts": 1798612358
-      },
-      {
-        "title": "US isolated as UN security council members condemn attack on Cuba - The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 9,
-        "lead_ts": 1798610702
-      },
-      {
-        "title": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange - The Kyiv Independent",
-        "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Kyiv Independent",
-        "n_sources": 8,
-        "lead_ts": 1798641852
-      }
-    ],
-    "tech": [
-      {
-        "title": "Elon Musk Promised a Full AI Odyssey Film. We Got Seven Minutes. - Gadget Review",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalNodzBEOHJLdk1oN2hnY0Y2ZkdSWFRCVXQ5YVl3RG1ZSGpFWUlLZUs4d1BvMkUtWDZ0YUxBMHJRT0FmNUYzdDk5TklqeDRVaWxkWU9lOUlJLUFkZ0Z3c2lJdDdMdnZwWWlIaklCVWFVdURtYlFGWGJ4LXJWMFQ5ZWNMbm1rU2Vkc0E4aDFzSDNGQTYxelE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Gadget Review",
-        "n_sources": 9,
-        "lead_ts": 1798659084
-      },
-      {
-        "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 8,
-        "lead_ts": 1798657295
-      },
-      {
-        "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 6,
-        "lead_ts": 1798655708
-      },
-      {
-        "title": "Elon Musk\u2019s SpaceX Caught Using Rival AI Models to Train Grok, Report Says - Forbes",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Forbes",
-        "n_sources": 6,
-        "lead_ts": 1798654444
-      },
-      {
-        "title": "Meta AI chief Alexandr Wang\u2019s provocative remarks set off an online firestorm - Business Insider",
-        "link": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Business Insider",
-        "n_sources": 6,
-        "lead_ts": 1798653840
-      }
-    ],
-    "business": [
-      {
-        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-        "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Guardian",
-        "n_sources": 9,
-        "lead_ts": 1798665602
-      },
-      {
-        "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 7,
-        "lead_ts": 1798650411
-      },
-      {
-        "title": "US stocks slide for third straight day ahead of the release of Fed minutes - AP News",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 7,
-        "lead_ts": 1798647300
-      },
-      {
-        "title": "US stocks slide for third straight day ahead of the release of Fed minutes - Boston Herald",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jbGI5bjZIcVc4c1JCZmoxVTVtNm9xU2ZrTlpNZkxzUG0zNi1ROXctZkZkel9EdlhMbFhGSThZZ2k0cDBHUnJkSHdlRXQxT3hXYVNQaFdjczlGT3pWSmUwcVJiZE03M0Rfd0RpMktRaS0zNXdmQ2M2d05n?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Boston Herald",
-        "n_sources": 6,
-        "lead_ts": 1798648875
-      },
-      {
-        "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019 - The Washington Post",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWkJuOThDeHZNNFdKWjlMVUFRdl9fT2NnNDdJYVpxcVVRWnAxcmRWN3I3bnd3ZHYyOFJQMGdfbGtyejNGNEpBT3RiR1IwTkZkeTlWZVNielJGOEZCU20tcEVPUkQwUWNWNTk1QXNXbXRySG1IQjJodzlaWGxaOGJ0ck5VYm1oT1owc1pEZ2dsNEVNUzZoYVBhMnhBNEZXUTNlV3Q0bmpJdmNMN19tOHhpVVBJNUFtY2ZXcURiZXA5U2pyTldCUVA4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "WaPo",
-        "n_sources": 6,
-        "lead_ts": 1798646006
-      }
-    ],
-    "sports": [
-      {
-        "title": "Reports: Wizards trade Anthony Davis to Warriors - NBA.com",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bVRfeDdvZDNSb193cXhQM1F5dHNZSFlXWG9hU1poMzdyX1FvVEVpNHFjeW9Wa0thVmRTelZsLVB2dHhVU3UxOS0yNEplaF95bTdpbWxKR0pGNTgtaGpJNFRwaFh4c1Z5emppb0hxNHJwZDNuYURCR2lDN0I?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBA.com",
-        "n_sources": 7,
-        "lead_ts": 1798581708
-      },
-      {
-        "title": "Rich Paul, agent for both Anthony Davis and Draymond Green, says Warriors trade nearly happened last season - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSzl1WlNXVTBVbERxVTg0QnJYelhJUlF2cTA3SU9nVTkxbTF2dmNMd3lrcTJ2eTljemM2VGlnZGprc0RCM2lOTVFjYU9hZUNzY3o4dVBwOEhWMzRnY2IzeF9Tcm9XYkpVZ25VV2daY3ZFYVhKenJRX0pnUUlLNlpNZWRPOXpQc2tJYUZ4WV8ybVU4VDNaU0h1SW0yc20tVnkwUUVRanFhblpaLWFOaG5VOVNYeHVVcVZfcWJQQjVOUGJWakFPREg0MWw5dkw5ZGpNbjJYTW5fTHB1MWw4cG5IODVvaGJZQk9Hdi00ZkpsUmVUMlYwR2plM0ota0h6ZFpj?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 5,
-        "lead_ts": 1798607040
-      },
-      {
-        "title": "NBA Fantasy: Anthony Davis reportedly traded to Warriors - NBA.com",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zaXVwcm11eV9EUUdnMENHUWVCcmJDRVcyd0xVOUN6SHA4Yi03cG9YUmhZMF9YMHhDeHhiS3VQLWpsTWloejhWSzVIbHBVdFU1SEVYM053RHhqTHVqN0dhSlBnZ1dYX0M1VFBEVEJubEpqZUhuV080MQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBA.com",
-        "n_sources": 5,
-        "lead_ts": 1798577252
-      },
-      {
-        "title": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions - ESPN",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTJIN2ptQW0zUjg2OEVVcFp5Nm1zc0k3aHh4SDZ6b0VGbDRFOE5IenVqR203STdqYy1PUk9seDIyZVUtcHcxZFZzSXYzd2czNHhLTTRIWllNS2RvcTZrdzdjX19rQUNVNDNteFJqN0dYWEFQNUdpWnZ2bVlZWE1zd0p2RzBZU3o0YU9NTGxrb2k4OENnMUpZYUJpbmo5eU5mUFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ESPN",
-        "n_sources": 5,
-        "lead_ts": 1798575900
-      },
-      {
-        "title": "NFL Power Rankings, Week 17: Bills and Bears leapfrog 49ers at top; Steelers coming apart - NFL.com",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuY05GZXRJZmo2a2x2S2ZNcm5zSF9rVnR1dVdnSlJBdTI1UjYtZXJRVHBEZkUxZlNNZURmc3MzQ2pSZlhRNGF2U3NabjJ5LWRSdFRPN3BuX2lTQjlEN19kODdyNmRTNDFQLXU0XzlPSzYweXFQcXc?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NFL.com",
-        "n_sources": 5,
-        "lead_ts": 1798560848
-      }
-    ],
-    "culture": [
-      {
-        "title": "Law Roach gets real about his clashes with Zendaya, Ariana Grande: 'We argue' - The News International",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2lWUEVuQVRFTHZLN19RblNwRzVqVm96UzNpMHhxZmZFaXJ3RFNodXFxOEE3WXBVekRIUHJBM0hpZjhVck5Td3ZVcVlQNWZhTURWMncwUm4zbHIyRzQzZmtLWmdHU2hhNDZuZHk1M1BQOUppajZaSmRKX0tnOVByYXZYbEJJU0hwV1RzZV9vQ1NpZ1lRaXByby0xVkVRRmU3Vy15VWRlUE41bG5GcXQzQtIBrAFBVV95cUxPRHAxMUFzV2tVdEllVXQyVVlES0ZvTm1EVGdGU1JOLWFKUTdJOVgxSzRXUDMwVi1Uc1BXYUxQa1ItRFMxTFZkYVh1cTBCNkFKaUozSnF2eXI3S2p5VzFlakhLTEF4RUFRUWZielJUZHV4VFBPd0FpWG1aTXhZeUlLblRpX0JCNVJ1WnlQaExQZWpNT3lIOWQ2SzFXb1VuNE5GWDRqUDVhQmQ3R3c0?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The News International",
-        "n_sources": 4,
-        "lead_ts": 1798621440
-      },
-      {
-        "title": "SZA releases long-awaited \u201cLow\u201d video with Travis Scott - dukagjini.com",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmtpc0ZTQndObWptZUFhMmdpQlYxUzFaSGJBdXk0cUs0VjBhMWJ3N1hZYlp6S0JjRk5Cc0FSLV9mWFFQR1ZjQ3prOEUwSlRYYTEzOEFJX3NWM2M4ME5GR1BacV85SlhfODRfVVcxV3ptaEV2YWMwWGlsQ09fS1ZZSV9sOA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "dukagjini.com",
-        "n_sources": 4,
-        "lead_ts": 1798604896
-      },
-      {
-        "title": "HBO\u2019s \u2018Harry Potter\u2019 is a huge hit. The JK Rowling boycott is not. - Bangkok Post",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUw1Mjlrb1JPQWx6a19QY1VnaktyMVNQYUdVcUUtS2tIa3pwTnRTRU1wcWM3QVpIelZhM1M4RVVlY3A5b1NsT1d2dkVPN2Y1N21RdkNQMHZJSXhodTBJdldWRndtU0NiaEx5NWNRT21Ec2Utc1N2ZmdfWTJ1bDFzR25XazVSajVKUFFCa0JhNFR0cEVqTGx5R09PaTFiaEtvMzlTdDh3VUpSaHhRQkh3Si1CZUtCQWdGZmFBRFhYMGNtVnM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bangkok Post",
-        "n_sources": 4,
-        "lead_ts": 1798600800
-      },
-      {
-        "title": "Law Roach reveals why he hasn\u2019t sent Zendaya an invoice in nearly a decade - TheGrio",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4ta0FXU25JWENfVnpVTkxxTGp0WXZFNTBXTDJCMFR4cnNWcVlEX0YxblRaa1NadFhRWnp2ZTFmMUtTSWdrZ25xdXUzWXhXbUF1cGVIbi0xbXJLSElRV3Z3TDRSc3N4cmVXcnNGeVZ3V0pxMG8?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "TheGrio",
-        "n_sources": 4,
-        "lead_ts": 1798597644
-      },
-      {
-        "title": "HBO\u2019s \u2018Harry Potter\u2019 Is a Huge Hit. The J.K. Rowling Boycott Is Not. - The New York Times",
-        "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NYT",
-        "n_sources": 4,
-        "lead_ts": 1798590086
       }
     ]
   }
