@@ -1,82 +1,81 @@
 {
  "version": "2.5.2",
- "built_utc": "2027-01-01T20:27:37Z",
- "build_seconds": 18.1,
+ "built_utc": "2027-01-01T20:42:32Z",
+ "build_seconds": 14.2,
  "feeds": {
   "total": 460,
   "ok": 446,
   "empty": 13,
-  "failed": 0,
-  "skipped": 1,
+  "failed": 1,
+  "skipped": 0,
   "direct_total": 140,
   "direct_ok": 139,
-  "failed_names": []
+  "failed_names": [
+   "Times of Israel"
+  ]
  },
  "sections": {
   "us": {
-   "items": 103,
+   "items": 102,
    "clusters": 79,
-   "multi_outlet": 13
+   "multi_outlet": 12
   },
   "mideast": {
    "items": 101,
-   "clusters": 82,
-   "multi_outlet": 9
+   "clusters": 84,
+   "multi_outlet": 8
   },
   "world": {
-   "items": 88,
-   "clusters": 78,
-   "multi_outlet": 6
+   "items": 93,
+   "clusters": 80,
+   "multi_outlet": 10
   },
   "tech": {
    "items": 90,
-   "clusters": 85,
-   "multi_outlet": 3
+   "clusters": 84,
+   "multi_outlet": 4
   },
   "business": {
-   "items": 97,
+   "items": 96,
    "clusters": 89,
    "multi_outlet": 4
   },
   "sports": {
-   "items": 98,
-   "clusters": 89,
-   "multi_outlet": 7
+   "items": 100,
+   "clusters": 91,
+   "multi_outlet": 6
   },
   "culture": {
-   "items": 98,
-   "clusters": 87,
+   "items": 99,
+   "clusters": 88,
    "multi_outlet": 10
   }
  },
  "video_tiles": {
   "checked": 17,
-  "live": 15,
-  "left_out": [
-   "canada",
-   "uk"
-  ]
+  "live": 17,
+  "left_out": []
  },
  "ticker": {
   "count": 20,
   "by_section": {
-   "US": 10,
-   "Middle East": 7,
-   "World": 1,
-   "Business": 2
+   "Middle East": 6,
+   "US": 9,
+   "World": 4,
+   "Business": 1
   }
  },
- "stories_folded": 34,
- "links_direct_pct": 26.8,
+ "stories_folded": 29,
+ "links_direct_pct": 27.3,
  "promo_filtered": {
-  "how to watch": 13,
-  "shopping": 8,
+  "how to watch": 11,
+  "shopping": 10,
   "betting picks": 5,
+  "no headline": 32,
   "not an article": 19,
-  "no headline": 34,
-  "promo publisher": 4,
-  "stock tips": 2,
   "promo code": 7,
-  "fantasy advice": 3
+  "promo publisher": 4,
+  "fantasy advice": 2,
+  "stock tips": 2
  }
 }
