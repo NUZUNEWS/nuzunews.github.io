@@ -1,6 +1,211 @@
 {
-  "today_date": "2027-01-01",
+  "today_date": "2027-01-02",
   "today_top_by_section": {
+    "us": [
+      {
+        "title": "Massive storm ramps up in Southern California - CBS News",
+        "link": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 4,
+        "lead_ts": 1798848111
+      },
+      {
+        "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up - New York Times",
+        "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 4,
+        "lead_ts": 1798847955
+      },
+      {
+        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 3,
+        "lead_ts": 1798841546
+      },
+      {
+        "title": "Federal panel rushes to approve projects in Trump's Washington makeover - PBS NewsHour",
+        "link": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "PBS",
+        "n_sources": 2,
+        "lead_ts": 1798846212
+      },
+      {
+        "title": "Rose Bowl Game postponed to Saturday amid Southern California storm - CBS News",
+        "link": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "CBS News",
+        "n_sources": 2,
+        "lead_ts": 1798846140
+      }
+    ],
+    "mideast": [
+      {
+        "title": "The Latest: US and Israel have launched joint campaign against Iran - kare11.com",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaGxESWFpVDZYSVNEdjlPcEd6TDdGaWdHTHhKSmM1YVlYbkVjTVI2QUxpNkdvNWtGUVh0WXByTGU3Y0tMMk9PSUxxRzdOazVHelNVS09pbmd5SlpDWDFScmV5RDgzcjMtangyNzJnemxDN28yeGE1WHp3ZS1UeHpfUkJGSXVaRHhvUWYteWhfa01vZWJxS1l5OC1KUW4xcFR3OFlGenVOVXJlWVZmYUZPcWlTSUhfVmp4ZHBueUZtMy1HWUFESG1NRXhmTHA2QS11aEtvNndGWFZPcTRwVjlFS1NUalh0Rk9DcnFEVFIzblBMWWZfUW1Dal9B?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "kare11.com",
+        "n_sources": 12,
+        "lead_ts": 1798848230
+      },
+      {
+        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Al Jazeera",
+        "n_sources": 5,
+        "lead_ts": 1798846645
+      },
+      {
+        "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjUxdTJZbjNRZ0lNeVU2ZVJiWlhsZ2t4Q1cwVmZTOVUzN2tFWnNjeV9DX2dOME1UdE9IOEZ5LXBoenBUYkt4eWE5X0VnM3NZbGU2ZTY5S1pEVEg1T1NtMDZJS1hTa3R0dTlyeXpkSXBYdllnNWVvZk8zcGo4dXkzLTF5aTE5T294MDJtckRuU1ZiWTVrX0xHLWtEOWtrWElNblhZLXlNQmljcVdnVFJBY0JIWm8zNmhLcEZ0bDVHYWdtZWVzSzlPbEc4aXlsWEE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "WaPo",
+        "n_sources": 4,
+        "lead_ts": 1798843897
+      },
+      {
+        "title": "Iran to host meeting of Foreign Ministers of regional countries - commonspace.eu",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM21tYzFnUGI1dlFoeEJWN0JWVkx1Z0Vnd2gtV1dxLVU0VGxnY3k2T1ozSnduVnJwWXFqcjNNTGNPcjRvWkRpdFF4YnZ3VTM3bGM2cmdDUURSRVVOM01sNVo0dTdaSGxvc1NGZmNtUzJ1Nmg2THBxWjBJRThjekNIUi02Y0NhaWFveDVjdHFwaw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "commonspace.eu",
+        "n_sources": 4,
+        "lead_ts": 1798802102
+      },
+      {
+        "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles. - New York Times",
+        "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "NYT",
+        "n_sources": 3,
+        "lead_ts": 1798848049
+      }
+    ],
+    "world": [
+      {
+        "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Reuters",
+        "n_sources": 4,
+        "lead_ts": 1798843517
+      },
+      {
+        "title": "NHK Newsline on NHK World - Japan HD: full details and when it's on - TVGuide.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHFoNjVnS0gxalY5NmxBLXFiMXFQdnJYWUR4aEhpTWg4X2JNemtKMjM0bmpjNVh6V1RrY3dDQWYxaE9HTmdVN1NfMy10WkdOLVgxLUVzeWloYVI3OEpqbVc4NzF6Tnltd0RwVFNaOTdodkl2Tmsxc1Bvci14STlqZ1g2M25QbEZtTFB3UQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "TVGuide.co.uk",
+        "n_sources": 2,
+        "lead_ts": 1798846469
+      },
+      {
+        "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners, World News - AsiaOne.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUk0tNGYyYkc5MHFnSDlXWFFqOV9JTEFIU2pSSTN3MElnTmhPbkJubGNvbmxneFI3T3ZGc21HV2lBVlUweG53NUYwUTZiTzNrOFlIOXE2S1ZoaGNCU2pqWGw4cWxUWnJGWk9hSjhGTi1pdy1GZ3hRU2ctRHpqRkpaazljSGRnUDJCZEQ0NldfdUNmYWdBQzVobnJZcFlSVEEtUkx6T3Zoel9QdGh3b1JzXzUxYw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "AsiaOne.com",
+        "n_sources": 2,
+        "lead_ts": 1798801200
+      }
+    ],
+    "tech": [
+      {
+        "title": "Anthropic unintentionally shared Claude user data with contractor Sift \u2014 Engadget - UA.NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalkxT0dOdVB3SVJvaEU2Q1ltVUtRejJ2YlQtc0RYeXVmUVBOR1pwNEJLUXoyVFBTLVBEaFZDeVozLV9nWUczYjE5LWJISVB2elRldEdmTDRCWnNjS3dvSGxGekFTMVR2LWJUb0RsRThFaEdaVE1WVUR0eGhFWng4eHJjUzgzSTh3NWY0MFpnTUJUTUIwMVYzZW9KS1Z6ZGE4ZXhCS3lFNkVaZDRENmhwVW9iaFdSRkY5MktIQnltUnB2dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "UA.NEWS",
+        "n_sources": 3,
+        "lead_ts": 1798845041
+      },
+      {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+        "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Guardian",
+        "n_sources": 2,
+        "lead_ts": 1798843260
+      }
+    ],
+    "business": [
+      {
+        "title": "Canada eyes negotiations after Trump orders new auto tariffs - Quartz",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWGxuNnVYVUE0MTRQdEx0T1VuX0taRUtiODZBZUIzQ05vWXlUSWI4R2ZZcGVITmJxVWFYZTMzbGpMY3pEakhtUDBFSzcxNDlxS2ZvVFhsUzVXZjVYa3ZYNDVsc081V2VsenlQXzZSQXRzQmxGVFNSQ0JKcw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Quartz",
+        "n_sources": 3,
+        "lead_ts": 1798845434
+      },
+      {
+        "title": "CoinDesk Analyst Godbole Stress-Tests 2027 Consensus With 10 Outrageous Forecasts - OneBullEx",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHVKM3RTVFMzcXpEQ2xkMndiZ1BmWU5pbkhiUkVNd0tMdE5LSVFlZlQwaEtyWXNwSzFQWjZwd2lwdkw5Z01BM0RTUTdmYWNuZ2ZKVm42eU91Z292aHNCVzZPa2dvbXVZUkMybjJsY2hlWnF3NjNRbVdRb01pby1GQ21qNzR1azFuM2FvTGM3US1IOGRkZXVxRUtDSVhyaEkzT0pkT3VFMWFxTnhjU3ZGVDVCc2FoWjlSaGRBLWxR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "OneBullEx",
+        "n_sources": 2,
+        "lead_ts": 1798832072
+      }
+    ],
+    "sports": [
+      {
+        "title": "Warriors introducing Anthony Davis is victory lap for GM Mike Dunleavy - Yahoo Sports",
+        "link": "https://sports.yahoo.com/nba/articles/warriors-introducing-anthony-davis-victory-000144818.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 7,
+        "lead_ts": 1798848104
+      },
+      {
+        "title": "1 big spill, 1 huge win: Notre Dame's savvy adjustment leads to CFP quarterfinal win over Iowa - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/breaking-news/article/1-big-spill-1-huge-win-notre-dames-savvy-adjustment-leads-to-cfp-quarterfinal-win-over-iowa-235826869.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 3,
+        "lead_ts": 1798847927
+      },
+      {
+        "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMllpMkJqLTk5d2N3UE1OMXFUN1lsc1d3aXVOb0xtbXBoYjQ0UFpkTHk4SXFBXzF3SjIwVHY3NUxQRVJmU2NJYjdSb3lreFZPSDRpb1AwYU81eWcyUmtHZGpCUTU4X0w0Zk01Mm1haXN2TlFGaUlyaHYtUkpsUnEyVVU2T1ZNYkUtMVNXZjFkUFBOODhlenhIQnp2Tko5Mk5hWS03a3R1OWpJOUhUeVVfUmsxV0VhcnVKd3I2LTVFeHJVUS0wZ0pEeGY4RHJnSWJMMlNqUlBDblFmZVpySmFIRDlHWFJpdnpHY0wxd2ZuME5nWHFtUlJv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Sky Sports",
+        "n_sources": 3,
+        "lead_ts": 1798846404
+      },
+      {
+        "title": "Leeds eases past struggling Everton 3-1 to climb into fourth place in Premier League - ABC News",
+        "link": "https://abcnews.com/Sports/wireStory/leeds-eases-past-struggling-everton-3-1-climb-139302078?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "ABC News",
+        "n_sources": 3,
+        "lead_ts": 1798844372
+      },
+      {
+        "title": "Wake Forest football team unveils special New Year\u2019s plans after Rose Bowl postponement - Yahoo Sports",
+        "link": "https://sports.yahoo.com/college-football/articles/wake-forest-football-team-unveils-235516639.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo Sports",
+        "n_sources": 2,
+        "lead_ts": 1798847716
+      }
+    ],
+    "culture": [
+      {
+        "title": "Tainy Sets January 7 Release for New Album Bestia - Demokratis.co.id",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81SHQwR1NLTnlCR1loVnFuaVB2Rl9tT1hNZjFQNHluZVltVGc3UzNYRmdRRDA5Q192STgyNjNXYkhfTnVhVUxyaTlTNWpaSjItUGd6NHlPbWRmRDk5QTdNaE5qMmlveElqb0c4?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Demokratis.co.id",
+        "n_sources": 3,
+        "lead_ts": 1798842360
+      },
+      {
+        "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy - Variety",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMkpWM3lqUE90MkZuU1d4bUZRM251UUkyR1YwRllnVVFEMU5vNnhuUVE0eGtfTjVFcDRDR3poZ0NOU1RxSmczTVIwSE9ZdTFacmhVV0ZQTWhyT1ZGQVhucXMwVHNSWXJEc2VuY0xR?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Variety",
+        "n_sources": 3,
+        "lead_ts": 1798841400
+      },
+      {
+        "title": "Anne Hathaway \u2018would be so down\u2019 to collaborate with Taylor Swift - Entertainment Weekly",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTJyOF9WMy12aUhoVnFpTFk4aE9sWWRTZnNMVzV4cTNid3hhbEU1WVNZZkZDZVZkeVZpQXRHUWc4NEh2T2M0UHVYbGg5WnZXekVubkVRc1ZscjNMY29tdEl1dDZiQWpTZGZkSzlUVFRiZHFlT3RvX09lUEFCZXRRRWlHb1pDZm9ucE9YXzRTUnA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "EW",
+        "n_sources": 2,
+        "lead_ts": 1798848247
+      },
+      {
+        "title": "First Look at Def Leppard Documentary \u2018Long Live Def Leppard\u2019 Arrives - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNW1JV0otZTRNZThWRVIxOGRwU21RcjdscngzVjc0NlFhNENaZkNpLXpwRHZnZ2hnbTc4T0VnV2hUTGFhYkQydkQzeXlOTHRxaklObHJ6b3VRQ2tHTjNfZW1QZHlmT2VOWjgydWRQUGZrdkR1SXBFd0E3Z3N1Q2l1aVpEYkRTa2o1ZjIxZEJsM09mLWZuNkFWUmxLVl9FMWtqX2pUd016by1EeUpsaGxV?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Yahoo",
+        "n_sources": 2,
+        "lead_ts": 1798846126
+      },
+      {
+        "title": "Taylor Swift fans bash Joe Alwyn\u2019s new flame Mary Beth Barone for cracking \u2018pathetic\u2019 joke about singer\u2019s wedding - Page Six",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTHBORUZwRnNrUFh3czZYdER4Tmp4WXRrU3p6X2s0M0hzOHE5Nkd3bDJvaGg5LXJFLWlwOU85aUNZYWUzbkFIMVd2SE5PdFE2LWFXSzl2cGI4eWZ4LVRjX0JaZ1pWaVA5OW9mYWRVbkh2d0NTOGZaOWxreG1hWVY2LV9GZEhKeTBpYU05RThYRl9iVUZ2dE9VX3RoY21XVE52bnFpMExVeHRZMXViM3RIVUh6WHM?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
+        "source": "Page Six",
+        "n_sources": 2,
+        "lead_ts": 1798844640
+      }
+    ]
+  },
+  "yesterday_top_by_section": {
     "us": [
       {
         "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent - The Washington Post",
@@ -258,267 +463,6 @@
         "source": "THR",
         "n_sources": 6,
         "lead_ts": 1798780884
-      }
-    ]
-  },
-  "yesterday_top_by_section": {
-    "us": [
-      {
-        "title": "Trump signs order to hit Canada with 35% tariff on vehicles, core auto parts - Automotive News",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Automotive News",
-        "n_sources": 13,
-        "lead_ts": 1798760940
-      },
-      {
-        "title": "Trump signs proclamation raising Canadian auto tariffs to 35% - qz.com",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lSzZwTUl5c2RNa2wzeFpudHZicU9fU3ZpZE9jX0MwWVZZUzA4RFdmVHk5Nk4wT2tDNGRybWJUbHVycmVodzBxQml2Y0JFYmRYV0tBWUJSaFA1TkpQRS1zUkotUGV3NXBvZXhv?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "qz.com",
-        "n_sources": 10,
-        "lead_ts": 1798760140
-      },
-      {
-        "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 10,
-        "lead_ts": 1798731770
-      },
-      {
-        "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% - CBS News",
-        "link": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS News",
-        "n_sources": 9,
-        "lead_ts": 1798758155
-      },
-      {
-        "title": "Pro Bowl snubs: Travis Kelce, Jordan Love among players to feel sting of roster limits - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTS1xN2s1NE0wX21vZUNaRUM5cnFsNERhMGJ3NTlmMHhFOXpDZUl2ZUxVdzM0N3lvWHVQQlZKMnBmRjA3RllwNm84R3VwdThUUy04U25PSlUyc19idGZEeGo2dnlhakNhNXhLcThfcXgyd0JzQWpKZ21FYUc0V3Bock5jRHM5b1hOWVhOSU5XeC10b0R6aktBU0tJUG1JeVMxV0Fvd0lWS3RBaXEtVHY4eHBCOUFlamkweTJzS0xqVW5uNHF1ZE85RzFzUkltSE40OGdUb2ZESUg0Y2lkYUFFaUh3MWU?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 8,
-        "lead_ts": 1798692900
-      }
-    ],
-    "mideast": [
-      {
-        "title": "Russia-Ukraine ceasefire takes effect for New Year - NHK\u30cb\u30e5\u30fc\u30b9",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52bHdidEhYajdDWjB1bmpRVG55V3RMX0NTbkk5MFV0R2g0dExGTjZjTF9wbmVueGg2enY4OERHMnlTTGJ4MHE3ZGo1S1BUWW1xSFNYME9aU1M2a3ZDdTNRbF9RWQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NHK\u30cb\u30e5\u30fc\u30b9",
-        "n_sources": 11,
-        "lead_ts": 1798684993
-      },
-      {
-        "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHhuVFRPdF9WNGJvalZXeXYzTWhLYUEycDc4Y25LbV9tVlNBb0hQUlJqaFhEYlRvWk5XWmRDQUo4OURDYzM4eGxzWHVoZEtoYjdsQmk2eVVOX2dROXJ4Z1RmOGdmRlBDRkJSY3VyS1gzenFtZEFSNlM5OFF0ekE4SGlSTFFQMDRoUXBPeA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AFP",
-        "n_sources": 7,
-        "lead_ts": 1798755530
-      },
-      {
-        "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia - DW",
-        "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "DW",
-        "n_sources": 7,
-        "lead_ts": 1798705860
-      },
-      {
-        "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes - The Japan Times",
-        "link": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Japan Times",
-        "n_sources": 7,
-        "lead_ts": 1798680360
-      },
-      {
-        "title": "Oil Prices Surge Amid Rising Tensions With Iran - iHeart",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcHVaaXJROFVlOWF2UzByQW5jUkVhaV9lbkQzS2p3Z05hVTNjektZVjRYWWlEUF9tZWdXcXZOdG51TllDdzg5OTllMGFObVBvSFl0LVU1QUt0bFBhOEZNTnhZRkJuNk84ak81Z1piVDlsN1FVWEMyYUtvTF81eWstSmZGM3VQWklrdFBhYVJvSVRYNWZj0gGcAUFVX3lxTE5uQlUxUnpZZE5yb3JNYzV0R0tIb3BJRVdQQVA0LTJkZXZRdUdtbVcySWpSYkhYOWZiRTBPNXFteEdkdG5TXzJTazFFRFJYRllvNldhelVNZVNyRzU1SVdpcHVRV2dEY3p6ZENGbDdOQ0IxU2hMa0xlbUdIdkdfOVhsV2tMYzZIOEZTZmFRZ0hGaGNqWk9FSzRuRW9ZaA?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "iHeart",
-        "n_sources": 6,
-        "lead_ts": 1798755657
-      }
-    ],
-    "world": [
-      {
-        "title": "Ukraine and Russia swap 350 POWs each in latest US-brokered exchange - Euronews.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDJQdFhudWlwaklVZnFiT1RGSlNvcUc5WUZpX3pYd0lBZ1BsV2JkUGlfbDFPal94V2o0d1UtSDRtRHlKN0s3S3FFOFF4ODZVZWdxQWh0WlNNYlUwV19hMzZZQW5IS3NmRmlKRUFYNU1zY2xKS05sQkxwak9Cb25nREJocy1kdmV4bkhsX0g2a0MyR1hBb1l0dmx2WHRzTVUtWHlfb19XbU9LSWdpRnRjamJFUG5hdFBTbjd0NHhyZG1UOEVz?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Euronews",
-        "n_sources": 7,
-        "lead_ts": 1798717998
-      },
-      {
-        "title": "Russia and Ukraine enter 2-day New Year\u2019s ceasefire and swap hundreds more prisoners - AP News",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "AP",
-        "n_sources": 6,
-        "lead_ts": 1798738800
-      },
-      {
-        "title": "New year ceasefire between Russia and Ukraine appears to hold - BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "BBC",
-        "n_sources": 6,
-        "lead_ts": 1798699782
-      },
-      {
-        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - The Hindu",
-        "link": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hindu",
-        "n_sources": 5,
-        "lead_ts": 1798760228
-      },
-      {
-        "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire - NBC News",
-        "link": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
-        "n_sources": 5,
-        "lead_ts": 1798736885
-      }
-    ],
-    "tech": [
-      {
-        "title": "Elon Musk Says SpaceX\u2019s Anthropic Access Restored After Dispute - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 6,
-        "lead_ts": 1798663745
-      },
-      {
-        "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Investor's Business Daily",
-        "n_sources": 6,
-        "lead_ts": 1798662840
-      },
-      {
-        "title": "Read Alexandr Wang's memo telling Meta employees he doesn't believe 'humans are stupid' or replaceable - Business Insider",
-        "link": "https://www.businessinsider.com/alexandr-wang-meta-apology-memo-employees-humanity-stupid-slur-2026-12?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Business Insider",
-        "n_sources": 4,
-        "lead_ts": 1798750740
-      },
-      {
-        "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use - CNBC",
-        "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 4,
-        "lead_ts": 1798669299
-      },
-      {
-        "title": "Watch Hacker steals Gemini AI code, alarming security experts - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 4,
-        "lead_ts": 1798662339
-      }
-    ],
-    "business": [
-      {
-        "title": "Copper prices surge as Trump puts 15% tariff on refined product - CNBC",
-        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CNBC",
-        "n_sources": 10,
-        "lead_ts": 1798736356
-      },
-      {
-        "title": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure - ABC News",
-        "link": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "ABC News",
-        "n_sources": 9,
-        "lead_ts": 1798740307
-      },
-      {
-        "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 9,
-        "lead_ts": 1798731770
-      },
-      {
-        "title": "Trump levels 15 percent tariffs on refined copper imports - The Hill",
-        "link": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Hill",
-        "n_sources": 9,
-        "lead_ts": 1798731452
-      },
-      {
-        "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News",
-        "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "NBC News",
-        "n_sources": 8,
-        "lead_ts": 1798737619
-      }
-    ],
-    "sports": [
-      {
-        "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYU91ODBSTGJjTDZaUW9jM05sc0F4MTUwLTZqX2xvUTZ6dE5fUUJPUGsyMzIwOG1hdktOZVZCSC1UUFZtUGR5b05YLU8xMEVYWnVmVVQ3bDlTV25ldmgyNFRwWmZrZDItaEI1Y1dnSXhXQlhZSFZ1OWhySXByd2VXSlFXNG1EeUVXYUlWVVRLcWViZGNBYmlsSmtaV2FlS2xwdWZqN3F5bjdiUk5vZ3ZzZXI3SG1HWnBtRTkwd3k3VzlqZ2VKaHlEakxaLTJIODViRGdVTThiMkVaMTBSU0hTbXI5X0VSeDVwRGpqcFhjMXAwdV9mWkVKUHdn?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 10,
-        "lead_ts": 1798689960
-      },
-      {
-        "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined - CBS Sports",
-        "link": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "CBS Sports",
-        "n_sources": 10,
-        "lead_ts": 1798689756
-      },
-      {
-        "title": "6 former Alabama football players named to 2027 NFL Pro Bowl rosters - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nfl/articles/6-former-alabama-football-players-172510960.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 9,
-        "lead_ts": 1798737910
-      },
-      {
-        "title": "Bailey, Mahomes garner NFL Pro Bowl selections - Texas Tech Red Raiders",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejFXazRmdWNjb2VCV2RTcmRpLU1USHh6UE9yYVRTbjEycUQ2aGVVZTBsdDRNTy1OZDFYTXNFcmFILU9LaTVJdkd5ZTEzQVNWVlM2ODFJRnNtQl9kbDl5elVrOVlVNEhtTlVZVmVUOEVuOTNIVm9ZWlNsZGtRTDEycE1RVUZvNEZTa3cwa3hIM0lBUEhZTGV3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Texas Tech Red Raiders",
-        "n_sources": 7,
-        "lead_ts": 1798740181
-      },
-      {
-        "title": "Raiders players react to their Pro Bowl 2027 selections - Yahoo Sports",
-        "link": "https://sports.yahoo.com/nfl/articles/raiders-players-react-pro-bowl-055031181.html?utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Yahoo Sports",
-        "n_sources": 7,
-        "lead_ts": 1798696231
-      }
-    ],
-    "culture": [
-      {
-        "title": "A24 announced today that it has purchased Los Angeles' Los Feliz 3 Theatre, the indie company's latest expansion into exhibition following its purchase in 2023 of New York's Cherry Lane Theater. \n\nRead more below. - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamZLa1N4VHc2NlpVSTVCaGpmdmRCcjV5NjFZVmwwQXFmejJnMFlZemg1cWp3Qy05endBaXdKSHZjWTFYQmJYYm9ZNWJTV0l4WkFBT25KQlgwNFRqaUFIOGNSZFVJRGFEUFpvWGFiUi1ibUNSdGNLeWowSWNCcEJ1aVRFa29jcnhRTVRJSEZ1WGtYYktobmFPamdmeTlEbVotZ3lVYXA0dndidWNUa29oUEYtVThHNGIyVjIzWXgtVUZWNTFsdVRIa3JNdkF0Nm9GdTVSbTRB?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 6,
-        "lead_ts": 1798754427
-      },
-      {
-        "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHB0SVhKQnRXYVdfVHNaXzhvU09PS3R3bXNla1R6TVBwYVloQlVEejFhdm9aQXNqNXlFRWJKdm1Rc09ZY080c1RpOXF6dmhOc1NFRFRfeklYbzh5N1YwMUF3SXhqaGpsLXNoTjBoMVZMZzhpYnJqQk51RF91YzJIeUVGVlUzaXlKdHVsenk4eHBfU3dORTV5M09Gd0kzNmlGdGFSWHN5ckVzV3dLSVJPRkV3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Bloomberg",
-        "n_sources": 6,
-        "lead_ts": 1798741420
-      },
-      {
-        "title": "A24 Buys Los Angeles\u2019 Los Feliz Theatre, Sets Late 2027 Renovation Plans - IMDb",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sU283U0l0QlZpeGxQZ2xvUEx0XzhLSkRyTmt2TzlFRW9DU3lPZEVJWmoyWFRNcl9qVFRIRXMzSnpmZ3A0b1FDUzR0SGU4aEYtWjBHT2lnQ3IxbTVzWUxKWEZZRmw3dw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "IMDb",
-        "n_sources": 6,
-        "lead_ts": 1798740494
-      },
-      {
-        "title": "A24 announced today that it has purchased Los Angeles' Los Feliz 3 Theatre, the indie company's latest expansion into exhibition following its purchase in 2023 of New York's Cherry Lane Theater. \n\nRead more below. - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOWx4a1NtanUwSTZvVzBDR28tbHlKVmY2NzAzaGxqRTh1SWRKSVQ3aUpIekJQTjJiRUFGZ09JOVBvS29iMjByWjdSNklkN0lmelFzZXJQak5CdmV3ZEFRRkN6cDAtTDdGR3cyQVcxS3VvamVCLWxmRGpxSzZYUjAxZkRrRUNDZVc1ckRvb29SVFpNallaMkRlRmFuOFdTYUo5bHI4bFNOOE1CWkpvZ3hlZlNSUGJjek1YVGhoSkZVUXlSSHRhSjY1X0s3ZFYxREM3d2FoVw?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "Facebook",
-        "n_sources": 5,
-        "lead_ts": 1798754427
-      },
-      {
-        "title": "A24 buys Los Feliz 3 movie theater, will close for renovations in fall - The Business Journals",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSklsY2RHLUZhTVF4dmZLcFc0aHR6Vnc3Vlp2dXVza0xQenBENURBeXg2UXloVF9tbU9YT3JPM3dpQV9zMXRrODBWMC1lUU9rRzNSR1FMT2YzaWs3LUtfeV9McDFubTducDBkN015WklxR1p1QkxLRUthbjAya0JTNGFYS0d1OVBmSFNQWTJJR2FGWm5KVDJzSEZ3?oc=5&utm_source=nuzu_news&utm_medium=referral&utm_campaign=nuzu_app",
-        "source": "The Business Journals",
-        "n_sources": 5,
-        "lead_ts": 1798748040
       }
     ]
   }
